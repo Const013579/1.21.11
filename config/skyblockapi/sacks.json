@@ -1,0 +1,2662 @@
+{
+  "@skyblockapi:version": 2,
+  "@skyblockapi:data": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "Coconut": {
+        "items": [
+          {
+            "id": "OIL_BARREL",
+            "amount": 0,
+            "lastUpdated": 1761770841284
+          },
+          {
+            "id": "ENCHANTED_EMERALD",
+            "amount": 2573,
+            "lastUpdated": 1761771184206
+          },
+          {
+            "id": "RED_GIFT",
+            "amount": 3,
+            "lastUpdated": 1766688083224
+          },
+          {
+            "id": "INK_SACK:2",
+            "amount": 141120,
+            "lastUpdated": 1766709708570
+          },
+          {
+            "id": "SEEDS",
+            "amount": 60641,
+            "lastUpdated": 1766709708573
+          },
+          {
+            "id": "RED_ROSE:2",
+            "amount": 0,
+            "lastUpdated": 1766798610092
+          },
+          {
+            "id": "RED_ROSE:3",
+            "amount": 0,
+            "lastUpdated": 1766798610092
+          },
+          {
+            "id": "RED_ROSE:1",
+            "amount": 0,
+            "lastUpdated": 1766798610092
+          },
+          {
+            "id": "YELLOW_FLOWER",
+            "amount": 0,
+            "lastUpdated": 1766798610092
+          },
+          {
+            "id": "ENCHANTED_DANDELION",
+            "amount": 0,
+            "lastUpdated": 1766798610092
+          },
+          {
+            "id": "ENCHANTED_POPPY",
+            "amount": 0,
+            "lastUpdated": 1766798610092
+          },
+          {
+            "id": "ENDSTONE_ROSE",
+            "amount": 0,
+            "lastUpdated": 1766798610092
+          },
+          {
+            "id": "DOUBLE_PLANT:1",
+            "amount": 0,
+            "lastUpdated": 1766798610092
+          },
+          {
+            "id": "RED_ROSE:5",
+            "amount": 0,
+            "lastUpdated": 1766798610093
+          },
+          {
+            "id": "RED_ROSE:8",
+            "amount": 0,
+            "lastUpdated": 1766798610093
+          },
+          {
+            "id": "DOUBLE_PLANT:5",
+            "amount": 0,
+            "lastUpdated": 1766798610093
+          },
+          {
+            "id": "RED_ROSE:7",
+            "amount": 0,
+            "lastUpdated": 1766798610093
+          },
+          {
+            "id": "RED_ROSE:4",
+            "amount": 0,
+            "lastUpdated": 1766798610093
+          },
+          {
+            "id": "DOUBLE_PLANT:4",
+            "amount": 0,
+            "lastUpdated": 1766798610093
+          },
+          {
+            "id": "RED_ROSE:6",
+            "amount": 0,
+            "lastUpdated": 1766798610093
+          },
+          {
+            "id": "ENCHANTED_EGG",
+            "amount": 0,
+            "lastUpdated": 1766870211242
+          },
+          {
+            "id": "JACOBS_TICKET",
+            "amount": 318,
+            "lastUpdated": 1766871941680
+          },
+          {
+            "id": "HAY_BLOCK",
+            "amount": 1240,
+            "lastUpdated": 1766892600925
+          },
+          {
+            "id": "ENCHANTED_BREAD",
+            "amount": 0,
+            "lastUpdated": 1766968978050
+          },
+          {
+            "id": "ENCHANTED_POISONOUS_POTATO",
+            "amount": 0,
+            "lastUpdated": 1766968978053
+          },
+          {
+            "id": "ENCHANTED_SEEDS",
+            "amount": 5,
+            "lastUpdated": 1766968978053
+          },
+          {
+            "id": "FINE_ONYX_GEM",
+            "amount": 252,
+            "lastUpdated": 1767057394312
+          },
+          {
+            "id": "FINE_PERIDOT_GEM",
+            "amount": 248,
+            "lastUpdated": 1767057406534
+          },
+          {
+            "id": "ENCHANTED_TUNGSTEN",
+            "amount": 1172,
+            "lastUpdated": 1767057417761
+          },
+          {
+            "id": "ENCHANTED_UMBER",
+            "amount": 1202,
+            "lastUpdated": 1767057417761
+          },
+          {
+            "id": "FINE_AQUAMARINE_GEM",
+            "amount": 267,
+            "lastUpdated": 1767057417761
+          },
+          {
+            "id": "FLAWED_AQUAMARINE_GEM",
+            "amount": 17060,
+            "lastUpdated": 1767057417761
+          },
+          {
+            "id": "ENCHANTED_GLACITE",
+            "amount": 1280,
+            "lastUpdated": 1767057429014
+          },
+          {
+            "id": "FINE_CITRINE_GEM",
+            "amount": 226,
+            "lastUpdated": 1767057429014
+          },
+          {
+            "id": "FLAWED_CITRINE_GEM",
+            "amount": 17400,
+            "lastUpdated": 1767057429014
+          },
+          {
+            "id": "FLAWED_PERIDOT_GEM",
+            "amount": 17480,
+            "lastUpdated": 1767057429014
+          },
+          {
+            "id": "FLAWED_ONYX_GEM",
+            "amount": 17320,
+            "lastUpdated": 1767057429014
+          },
+          {
+            "id": "SUSPICIOUS_SCRAP",
+            "amount": 0,
+            "lastUpdated": 1767112752075
+          },
+          {
+            "id": "JUNGLE_KEY",
+            "amount": 1,
+            "lastUpdated": 1767471317192
+          },
+          {
+            "id": "ASHWREATH",
+            "amount": 0,
+            "lastUpdated": 1767474243000
+          },
+          {
+            "id": "CHOCOBERRY",
+            "amount": 0,
+            "lastUpdated": 1767474243001
+          },
+          {
+            "id": "CHOCONUT",
+            "amount": 0,
+            "lastUpdated": 1767474243001
+          },
+          {
+            "id": "CINDERSHADE",
+            "amount": 0,
+            "lastUpdated": 1767474243002
+          },
+          {
+            "id": "COALROOT",
+            "amount": 0,
+            "lastUpdated": 1767474243002
+          },
+          {
+            "id": "CREAMBLOOM",
+            "amount": 0,
+            "lastUpdated": 1767474243002
+          },
+          {
+            "id": "DUSKBLOOM",
+            "amount": 0,
+            "lastUpdated": 1767474243002
+          },
+          {
+            "id": "DUSTGRAIN",
+            "amount": 0,
+            "lastUpdated": 1767474243003
+          },
+          {
+            "id": "GLOOMGOURD",
+            "amount": 64,
+            "lastUpdated": 1767474243003
+          },
+          {
+            "id": "SCOURROOT",
+            "amount": 1,
+            "lastUpdated": 1767474243004
+          },
+          {
+            "id": "SHADEVINE",
+            "amount": 0,
+            "lastUpdated": 1767474243004
+          },
+          {
+            "id": "SOGGYBUD",
+            "amount": 0,
+            "lastUpdated": 1767474243004
+          },
+          {
+            "id": "THORNSHADE",
+            "amount": 0,
+            "lastUpdated": 1767474243004
+          },
+          {
+            "id": "VEILSHROOM",
+            "amount": 0,
+            "lastUpdated": 1767474243006
+          },
+          {
+            "id": "WITHERBLOOM",
+            "amount": 0,
+            "lastUpdated": 1767474243006
+          },
+          {
+            "id": "SPOOKY_SHARD",
+            "amount": 1,
+            "lastUpdated": 1767507442797
+          },
+          {
+            "id": "BLASTBERRY",
+            "amount": 0,
+            "lastUpdated": 1767581234287
+          },
+          {
+            "id": "MAGIC_JELLYBEAN",
+            "amount": 0,
+            "lastUpdated": 1767625888327
+          },
+          {
+            "id": "GOLEM_POPPY",
+            "amount": 8,
+            "lastUpdated": 1767678002455
+          },
+          {
+            "id": "ARCHITECT_FIRST_DRAFT",
+            "amount": 21,
+            "lastUpdated": 1767678002455
+          },
+          {
+            "id": "COBBLESTONE",
+            "amount": 53667,
+            "lastUpdated": 1767718977291
+          },
+          {
+            "id": "DIAMOND",
+            "amount": 3710,
+            "lastUpdated": 1767718977291
+          },
+          {
+            "id": "EMERALD",
+            "amount": 159,
+            "lastUpdated": 1767718977292
+          },
+          {
+            "id": "FLINT",
+            "amount": 0,
+            "lastUpdated": 1767718977292
+          },
+          {
+            "id": "GLACITE",
+            "amount": 2161,
+            "lastUpdated": 1767718977292
+          },
+          {
+            "id": "GLOSSY_GEMSTONE",
+            "amount": 0,
+            "lastUpdated": 1767718977292
+          },
+          {
+            "id": "GLOWSTONE_DUST",
+            "amount": 993,
+            "lastUpdated": 1767718977292
+          },
+          {
+            "id": "GRAVEL",
+            "amount": 60480,
+            "lastUpdated": 1767718977292
+          },
+          {
+            "id": "HARD_STONE",
+            "amount": 16655,
+            "lastUpdated": 1767718977293
+          },
+          {
+            "id": "ICE",
+            "amount": 16202,
+            "lastUpdated": 1767718977293
+          },
+          {
+            "id": "INK_SACK:4",
+            "amount": 60480,
+            "lastUpdated": 1767718977293
+          },
+          {
+            "id": "MITHRIL_ORE",
+            "amount": 19742,
+            "lastUpdated": 1767718977293
+          },
+          {
+            "id": "QUARTZ",
+            "amount": 28284,
+            "lastUpdated": 1767718977294
+          },
+          {
+            "id": "NETHERRACK",
+            "amount": 749,
+            "lastUpdated": 1767718977294
+          },
+          {
+            "id": "OBSIDIAN",
+            "amount": 24849,
+            "lastUpdated": 1767718977294
+          },
+          {
+            "id": "PLASMA",
+            "amount": 0,
+            "lastUpdated": 1767718977294
+          },
+          {
+            "id": "REDSTONE",
+            "amount": 10414,
+            "lastUpdated": 1767718977294
+          },
+          {
+            "id": "REFINED_MINERAL",
+            "amount": 2,
+            "lastUpdated": 1767718977295
+          },
+          {
+            "id": "SNOW_BLOCK",
+            "amount": 31174,
+            "lastUpdated": 1767718977295
+          },
+          {
+            "id": "STONE",
+            "amount": 60480,
+            "lastUpdated": 1767718977295
+          },
+          {
+            "id": "TITANIUM_ORE",
+            "amount": 4,
+            "lastUpdated": 1767718977295
+          },
+          {
+            "id": "TUNGSTEN",
+            "amount": 1774,
+            "lastUpdated": 1767718977295
+          },
+          {
+            "id": "UMBER",
+            "amount": 4927,
+            "lastUpdated": 1767718977295
+          },
+          {
+            "id": "DO_NOT_EAT_SHROOM",
+            "amount": 0,
+            "lastUpdated": 1768083303105
+          },
+          {
+            "id": "MOONFLOWER",
+            "amount": 141120,
+            "lastUpdated": 1768101676027
+          },
+          {
+            "id": "ENCHANTED_HUGE_MUSHROOM_2",
+            "amount": 595,
+            "lastUpdated": 1768240051719
+          },
+          {
+            "id": "DEVOURER",
+            "amount": 0,
+            "lastUpdated": 1768240063238
+          },
+          {
+            "id": "ENCHANTED_PORK",
+            "amount": 108,
+            "lastUpdated": 1768240159617
+          },
+          {
+            "id": "CHORUS_FRUIT",
+            "amount": 0,
+            "lastUpdated": 1768247972293
+          },
+          {
+            "id": "GODSEED",
+            "amount": 0,
+            "lastUpdated": 1768321739530
+          },
+          {
+            "id": "INK_SACK:3",
+            "amount": 891,
+            "lastUpdated": 1768321789189
+          },
+          {
+            "id": "CHLORONITE",
+            "amount": 0,
+            "lastUpdated": 1768352814761
+          },
+          {
+            "id": "NOCTILUME",
+            "amount": 0,
+            "lastUpdated": 1768419353559
+          },
+          {
+            "id": "SNOOZLING",
+            "amount": 0,
+            "lastUpdated": 1768448360913
+          },
+          {
+            "id": "VOLTA",
+            "amount": 14,
+            "lastUpdated": 1768502965144
+          },
+          {
+            "id": "RED_MUSHROOM",
+            "amount": 127817,
+            "lastUpdated": 1768503188271
+          },
+          {
+            "id": "PHANTOMLEAF",
+            "amount": 0,
+            "lastUpdated": 1768503329037
+          },
+          {
+            "id": "PLANTBOY_ADVANCE",
+            "amount": 0,
+            "lastUpdated": 1768506152335
+          },
+          {
+            "id": "GLASSCORN",
+            "amount": 1,
+            "lastUpdated": 1768510676438
+          },
+          {
+            "id": "MELON",
+            "amount": 24038,
+            "lastUpdated": 1768510677278
+          },
+          {
+            "id": "CHEESEBITE",
+            "amount": 0,
+            "lastUpdated": 1768585589748
+          },
+          {
+            "id": "PUFFERCLOUD",
+            "amount": 0,
+            "lastUpdated": 1768585589754
+          },
+          {
+            "id": "STARTLEVINE",
+            "amount": 0,
+            "lastUpdated": 1768585589755
+          },
+          {
+            "id": "TURTLELLINI",
+            "amount": 0,
+            "lastUpdated": 1768585589756
+          },
+          {
+            "id": "FINE_FLOUR",
+            "amount": 3224,
+            "lastUpdated": 1768610215009
+          },
+          {
+            "id": "ALL_IN_ALOE",
+            "amount": 0,
+            "lastUpdated": 1768610217851
+          },
+          {
+            "id": "BROWN_MUSHROOM",
+            "amount": 130906,
+            "lastUpdated": 1768670240387
+          },
+          {
+            "id": "CACTUS",
+            "amount": 10397,
+            "lastUpdated": 1768670240387
+          },
+          {
+            "id": "WHEAT",
+            "amount": 1241,
+            "lastUpdated": 1768670240393
+          },
+          {
+            "id": "STOPLIGHT_PETAL",
+            "amount": 0,
+            "lastUpdated": 1768670248199
+          },
+          {
+            "id": "THUNDERLING",
+            "amount": 0,
+            "lastUpdated": 1768670250621
+          },
+          {
+            "id": "SULPHUR",
+            "amount": 21026,
+            "lastUpdated": 1768679064895
+          },
+          {
+            "id": "SLIME_BALL",
+            "amount": 6314,
+            "lastUpdated": 1768679064895
+          },
+          {
+            "id": "ENCHANTED_GOLD",
+            "amount": 210,
+            "lastUpdated": 1768680333299
+          },
+          {
+            "id": "ENCHANTED_RABBIT_HIDE",
+            "amount": 0,
+            "lastUpdated": 1768851981686
+          },
+          {
+            "id": "ALL_IN_ALOE_FRAGMENT",
+            "amount": 12,
+            "lastUpdated": 1768853062214
+          },
+          {
+            "id": "FLESHTRAP",
+            "amount": 0,
+            "lastUpdated": 1768853076955
+          },
+          {
+            "id": "GOLDEN_CARROT",
+            "amount": 12493,
+            "lastUpdated": 1768970309823
+          },
+          {
+            "id": "BLAZE_ROD_DISTILLATE",
+            "amount": 133,
+            "lastUpdated": 1769025946150
+          },
+          {
+            "id": "CRUDE_GABAGOOL",
+            "amount": 19813,
+            "lastUpdated": 1769025946150
+          },
+          {
+            "id": "DERELICT_ASHE",
+            "amount": 20758,
+            "lastUpdated": 1769025946150
+          },
+          {
+            "id": "GLOWSTONE_DUST_DISTILLATE",
+            "amount": 339,
+            "lastUpdated": 1769025946150
+          },
+          {
+            "id": "MAGMA_CREAM_DISTILLATE",
+            "amount": 180,
+            "lastUpdated": 1769025946150
+          },
+          {
+            "id": "NETHER_STALK_DISTILLATE",
+            "amount": 161,
+            "lastUpdated": 1769025946150
+          },
+          {
+            "id": "NULL_ATOM",
+            "amount": 50,
+            "lastUpdated": 1769025946150
+          },
+          {
+            "id": "NULL_SPHERE",
+            "amount": 58955,
+            "lastUpdated": 1769025946151
+          },
+          {
+            "id": "RAW_SOULFLOW",
+            "amount": 0,
+            "lastUpdated": 1769025946151
+          },
+          {
+            "id": "REVENANT_CATALYST",
+            "amount": 598,
+            "lastUpdated": 1769025946151
+          },
+          {
+            "id": "SOULFLOW",
+            "amount": 0,
+            "lastUpdated": 1769025946151
+          },
+          {
+            "id": "UNDEAD_CATALYST",
+            "amount": 1201,
+            "lastUpdated": 1769025946152
+          },
+          {
+            "id": "WOLF_TOOTH",
+            "amount": 89,
+            "lastUpdated": 1769025946152
+          },
+          {
+            "id": "PURPLE_CANDY",
+            "amount": 117,
+            "lastUpdated": 1769042113914
+          },
+          {
+            "id": "ENCHANTED_HUGE_MUSHROOM_1",
+            "amount": 334,
+            "lastUpdated": 1769043661451
+          },
+          {
+            "id": "CARNIVAL_TICKET",
+            "amount": 28,
+            "lastUpdated": 1769051326671
+          },
+          {
+            "id": "SPIDER_EYE",
+            "amount": 17410,
+            "lastUpdated": 1769210253023
+          },
+          {
+            "id": "ANCIENT_CLAW",
+            "amount": 370,
+            "lastUpdated": 1769210378980
+          },
+          {
+            "id": "GRIFFIN_FEATHER",
+            "amount": 0,
+            "lastUpdated": 1769210378980
+          },
+          {
+            "id": "ENCHANTED_ANCIENT_CLAW",
+            "amount": 0,
+            "lastUpdated": 1769210394130
+          },
+          {
+            "id": "ENCHANTED_GOLD_BLOCK",
+            "amount": 0,
+            "lastUpdated": 1769210394130
+          },
+          {
+            "id": "MYTHOS_FRAGMENT",
+            "amount": 0,
+            "lastUpdated": 1769210394130
+          },
+          {
+            "id": "ENDER_PEARL",
+            "amount": 58437,
+            "lastUpdated": 1769298460943
+          },
+          {
+            "id": "WILD_ROSE",
+            "amount": 4478,
+            "lastUpdated": 1769303359484
+          },
+          {
+            "id": "ZOMBUD",
+            "amount": 0,
+            "lastUpdated": 1769312860930
+          },
+          {
+            "id": "BLAZE_POWDER",
+            "amount": 4289,
+            "lastUpdated": 1769367695907
+          },
+          {
+            "id": "CUP_OF_BLOOD",
+            "amount": 20964,
+            "lastUpdated": 1769367695908
+          },
+          {
+            "id": "FLAMING_HEART",
+            "amount": 13124,
+            "lastUpdated": 1769367695908
+          },
+          {
+            "id": "FRIED_FEATHER",
+            "amount": 583,
+            "lastUpdated": 1769367695908
+          },
+          {
+            "id": "MAGMA_FISH_GOLD",
+            "amount": 0,
+            "lastUpdated": 1769367695908
+          },
+          {
+            "id": "HORN_OF_TAURUS",
+            "amount": 5962,
+            "lastUpdated": 1769367695908
+          },
+          {
+            "id": "LAVA_SHELL",
+            "amount": 1,
+            "lastUpdated": 1769367695908
+          },
+          {
+            "id": "LUMP_OF_MAGMA",
+            "amount": 1457,
+            "lastUpdated": 1769367695908
+          },
+          {
+            "id": "MOOGMA_PELT",
+            "amount": 1083,
+            "lastUpdated": 1769367695909
+          },
+          {
+            "id": "ORB_OF_ENERGY",
+            "amount": 4778,
+            "lastUpdated": 1769367695909
+          },
+          {
+            "id": "PYROCLASTIC_SCALE",
+            "amount": 14678,
+            "lastUpdated": 1769367695911
+          },
+          {
+            "id": "SCORCHED_CRAB_STICK",
+            "amount": 0,
+            "lastUpdated": 1769367695911
+          },
+          {
+            "id": "SINGED_POWDER",
+            "amount": 0,
+            "lastUpdated": 1769367695911
+          },
+          {
+            "id": "THUNDER_SHARDS",
+            "amount": 114,
+            "lastUpdated": 1769367695911
+          },
+          {
+            "id": "BEZOS",
+            "amount": 618,
+            "lastUpdated": 1769367696998
+          },
+          {
+            "id": "COMPACT_OOZE",
+            "amount": 14,
+            "lastUpdated": 1769367697001
+          },
+          {
+            "id": "CORRUPTED_FRAGMENT",
+            "amount": 100800,
+            "lastUpdated": 1769367697001
+          },
+          {
+            "id": "DIGESTED_MUSHROOMS",
+            "amount": 1856,
+            "lastUpdated": 1769367697001
+          },
+          {
+            "id": "ENCHANTED_CHARCOAL",
+            "amount": 0,
+            "lastUpdated": 1769367697001
+          },
+          {
+            "id": "FLAMES",
+            "amount": 12,
+            "lastUpdated": 1769367697001
+          },
+          {
+            "id": "GAZING_PEARL",
+            "amount": 68298,
+            "lastUpdated": 1769367697001
+          },
+          {
+            "id": "HALLOWED_SKULL",
+            "amount": 1281,
+            "lastUpdated": 1769367697002
+          },
+          {
+            "id": "KADA_LEAD",
+            "amount": 652,
+            "lastUpdated": 1769367697002
+          },
+          {
+            "id": "KUUDRA_TEETH",
+            "amount": 10410,
+            "lastUpdated": 1769367697002
+          },
+          {
+            "id": "LEATHER_CLOTH",
+            "amount": 4,
+            "lastUpdated": 1769367697002
+          },
+          {
+            "id": "LUMINO_FIBER",
+            "amount": 11,
+            "lastUpdated": 1769367697003
+          },
+          {
+            "id": "MAGMAG",
+            "amount": 145,
+            "lastUpdated": 1769367697003
+          },
+          {
+            "id": "MATCH_STICKS",
+            "amount": 0,
+            "lastUpdated": 1769367697003
+          },
+          {
+            "id": "MILLENIA_OLD_BLAZE_ASHES",
+            "amount": 848,
+            "lastUpdated": 1769367697004
+          },
+          {
+            "id": "MUTATED_BLAZE_ASHES",
+            "amount": 8,
+            "lastUpdated": 1769367697004
+          },
+          {
+            "id": "CORRUPTED_NETHER_STAR",
+            "amount": 3891,
+            "lastUpdated": 1769367697005
+          },
+          {
+            "id": "REKINDLED_EMBER_FRAGMENT",
+            "amount": 690,
+            "lastUpdated": 1769367697005
+          },
+          {
+            "id": "SPECTRE_DUST",
+            "amount": 2040,
+            "lastUpdated": 1769367697005
+          },
+          {
+            "id": "SPELL_POWDER",
+            "amount": 23,
+            "lastUpdated": 1769367697006
+          },
+          {
+            "id": "SULPHURIC_COAL",
+            "amount": 0,
+            "lastUpdated": 1769367697006
+          },
+          {
+            "id": "WITHER_SOUL",
+            "amount": 2956,
+            "lastUpdated": 1769367697006
+          },
+          {
+            "id": "X",
+            "amount": 0,
+            "lastUpdated": 1769367697006
+          },
+          {
+            "id": "Y",
+            "amount": 0,
+            "lastUpdated": 1769367697006
+          },
+          {
+            "id": "Z",
+            "amount": 0,
+            "lastUpdated": 1769367697006
+          },
+          {
+            "id": "DARK_CANDY",
+            "amount": 7,
+            "lastUpdated": 1769393254226
+          },
+          {
+            "id": "DOUBLE_PLANT",
+            "amount": 21051,
+            "lastUpdated": 1769401142767
+          },
+          {
+            "id": "GOBLIN_EGG",
+            "amount": 23,
+            "lastUpdated": 1769537019068
+          },
+          {
+            "id": "GOLD_INGOT",
+            "amount": 25172,
+            "lastUpdated": 1769537129474
+          },
+          {
+            "id": "POISONOUS_POTATO",
+            "amount": 2070,
+            "lastUpdated": 1769537531590
+          },
+          {
+            "id": "BLAZE_ASHES",
+            "amount": 37372,
+            "lastUpdated": 1769537688208
+          },
+          {
+            "id": "BLAZE_ROD",
+            "amount": 72956,
+            "lastUpdated": 1769537688208
+          },
+          {
+            "id": "TENTACLE_MEAT",
+            "amount": 15,
+            "lastUpdated": 1769537720866
+          },
+          {
+            "id": "NETHER_STALK",
+            "amount": 29185,
+            "lastUpdated": 1769538430425
+          },
+          {
+            "id": "SAND:1",
+            "amount": 2550,
+            "lastUpdated": 1769549033714
+          },
+          {
+            "id": "COMPACTED_MOONFLOWER",
+            "amount": 65,
+            "lastUpdated": 1769567230589
+          },
+          {
+            "id": "ENCHANTED_HAY_BALE",
+            "amount": 41,
+            "lastUpdated": 1769567230594
+          },
+          {
+            "id": "ENCHANTED_MOONFLOWER",
+            "amount": 750,
+            "lastUpdated": 1769567230594
+          },
+          {
+            "id": "ENCHANTED_COOKIE",
+            "amount": 15,
+            "lastUpdated": 1769574596040
+          },
+          {
+            "id": "ENCHANTED_BAKED_POTATO",
+            "amount": 897,
+            "lastUpdated": 1769657434697
+          },
+          {
+            "id": "REVENANT_FLESH",
+            "amount": 258822,
+            "lastUpdated": 1769660593937
+          },
+          {
+            "id": "CRUDE_GABAGOOL_DISTILLATE",
+            "amount": 452,
+            "lastUpdated": 1769660608893
+          },
+          {
+            "id": "ENCHANTED_MELON_BLOCK",
+            "amount": 21659,
+            "lastUpdated": 1769701884648
+          },
+          {
+            "id": "MUTANT_NETHER_STALK",
+            "amount": 417,
+            "lastUpdated": 1769708270914
+          },
+          {
+            "id": "SHELLFRUIT",
+            "amount": 38,
+            "lastUpdated": 1769728549997
+          },
+          {
+            "id": "MAGMA_FISH",
+            "amount": 20671,
+            "lastUpdated": 1769731758744
+          },
+          {
+            "id": "SUGAR_CANE",
+            "amount": 1036,
+            "lastUpdated": 1769747270245
+          },
+          {
+            "id": "ENCHANTED_GOLDEN_CARROT",
+            "amount": 1099,
+            "lastUpdated": 1769747394044
+          },
+          {
+            "id": "SAND",
+            "amount": 44,
+            "lastUpdated": 1769796960851
+          },
+          {
+            "id": "JACK_O_LANTERN",
+            "amount": 7104,
+            "lastUpdated": 1769797671774
+          },
+          {
+            "id": "POTATO_ITEM",
+            "amount": 2654,
+            "lastUpdated": 1769797709002
+          },
+          {
+            "id": "CARROT_ITEM",
+            "amount": 50806,
+            "lastUpdated": 1769797750221
+          },
+          {
+            "id": "ENCHANTED_MITHRIL",
+            "amount": 2240,
+            "lastUpdated": 1769797968228
+          },
+          {
+            "id": "ENCHANTED_MYCELIUM",
+            "amount": 364,
+            "lastUpdated": 1769798154816
+          },
+          {
+            "id": "MYCEL",
+            "amount": 513,
+            "lastUpdated": 1769798199001
+          },
+          {
+            "id": "STARFALL",
+            "amount": 4356,
+            "lastUpdated": 1769798322112
+          },
+          {
+            "id": "TREASURITE",
+            "amount": 1180,
+            "lastUpdated": 1769798322112
+          },
+          {
+            "id": "POLISHED_PUMPKIN",
+            "amount": 1191,
+            "lastUpdated": 1769805571816
+          },
+          {
+            "id": "MAGMA_CREAM",
+            "amount": 45889,
+            "lastUpdated": 1769809127107
+          },
+          {
+            "id": "BIOFUEL",
+            "amount": 11,
+            "lastUpdated": 1769812058235
+          },
+          {
+            "id": "ENCHANTED_RED_MUSHROOM",
+            "amount": 81987,
+            "lastUpdated": 1769812113563
+          },
+          {
+            "id": "BONE",
+            "amount": 21968,
+            "lastUpdated": 1769813068812
+          },
+          {
+            "id": "COAL",
+            "amount": 29793,
+            "lastUpdated": 1769813068812
+          },
+          {
+            "id": "ENCHANTED_COAL",
+            "amount": 33,
+            "lastUpdated": 1769813068812
+          },
+          {
+            "id": "GHAST_TEAR",
+            "amount": 1347,
+            "lastUpdated": 1769817510885
+          },
+          {
+            "id": "AGATHA_COUPON",
+            "amount": 55,
+            "lastUpdated": 1769819832033
+          },
+          {
+            "id": "MAGMA_FISH_SILVER",
+            "amount": 1884,
+            "lastUpdated": 1769822706285
+          },
+          {
+            "id": "HELIANTHUS",
+            "amount": 25,
+            "lastUpdated": 1769831522034
+          },
+          {
+            "id": "ENCHANTED_CACTUS",
+            "amount": 1665,
+            "lastUpdated": 1769878027707
+          },
+          {
+            "id": "ENCHANTED_SUGAR_CANE",
+            "amount": 460,
+            "lastUpdated": 1769878027707
+          },
+          {
+            "id": "FERMENTO",
+            "amount": 116,
+            "lastUpdated": 1769878027707
+          },
+          {
+            "id": "SQUASH",
+            "amount": 442,
+            "lastUpdated": 1769878027707
+          },
+          {
+            "id": "TIMESTALK",
+            "amount": 0,
+            "lastUpdated": 1769878039727
+          },
+          {
+            "id": "CHILI_PEPPER",
+            "amount": 0,
+            "lastUpdated": 1769878212537
+          },
+          {
+            "id": "ENCHANTED_SLIME_BALL",
+            "amount": 384,
+            "lastUpdated": 1769878212537
+          },
+          {
+            "id": "ENCHANTED_SNOW_BLOCK",
+            "amount": 384,
+            "lastUpdated": 1769878212537
+          },
+          {
+            "id": "ENCHANTED_SUGAR",
+            "amount": 32517,
+            "lastUpdated": 1769885865948
+          },
+          {
+            "id": "ENCHANTED_SUNFLOWER",
+            "amount": 1615,
+            "lastUpdated": 1769885876001
+          },
+          {
+            "id": "ETHEREAL_VINE",
+            "amount": 28,
+            "lastUpdated": 1769885890752
+          },
+          {
+            "id": "ENCHANTED_MELON",
+            "amount": 95014,
+            "lastUpdated": 1769895957324
+          },
+          {
+            "id": "ENCHANTED_COCOA",
+            "amount": 129120,
+            "lastUpdated": 1769895979734
+          },
+          {
+            "id": "TARANTULA_CATALYST",
+            "amount": 30,
+            "lastUpdated": 1769896459285
+          },
+          {
+            "id": "GREEN_CANDY",
+            "amount": 180,
+            "lastUpdated": 1769901806778
+          },
+          {
+            "id": "IRON_INGOT",
+            "amount": 15730,
+            "lastUpdated": 1769906642050
+          },
+          {
+            "id": "LOG",
+            "amount": 0,
+            "lastUpdated": 1769906642050
+          },
+          {
+            "id": "HEAVY_PEARL",
+            "amount": 697,
+            "lastUpdated": 1769967385025
+          },
+          {
+            "id": "BOX_OF_SEEDS",
+            "amount": 1826,
+            "lastUpdated": 1769967404674
+          },
+          {
+            "id": "ENCHANTED_NETHER_STALK",
+            "amount": 106902,
+            "lastUpdated": 1769967423980
+          },
+          {
+            "id": "ENCHANTED_WHEAT",
+            "amount": 29212,
+            "lastUpdated": 1769967452414
+          },
+          {
+            "id": "CROPIE",
+            "amount": 980,
+            "lastUpdated": 1769967463633
+          },
+          {
+            "id": "DEAD_PLANT",
+            "amount": 61,
+            "lastUpdated": 1769967463633
+          },
+          {
+            "id": "ENCHANTED_POTATO",
+            "amount": 98653,
+            "lastUpdated": 1769967463633
+          },
+          {
+            "id": "LONELILY",
+            "amount": 3,
+            "lastUpdated": 1769967463633
+          },
+          {
+            "id": "PUMPKIN",
+            "amount": 104883,
+            "lastUpdated": 1769967463633
+          },
+          {
+            "id": "ENDER_STONE",
+            "amount": 73,
+            "lastUpdated": 1769967485927
+          },
+          {
+            "id": "SULPHUR_ORE",
+            "amount": 69252,
+            "lastUpdated": 1769974047300
+          },
+          {
+            "id": "SPIDER_CATALYST",
+            "amount": 18,
+            "lastUpdated": 1769974389328
+          },
+          {
+            "id": "COMPACTED_WILD_ROSE",
+            "amount": 295,
+            "lastUpdated": 1769974706238
+          },
+          {
+            "id": "RED_ROSE",
+            "amount": 263,
+            "lastUpdated": 1769974706238
+          },
+          {
+            "id": "COMPOST",
+            "amount": 2328,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "DUNG",
+            "amount": 1553,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "ENCHANTED_BROWN_MUSHROOM",
+            "amount": 1093,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "ENCHANTED_CACTUS_GREEN",
+            "amount": 104380,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "ENCHANTED_CARROT",
+            "amount": 101443,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "ENCHANTED_PUMPKIN",
+            "amount": 79449,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "ENCHANTED_WILD_ROSE",
+            "amount": 96098,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "HONEY_JAR",
+            "amount": 593,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "JELLY",
+            "amount": 626,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "PLANT_MATTER",
+            "amount": 897,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "CHEESE_FUEL",
+            "amount": 1295,
+            "lastUpdated": 1769974728566
+          },
+          {
+            "id": "COMPACTED_SUNFLOWER",
+            "amount": 14,
+            "lastUpdated": 1769974857507
+          },
+          {
+            "id": "MAGMA_CHUNK",
+            "amount": 5827,
+            "lastUpdated": 1769975479186
+          },
+          {
+            "id": "NETHER_STAR",
+            "amount": 440,
+            "lastUpdated": 1769975502539
+          },
+          {
+            "id": "ROTTEN_FLESH",
+            "amount": 46052,
+            "lastUpdated": 1769975502539
+          },
+          {
+            "id": "BURNING_EYE",
+            "amount": 5715,
+            "lastUpdated": 1769975586585
+          },
+          {
+            "id": "STRING",
+            "amount": 56910,
+            "lastUpdated": 1769975586585
+          },
+          {
+            "id": "TARANTULA_WEB",
+            "amount": 149982,
+            "lastUpdated": 1769975613627
+          },
+          {
+            "id": "ENCHANTED_ICE",
+            "amount": 2,
+            "lastUpdated": 1769977524521
+          },
+          {
+            "id": "DUNGEON_TRAP",
+            "amount": 1,
+            "lastUpdated": 1769977524521
+          },
+          {
+            "id": "FEL_PEARL",
+            "amount": 1,
+            "lastUpdated": 1769977919782
+          },
+          {
+            "id": "ENCHANTED_BONE",
+            "amount": 2,
+            "lastUpdated": 1769978480848
+          },
+          {
+            "id": "ENCHANTED_ROTTEN_FLESH",
+            "amount": 5,
+            "lastUpdated": 1769978927843
+          }
+        ]
+      },
+      "Blueberry": {
+        "items": [
+          {
+            "id": "ENCHANTED_SPIDER_EYE",
+            "amount": 640,
+            "lastUpdated": 1768849747031
+          },
+          {
+            "id": "ENCHANTED_STRING",
+            "amount": 1024,
+            "lastUpdated": 1768849747031
+          },
+          {
+            "id": "SPIDER_EYE",
+            "amount": 22,
+            "lastUpdated": 1768849747031
+          },
+          {
+            "id": "STRING",
+            "amount": 39,
+            "lastUpdated": 1768849747031
+          }
+        ]
+      }
+    },
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "Coconut": {
+        "items": [
+          {
+            "id": "ENCHANTED_MITHRIL",
+            "amount": 11200,
+            "lastUpdated": 1762462165922
+          }
+        ]
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "items": [
+          {
+            "id": "GLACITE_JEWEL",
+            "amount": 0,
+            "lastUpdated": 1774962577726
+          },
+          {
+            "id": "PLASMA",
+            "amount": 0,
+            "lastUpdated": 1774962577726
+          },
+          {
+            "id": "SORROW",
+            "amount": 0,
+            "lastUpdated": 1774962577727
+          },
+          {
+            "id": "SUSPICIOUS_SCRAP",
+            "amount": 0,
+            "lastUpdated": 1774962577727
+          },
+          {
+            "id": "TUNGSTEN_KEY",
+            "amount": 0,
+            "lastUpdated": 1774962577727
+          },
+          {
+            "id": "UMBER_KEY",
+            "amount": 0,
+            "lastUpdated": 1774962577727
+          },
+          {
+            "id": "ENDER_STONE",
+            "amount": 1410,
+            "lastUpdated": 1774963034578
+          },
+          {
+            "id": "FLINT",
+            "amount": 39,
+            "lastUpdated": 1774963034578
+          },
+          {
+            "id": "GLOSSY_GEMSTONE",
+            "amount": 0,
+            "lastUpdated": 1774963034578
+          },
+          {
+            "id": "GLOWSTONE_DUST",
+            "amount": 2,
+            "lastUpdated": 1774963034578
+          },
+          {
+            "id": "GRAVEL",
+            "amount": 160,
+            "lastUpdated": 1774963034578
+          },
+          {
+            "id": "ICE",
+            "amount": 53,
+            "lastUpdated": 1774963034578
+          },
+          {
+            "id": "NETHERRACK",
+            "amount": 18021,
+            "lastUpdated": 1774963034579
+          },
+          {
+            "id": "OBSIDIAN",
+            "amount": 1543,
+            "lastUpdated": 1774963034579
+          },
+          {
+            "id": "SAND:1",
+            "amount": 4,
+            "lastUpdated": 1774963034579
+          },
+          {
+            "id": "REFINED_MINERAL",
+            "amount": 8,
+            "lastUpdated": 1774963034580
+          },
+          {
+            "id": "SNOW_BLOCK",
+            "amount": 104,
+            "lastUpdated": 1774963034580
+          },
+          {
+            "id": "STONE",
+            "amount": 73114,
+            "lastUpdated": 1774963034580
+          },
+          {
+            "id": "ENCHANTED_COAL_BLOCK",
+            "amount": 3,
+            "lastUpdated": 1774969466241
+          },
+          {
+            "id": "ENCHANTED_DIAMOND_BLOCK",
+            "amount": 28,
+            "lastUpdated": 1774969466241
+          },
+          {
+            "id": "ENCHANTED_ENDSTONE",
+            "amount": 420,
+            "lastUpdated": 1774969466242
+          },
+          {
+            "id": "ENCHANTED_FLINT",
+            "amount": 0,
+            "lastUpdated": 1774969466242
+          },
+          {
+            "id": "ENCHANTED_GLOWSTONE_DUST",
+            "amount": 21,
+            "lastUpdated": 1774969466242
+          },
+          {
+            "id": "ENCHANTED_GOLD_BLOCK",
+            "amount": 132,
+            "lastUpdated": 1774969466242
+          },
+          {
+            "id": "ENCHANTED_IRON_BLOCK",
+            "amount": 8,
+            "lastUpdated": 1774969466242
+          },
+          {
+            "id": "ENCHANTED_LAPIS_LAZULI_BLOCK",
+            "amount": 0,
+            "lastUpdated": 1774969466242
+          },
+          {
+            "id": "ENCHANTED_MYCELIUM",
+            "amount": 278,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_NETHERRACK",
+            "amount": 702,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_OBSIDIAN",
+            "amount": 22,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_PACKED_ICE",
+            "amount": 0,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_QUARTZ_BLOCK",
+            "amount": 0,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_RED_SAND",
+            "amount": 142,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_REDSTONE_BLOCK",
+            "amount": 8,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_SNOW_BLOCK",
+            "amount": 0,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_TUNGSTEN",
+            "amount": 119,
+            "lastUpdated": 1774969466243
+          },
+          {
+            "id": "ENCHANTED_UMBER",
+            "amount": 77,
+            "lastUpdated": 1774969466244
+          },
+          {
+            "id": "PACKED_ICE",
+            "amount": 0,
+            "lastUpdated": 1774969469934
+          },
+          {
+            "id": "SUNFLOWER_OIL",
+            "amount": 0,
+            "lastUpdated": 1774969469935
+          },
+          {
+            "id": "ENCHANTED_DIAMOND",
+            "amount": 1215,
+            "lastUpdated": 1774975697573
+          },
+          {
+            "id": "VOLTA",
+            "amount": 0,
+            "lastUpdated": 1774977011497
+          },
+          {
+            "id": "TREASURITE",
+            "amount": 60,
+            "lastUpdated": 1774989364297
+          },
+          {
+            "id": "DIAMOND",
+            "amount": 10552,
+            "lastUpdated": 1774989364295
+          },
+          {
+            "id": "GOBLIN_EGG_BLUE",
+            "amount": 49,
+            "lastUpdated": 1775048861467
+          },
+          {
+            "id": "GOBLIN_EGG_YELLOW",
+            "amount": 252,
+            "lastUpdated": 1775048861484
+          },
+          {
+            "id": "GOBLIN_EGG_RED",
+            "amount": 79,
+            "lastUpdated": 1775048861484
+          },
+          {
+            "id": "GOBLIN_EGG_GREEN",
+            "amount": 611,
+            "lastUpdated": 1775048861484
+          },
+          {
+            "id": "GOBLIN_EGG",
+            "amount": 1291,
+            "lastUpdated": 1775048861461
+          },
+          {
+            "id": "ENCHANTED_BREAD",
+            "amount": 0,
+            "lastUpdated": 1775214495387
+          },
+          {
+            "id": "ENCHANTED_POISONOUS_POTATO",
+            "amount": 0,
+            "lastUpdated": 1775214495388
+          },
+          {
+            "id": "POLISHED_PUMPKIN",
+            "amount": 0,
+            "lastUpdated": 1775214495389
+          },
+          {
+            "id": "INK_SACK:2",
+            "amount": 0,
+            "lastUpdated": 1775214513882
+          },
+          {
+            "id": "CROPIE",
+            "amount": 50,
+            "lastUpdated": 1775214513882
+          },
+          {
+            "id": "GOLDEN_CARROT",
+            "amount": 0,
+            "lastUpdated": 1775214513883
+          },
+          {
+            "id": "HAY_BLOCK",
+            "amount": 18051,
+            "lastUpdated": 1775214513883
+          },
+          {
+            "id": "JACK_O_LANTERN",
+            "amount": 0,
+            "lastUpdated": 1775214513883
+          },
+          {
+            "id": "POISONOUS_POTATO",
+            "amount": 86,
+            "lastUpdated": 1775214513883
+          },
+          {
+            "id": "SQUASH",
+            "amount": 1,
+            "lastUpdated": 1775214513884
+          },
+          {
+            "id": "WHEAT",
+            "amount": 20160,
+            "lastUpdated": 1775214513884
+          },
+          {
+            "id": "COBBLESTONE",
+            "amount": 702,
+            "lastUpdated": 1775222007116
+          },
+          {
+            "id": "GLACITE",
+            "amount": 20910,
+            "lastUpdated": 1775222007117
+          },
+          {
+            "id": "STARFALL",
+            "amount": 68,
+            "lastUpdated": 1775222007118
+          },
+          {
+            "id": "TUNGSTEN",
+            "amount": 4581,
+            "lastUpdated": 1775222007146
+          },
+          {
+            "id": "UMBER",
+            "amount": 12375,
+            "lastUpdated": 1775222007146
+          },
+          {
+            "id": "COAL",
+            "amount": 43895,
+            "lastUpdated": 1775222007116
+          },
+          {
+            "id": "EMERALD",
+            "amount": 107,
+            "lastUpdated": 1775222007116
+          },
+          {
+            "id": "HARD_STONE",
+            "amount": 695,
+            "lastUpdated": 1775222007117
+          },
+          {
+            "id": "INK_SACK:4",
+            "amount": 4630,
+            "lastUpdated": 1775222007117
+          },
+          {
+            "id": "REDSTONE",
+            "amount": 35051,
+            "lastUpdated": 1775222007118
+          },
+          {
+            "id": "MITHRIL_ORE",
+            "amount": 0,
+            "lastUpdated": 1775222007117
+          },
+          {
+            "id": "OIL_BARREL",
+            "amount": 9,
+            "lastUpdated": 1775222007117
+          },
+          {
+            "id": "ENCHANTED_COBBLESTONE",
+            "amount": 5896,
+            "lastUpdated": 1775222008873
+          },
+          {
+            "id": "ENCHANTED_EMERALD",
+            "amount": 140,
+            "lastUpdated": 1775222008874
+          },
+          {
+            "id": "ENCHANTED_EMERALD_BLOCK",
+            "amount": 12,
+            "lastUpdated": 1775222008874
+          },
+          {
+            "id": "ENCHANTED_GLACITE",
+            "amount": 282,
+            "lastUpdated": 1775222008874
+          },
+          {
+            "id": "ENCHANTED_GLOWSTONE",
+            "amount": 0,
+            "lastUpdated": 1775222008874
+          },
+          {
+            "id": "ENCHANTED_LAPIS_LAZULI",
+            "amount": 596,
+            "lastUpdated": 1775222008874
+          },
+          {
+            "id": "ENCHANTED_MYCELIUM_CUBE",
+            "amount": 0,
+            "lastUpdated": 1775222008875
+          },
+          {
+            "id": "ENCHANTED_RED_SAND_CUBE",
+            "amount": 1,
+            "lastUpdated": 1775222008875
+          },
+          {
+            "id": "ENCHANTED_SULPHUR",
+            "amount": 2461,
+            "lastUpdated": 1775222008875
+          },
+          {
+            "id": "ENCHANTED_SULPHUR_CUBE",
+            "amount": 60,
+            "lastUpdated": 1775222008875
+          },
+          {
+            "id": "CONCENTRATED_STONE",
+            "amount": 6,
+            "lastUpdated": 1775222008873
+          },
+          {
+            "id": "ENCHANTED_COAL",
+            "amount": 7,
+            "lastUpdated": 1775222008873
+          },
+          {
+            "id": "ENCHANTED_HARD_STONE",
+            "amount": 945,
+            "lastUpdated": 1775222008874
+          },
+          {
+            "id": "ENCHANTED_MITHRIL",
+            "amount": 0,
+            "lastUpdated": 1775222008874
+          },
+          {
+            "id": "ENCHANTED_REDSTONE",
+            "amount": 1571,
+            "lastUpdated": 1775222008875
+          },
+          {
+            "id": "SAPLING:4",
+            "amount": 0,
+            "lastUpdated": 1775223855348
+          },
+          {
+            "id": "APPLE",
+            "amount": 4,
+            "lastUpdated": 1775223855349
+          },
+          {
+            "id": "BAMBOO",
+            "amount": 0,
+            "lastUpdated": 1775223855349
+          },
+          {
+            "id": "LOG:2",
+            "amount": 2079,
+            "lastUpdated": 1775223855356
+          },
+          {
+            "id": "SAPLING:2",
+            "amount": 254,
+            "lastUpdated": 1775223855356
+          },
+          {
+            "id": "LOG_2:1",
+            "amount": 979,
+            "lastUpdated": 1775223855356
+          },
+          {
+            "id": "SAPLING:5",
+            "amount": 16,
+            "lastUpdated": 1775223855356
+          },
+          {
+            "id": "DEEP_ROOT",
+            "amount": 0,
+            "lastUpdated": 1775223855370
+          },
+          {
+            "id": "FIG_LOG",
+            "amount": 20160,
+            "lastUpdated": 1775223855370
+          },
+          {
+            "id": "FLEXBONE",
+            "amount": 0,
+            "lastUpdated": 1775223855370
+          },
+          {
+            "id": "GILL_MEMBRANE",
+            "amount": 52,
+            "lastUpdated": 1775223855409
+          },
+          {
+            "id": "LOG:3",
+            "amount": 2310,
+            "lastUpdated": 1775223855409
+          },
+          {
+            "id": "SAPLING:3",
+            "amount": 0,
+            "lastUpdated": 1775223855409
+          },
+          {
+            "id": "LUSHLILAC",
+            "amount": 1681,
+            "lastUpdated": 1775223855409
+          },
+          {
+            "id": "MANGROVE_LOG",
+            "amount": 7394,
+            "lastUpdated": 1775223855449
+          },
+          {
+            "id": "LOG",
+            "amount": 158,
+            "lastUpdated": 1775223855449
+          },
+          {
+            "id": "SAPLING",
+            "amount": 558,
+            "lastUpdated": 1775223855449
+          },
+          {
+            "id": "SEA_LUMIES",
+            "amount": 1218,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "LOG:1",
+            "amount": 2262,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "SAPLING:1",
+            "amount": 0,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "STARLYN_PRIZE",
+            "amount": 1,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "STICK",
+            "amount": 0,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "STRETCHING_STICKS",
+            "amount": 61,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "STURDY_BONE",
+            "amount": 16,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "TENDER_WOOD",
+            "amount": 17621,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "VINESAP",
+            "amount": 128,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "WET_WATER",
+            "amount": 0,
+            "lastUpdated": 1775223855465
+          },
+          {
+            "id": "LOG_2",
+            "amount": 1771,
+            "lastUpdated": 1775223856592
+          },
+          {
+            "id": "GOLD_INGOT",
+            "amount": 4317,
+            "lastUpdated": 1775223863822
+          },
+          {
+            "id": "ENCHANTED_QUARTZ",
+            "amount": 141,
+            "lastUpdated": 1775227468069
+          },
+          {
+            "id": "QUARTZ",
+            "amount": 4155,
+            "lastUpdated": 1775231055179
+          },
+          {
+            "id": "BOX_OF_SEEDS",
+            "amount": 0,
+            "lastUpdated": 1775236342543
+          },
+          {
+            "id": "ENCHANTED_HUGE_MUSHROOM_2",
+            "amount": 26,
+            "lastUpdated": 1775236342544
+          },
+          {
+            "id": "ENCHANTED_SEEDS",
+            "amount": 2,
+            "lastUpdated": 1775236342544
+          },
+          {
+            "id": "ANCIENT_CLAW",
+            "amount": 2931,
+            "lastUpdated": 1775240074049
+          },
+          {
+            "id": "BLUE_SHARK_TOOTH",
+            "amount": 5,
+            "lastUpdated": 1775240074049
+          },
+          {
+            "id": "DARK_CANDY",
+            "amount": 0,
+            "lastUpdated": 1775240074049
+          },
+          {
+            "id": "ECTOPLASM",
+            "amount": 10,
+            "lastUpdated": 1775240074049
+          },
+          {
+            "id": "ENCHANTED_ANCIENT_CLAW",
+            "amount": 76,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "ENCHANTED_SHARK_FIN",
+            "amount": 0,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "FISHY_TREAT",
+            "amount": 1,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "GLACIAL_FRAGMENT",
+            "amount": 0,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "GREEN_CANDY",
+            "amount": 447,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "GREEN_GIFT",
+            "amount": 1,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "GRIFFIN_FEATHER",
+            "amount": 0,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "BLUE_ICE_HUNK",
+            "amount": 9,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "ICE_HUNK",
+            "amount": 89,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "MYTHOS_FRAGMENT",
+            "amount": 0,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "NURSE_SHARK_TOOTH",
+            "amount": 15,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "PARTY_GIFT",
+            "amount": 0,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "PUMPKIN_GUTS",
+            "amount": 0,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "PURPLE_CANDY",
+            "amount": 171,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "SHARK_FIN",
+            "amount": 431,
+            "lastUpdated": 1775240074050
+          },
+          {
+            "id": "SNOW_BALL",
+            "amount": 4,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "SPOOKY_SHARD",
+            "amount": 1,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "TIGER_SHARK_TOOTH",
+            "amount": 1,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "WALNUT",
+            "amount": 1,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "WEREWOLF_SKIN",
+            "amount": 19,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "WHITE_GIFT",
+            "amount": 5,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "WINTER_FRAGMENT",
+            "amount": 0,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "RED_GIFT",
+            "amount": 0,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "VOLCANIC_ROCK",
+            "amount": 0,
+            "lastUpdated": 1775240074051
+          },
+          {
+            "id": "TITANIUM_ORE",
+            "amount": 17882,
+            "lastUpdated": 1775245352187
+          },
+          {
+            "id": "ENCHANTED_TITANIUM",
+            "amount": 783,
+            "lastUpdated": 1775245364953
+          },
+          {
+            "id": "INK_SACK:3",
+            "amount": 20160,
+            "lastUpdated": 1775245723484
+          },
+          {
+            "id": "AGATHA_COUPON",
+            "amount": 494,
+            "lastUpdated": 1775258792965
+          },
+          {
+            "id": "WILD_ROSE",
+            "amount": 20159,
+            "lastUpdated": 1775302414696
+          },
+          {
+            "id": "ENCHANTED_BAKED_POTATO",
+            "amount": 1,
+            "lastUpdated": 1775308135829
+          },
+          {
+            "id": "BLAZE_ROD",
+            "amount": 7928,
+            "lastUpdated": 1775308137433
+          },
+          {
+            "id": "BONE",
+            "amount": 10109,
+            "lastUpdated": 1775308137433
+          },
+          {
+            "id": "GHAST_TEAR",
+            "amount": 526,
+            "lastUpdated": 1775308137433
+          },
+          {
+            "id": "SULPHUR",
+            "amount": 2896,
+            "lastUpdated": 1775308137433
+          },
+          {
+            "id": "MAGMA_CREAM",
+            "amount": 1430,
+            "lastUpdated": 1775308137433
+          },
+          {
+            "id": "ROTTEN_FLESH",
+            "amount": 163,
+            "lastUpdated": 1775308137434
+          },
+          {
+            "id": "SLIME_BALL",
+            "amount": 14124,
+            "lastUpdated": 1775308137434
+          },
+          {
+            "id": "SPIDER_EYE",
+            "amount": 6206,
+            "lastUpdated": 1775308137434
+          },
+          {
+            "id": "STRING",
+            "amount": 6038,
+            "lastUpdated": 1775308137434
+          },
+          {
+            "id": "CHILI_PEPPER",
+            "amount": 0,
+            "lastUpdated": 1775308138446
+          },
+          {
+            "id": "ENDER_PEARL",
+            "amount": 20144,
+            "lastUpdated": 1775314541953
+          },
+          {
+            "id": "MELON",
+            "amount": 101,
+            "lastUpdated": 1775325556864
+          },
+          {
+            "id": "PUMPKIN",
+            "amount": 108,
+            "lastUpdated": 1775325556864
+          },
+          {
+            "id": "NETHER_STALK",
+            "amount": 8377,
+            "lastUpdated": 1775325556864
+          },
+          {
+            "id": "CACTUS",
+            "amount": 360,
+            "lastUpdated": 1775325556863
+          },
+          {
+            "id": "SAND",
+            "amount": 2,
+            "lastUpdated": 1775325606987
+          },
+          {
+            "id": "SULPHUR_ORE",
+            "amount": 1503,
+            "lastUpdated": 1775325606988
+          },
+          {
+            "id": "GOLEM_POPPY",
+            "amount": 10,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "ARCHITECT_FIRST_DRAFT",
+            "amount": 6,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "GIANT_FRAGMENT_BIGFOOT",
+            "amount": 16,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "BONZO_FRAGMENT",
+            "amount": 99,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "DUNGEON_DECOY",
+            "amount": 489,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "DUNGEON_CHEST_KEY",
+            "amount": 18,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "FEL_PEARL",
+            "amount": 266,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "HEALING_TISSUE",
+            "amount": 152,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "INFLATABLE_JERRY",
+            "amount": 1772,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "GIANT_FRAGMENT_BOULDER",
+            "amount": 6,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "KISMET_FEATHER",
+            "amount": 0,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "GIANT_FRAGMENT_LASER",
+            "amount": 0,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "LIVID_FRAGMENT",
+            "amount": 24,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "MIMIC_FRAGMENT",
+            "amount": 303,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "SCARF_FRAGMENT",
+            "amount": 131,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "SPIRIT_LEAP",
+            "amount": 3276,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "SUPERBOOM_TNT",
+            "amount": 4274,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "THORN_FRAGMENT",
+            "amount": 119,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "DUNGEON_TRAP",
+            "amount": 900,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "WITHER_CATALYST",
+            "amount": 2,
+            "lastUpdated": 1775327995984
+          },
+          {
+            "id": "COMPACTED_SUNFLOWER",
+            "amount": 5,
+            "lastUpdated": 1775398366235
+          },
+          {
+            "id": "ENCHANTED_MELON_BLOCK",
+            "amount": 0,
+            "lastUpdated": 1775398366236
+          },
+          {
+            "id": "ENCHANTED_SAND",
+            "amount": 320,
+            "lastUpdated": 1775398939137
+          },
+          {
+            "id": "ENCHANTED_ICE",
+            "amount": 295,
+            "lastUpdated": 1775398939132
+          },
+          {
+            "id": "ENCHANTED_GOLD",
+            "amount": 0,
+            "lastUpdated": 1775398939132
+          },
+          {
+            "id": "ENCHANTED_IRON",
+            "amount": 4951,
+            "lastUpdated": 1775398941324
+          },
+          {
+            "id": "BIOFUEL",
+            "amount": 2,
+            "lastUpdated": 1775398942424
+          },
+          {
+            "id": "MYCEL",
+            "amount": 136,
+            "lastUpdated": 1775398942425
+          },
+          {
+            "id": "IRON_INGOT",
+            "amount": 4843,
+            "lastUpdated": 1775398953421
+          },
+          {
+            "id": "ENCHANTED_HAY_BALE",
+            "amount": 0,
+            "lastUpdated": 1775410214910
+          },
+          {
+            "id": "ENCHANTED_GOLDEN_CARROT",
+            "amount": 3,
+            "lastUpdated": 1775410214910
+          },
+          {
+            "id": "POTATO_ITEM",
+            "amount": 20159,
+            "lastUpdated": 1775415452186
+          },
+          {
+            "id": "CARROT_ITEM",
+            "amount": 20159,
+            "lastUpdated": 1775415452186
+          },
+          {
+            "id": "RED_MUSHROOM",
+            "amount": 20160,
+            "lastUpdated": 1775415452186
+          },
+          {
+            "id": "BROWN_MUSHROOM",
+            "amount": 20160,
+            "lastUpdated": 1775415452186
+          },
+          {
+            "id": "MOONFLOWER",
+            "amount": 188,
+            "lastUpdated": 1775415452186
+          },
+          {
+            "id": "DOUBLE_PLANT",
+            "amount": 20157,
+            "lastUpdated": 1775415452187
+          },
+          {
+            "id": "COMPOST",
+            "amount": 0,
+            "lastUpdated": 1775415456357
+          },
+          {
+            "id": "EGG",
+            "amount": 3,
+            "lastUpdated": 1775415513246
+          },
+          {
+            "id": "FEATHER",
+            "amount": 29,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "LEATHER",
+            "amount": 25,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "RABBIT_HIDE",
+            "amount": 3,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "RABBIT_FOOT",
+            "amount": 1,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "RAW_BEEF",
+            "amount": 24,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "RAW_CHICKEN",
+            "amount": 122,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "MUTTON",
+            "amount": 26,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "PORK",
+            "amount": 840,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "RABBIT",
+            "amount": 5,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "WOOL",
+            "amount": 23,
+            "lastUpdated": 1775415513247
+          },
+          {
+            "id": "ENCHANTED_HUGE_MUSHROOM_1",
+            "amount": 0,
+            "lastUpdated": 1775417115100
+          },
+          {
+            "id": "MUTANT_NETHER_STALK",
+            "amount": 3,
+            "lastUpdated": 1775417881101
+          },
+          {
+            "id": "CARNIVAL_TICKET",
+            "amount": 389,
+            "lastUpdated": 1775434665984
+          },
+          {
+            "id": "JACOBS_TICKET",
+            "amount": 33,
+            "lastUpdated": 1775434665985
+          },
+          {
+            "id": "SUGAR_CANE",
+            "amount": 1453,
+            "lastUpdated": 1775470543889
+          },
+          {
+            "id": "SEEDS",
+            "amount": 213,
+            "lastUpdated": 1775470545711
+          },
+          {
+            "id": "ENCHANTED_CACTUS",
+            "amount": 1,
+            "lastUpdated": 1775473084288
+          },
+          {
+            "id": "ENCHANTED_MELON",
+            "amount": 3915,
+            "lastUpdated": 1775473084289
+          },
+          {
+            "id": "ENCHANTED_SUGAR_CANE",
+            "amount": 4,
+            "lastUpdated": 1775489399336
+          },
+          {
+            "id": "ENCHANTED_COCOA",
+            "amount": 129,
+            "lastUpdated": 1775489399335
+          },
+          {
+            "id": "ENCHANTED_SUNFLOWER",
+            "amount": 388,
+            "lastUpdated": 1775489399336
+          },
+          {
+            "id": "ENCHANTED_CACTUS_GREEN",
+            "amount": 163,
+            "lastUpdated": 1775489399335
+          },
+          {
+            "id": "ENCHANTED_POTATO",
+            "amount": 203,
+            "lastUpdated": 1775489399336
+          },
+          {
+            "id": "ENCHANTED_NETHER_STALK",
+            "amount": 1472,
+            "lastUpdated": 1775489399336
+          },
+          {
+            "id": "ENCHANTED_CARROT",
+            "amount": 1005,
+            "lastUpdated": 1775489399335
+          },
+          {
+            "id": "ENCHANTED_SUGAR",
+            "amount": 357,
+            "lastUpdated": 1775489399336
+          },
+          {
+            "id": "ENCHANTED_COOKIE",
+            "amount": 0,
+            "lastUpdated": 1775489399335
+          },
+          {
+            "id": "ENCHANTED_BROWN_MUSHROOM",
+            "amount": 1067,
+            "lastUpdated": 1775489399335
+          },
+          {
+            "id": "ENCHANTED_RED_MUSHROOM",
+            "amount": 165,
+            "lastUpdated": 1775489399336
+          },
+          {
+            "id": "ENCHANTED_WHEAT",
+            "amount": 124,
+            "lastUpdated": 1775489399336
+          },
+          {
+            "id": "ENCHANTED_WILD_ROSE",
+            "amount": 4571,
+            "lastUpdated": 1775489399336
+          },
+          {
+            "id": "COMPACTED_MOONFLOWER",
+            "amount": 39,
+            "lastUpdated": 1775490579334
+          },
+          {
+            "id": "ENCHANTED_PUMPKIN",
+            "amount": 49,
+            "lastUpdated": 1775490579335
+          },
+          {
+            "id": "ENCHANTED_MOONFLOWER",
+            "amount": 24345,
+            "lastUpdated": 1775490579335
+          },
+          {
+            "id": "COMPACTED_WILD_ROSE",
+            "amount": 75,
+            "lastUpdated": 1775490595311
+          }
+        ]
+      }
+    }
+  }
+}

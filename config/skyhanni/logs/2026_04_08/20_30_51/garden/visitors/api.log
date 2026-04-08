@@ -1,0 +1,8 @@
+20:32:22 Visitor status change for '§aDusk': NEW -> WAITING (tooltipMissingItems)
+20:32:26 Visitor status change for '§aDusk': WAITING -> REFUSED (refused)
+20:32:28 Visitor status change for '§aTom': NEW -> WAITING (tooltipMissingItems)
+20:32:28 Visitor status change for '§aTom': WAITING -> READY (hasItems)
+20:32:29 Visitor status change for '§aTom': READY -> REFUSED (refused)
+20:34:08 Visitor status change for '§9Puzzler': NEW -> WAITING (tooltipMissingItems)
+20:34:22 Visitor status change for '§9Puzzler': WAITING -> READY (hasItems)
+20:34:22 Visitor status change for '§9Puzzler': READY -> ACCEPTED (accepted)

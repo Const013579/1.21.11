@@ -1,0 +1,40 @@
+filename = '!      §fp§dri§bsm §8[§f16§3x§8] [1.21].zip'
+name = 'prism - cotton candy'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21',
+    '1.21.1',
+    '1.21.1',
+    '1.21.10',
+    '1.21.10',
+    '1.21.2',
+    '1.21.2',
+    '1.21.3',
+    '1.21.3',
+    '1.21.4',
+    '1.21.4',
+    '1.21.5',
+    '1.21.5',
+    '1.21.6',
+    '1.21.6',
+    '1.21.7',
+    '1.21.7',
+    '1.21.8',
+    '1.21.8',
+    '1.21.9',
+    '1.21.9'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.1'
+
+[download]
+hash = '55ad5a02040a3b927427629516f4e02b1627ce77d56c68c8162c86da3ff2915edb4e21cdb7d7741955b27d64b8dd144d1fa4ffdc346685445ca14b34923d1602'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8uQL8L7B/versions/mQco3QZN/%21      §fp§dri§bsm §8%5B§f16§3x§8%5D %5B1.21%5D.zip'
+
+[update.modrinth]
+mod-id = '8uQL8L7B'
+version = 'mQco3QZN'

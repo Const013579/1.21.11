@@ -1,0 +1,40 @@
+{
+  "players": {
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "friends": {
+        "0220dff8-a109-4e18-bef1-699a405798f6": {
+          "name": "Candypat",
+          "bestFriend": false
+        },
+        "debb9e1f-6dcb-4f5b-83c2-91fd5388bb56": {
+          "name": "deadlyhoney",
+          "bestFriend": false
+        },
+        "fb3d9649-8a5b-4d5b-91b7-63db14b195ad": {
+          "name": "DeathStreeks",
+          "bestFriend": false
+        },
+        "e23e44f6-05f2-4f23-b65e-51b449dd0c0d": {
+          "name": "Dulkir",
+          "bestFriend": false
+        },
+        "1428b8af-819d-4455-a65c-d2e2d380651c": {
+          "name": "6arelyalive9",
+          "bestFriend": false
+        },
+        "7d8bda1e-28f1-451d-bc8f-d7f85f956379": {
+          "name": "acegaming20",
+          "bestFriend": false
+        },
+        "96a1833a-b218-4bd7-94d6-11ea9ed39862": {
+          "name": "Baldivong",
+          "bestFriend": false
+        },
+        "2e91a0b5-5e6c-4cc1-a764-225751a88c4e": {
+          "name": "BennettArthur",
+          "bestFriend": false
+        }
+      }
+    }
+  }
+}

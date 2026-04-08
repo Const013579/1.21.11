@@ -1,0 +1,209 @@
+{
+    "invScaleBool": false,
+    "inventoryScale": 1.0,
+    "macrosList": [
+        {
+            "keyBinding": 61,
+            "command": "/wardrobe"
+        },
+        {
+            "keyBinding": 91,
+            "command": "/p warp"
+        },
+        {
+            "keyBinding": -1,
+            "command": ""
+        },
+        {
+            "keyBinding": 0,
+            "command": ""
+        },
+        {
+            "keyBinding": 0,
+            "command": ""
+        },
+        {
+            "keyBinding": 0,
+            "command": ""
+        },
+        {
+            "keyBinding": 0,
+            "command": ""
+        },
+        {
+            "keyBinding": 0,
+            "command": ""
+        },
+        {
+            "keyBinding": 262,
+            "command": "/equipment"
+        },
+        {
+            "keyBinding": 0,
+            "command": ""
+        },
+        {
+            "keyBinding": 0,
+            "command": ""
+        },
+        {
+            "keyBinding": 0,
+            "command": ""
+        }
+    ],
+    "macrosSkyBlockOnly": false,
+    "aliasList": [
+        {
+            "alias": "",
+            "command": ""
+        },
+        {
+            "alias": "",
+            "command": ""
+        }
+    ],
+    "ignoreReverseThirdPerson": false,
+    "dynamicKey": 0,
+    "customBlockOutlines": false,
+    "blockOutlineThickness": 3,
+    "blockOutlineColor": 16777215,
+    "abiPhoneDND": false,
+    "abiPhoneCallerID": false,
+    "toolTipFeatures": true,
+    "tooltipScale": 1.0,
+    "statusEffectHidden": true,
+    "inactiveEffigyDisplay": false,
+    "disableExplosionParticles": true,
+    "hideArmorOverlay": true,
+    "hideHungerOverlay": true,
+    "animationPreset": {
+        "posX": 10,
+        "posY": 10,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "scale": 0.5,
+        "swingDuration": 16,
+        "cancelReEquip": false,
+        "rotationlessDrink": true
+    },
+    "duraCooldown": false,
+    "alarmTimeout": 0,
+    "arachneKeeperWaypoints": false,
+    "arachneSpawnTimer": true,
+    "bridgeFormatter": false,
+    "bridgeBotName": "Dilkur",
+    "bridgeNameColor": 16755200,
+    "positions": {
+        "SpeedHud": {
+            "xPos": 1,
+            "yPos": 1,
+            "scale": 1.6367052
+        },
+        "MovementHud": {
+            "xPos": 1,
+            "yPos": 1,
+            "scale": 1.5052
+        },
+        "hpHud": {
+            "xPos": 1,
+            "yPos": 1,
+            "scale": 1.108254
+        },
+        "defHud": {
+            "xPos": 1,
+            "yPos": 1,
+            "scale": 1.0927635
+        },
+        "stackHud": {
+            "xPos": 1,
+            "yPos": 1,
+            "scale": 1.2318832
+        },
+        "manaHud": {
+            "xPos": 1,
+            "yPos": 1,
+            "scale": 1.0893521
+        },
+        "visitors": {
+            "xPos": 35,
+            "yPos": 56,
+            "scale": 1.101687
+        },
+        "composter": {
+            "xPos": 1,
+            "yPos": 1,
+            "scale": 0.9619154
+        },
+        "pitch/yaw": {
+            "xPos": 1,
+            "yPos": 1,
+            "scale": 0.9619154
+        },
+        "speed_hud": {
+            "xPos": 92,
+            "yPos": 69,
+            "scale": 1.6367052
+        },
+        "movement_hud": {
+            "xPos": 32,
+            "yPos": 89,
+            "scale": 1.5052
+        },
+        "hp_hud": {
+            "xPos": 247,
+            "yPos": 85,
+            "scale": 1.2286775
+        },
+        "def_hud": {
+            "xPos": 43,
+            "yPos": 15,
+            "scale": 1.189786
+        },
+        "stack_hud": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.2318832
+        },
+        "mana_hud": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 1.2286775
+        },
+        "pitch_yaw": {
+            "xPos": 0,
+            "yPos": 0,
+            "scale": 0.9619154
+        }
+    },
+    "hudifyActionBar": false,
+    "showEHP": false,
+    "hideHeldItemTooltip": true,
+    "showEtherwarpPreview": true,
+    "etherwarpPreviewColor": -1711276033,
+    "etherwarpInvalidPreviewColor": -1996554240,
+    "announceMinis": true,
+    "boxMinis": true,
+    "attunementDisplay": true,
+    "hideFireOverlay": true,
+    "hideLightning": true,
+    "cleanBlaze": true,
+    "timeSlayerBoss": false,
+    "hideNonCrits": false,
+    "truncateDamage": false,
+    "hideCrits": false,
+    "visitorHud": false,
+    "showComposterInfo": false,
+    "slayerKillTime": true,
+    "visitorAlert": false,
+    "persistentVisitorAlert": false,
+    "brokenHypNotif": false,
+    "steakDisplay": true,
+    "ichorHighlight": true,
+    "speedHud": false,
+    "speedBpsHud": false,
+    "pitchYawDisplay": false,
+    "hideScoreboardNumbers": true,
+    "showPauseMenuButton": false
+}

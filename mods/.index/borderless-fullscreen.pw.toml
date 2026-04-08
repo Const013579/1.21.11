@@ -1,0 +1,17 @@
+filename = 'BorderlessFullscreen-v2.2.1-mc1.21.9.jar'
+name = 'Borderless Fullscreen'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.10', '1.21.10', '1.21.11', '1.21.11', '1.21.9', '1.21.9' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.2.1-1.21.9'
+
+[download]
+hash = '3b895bc9da165e6056c84a5d20ab9b040cbcc04a1ad16bd8a4cf1a17135c603356d0f9d29a65c01a52b4f832754c1b1e9fa7c02b178d9bd228b7438204d827fc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/UIexcMP1/versions/tD2fz6dI/BorderlessFullscreen-v2.2.1-mc1.21.9.jar'
+
+[update.modrinth]
+mod-id = 'UIexcMP1'
+version = 'tD2fz6dI'

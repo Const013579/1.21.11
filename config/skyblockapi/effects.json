@@ -1,0 +1,11 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "boosterCookieExpireTime": 1775907035575,
+        "godPotionDuration": 0
+      }
+    }
+  }
+}

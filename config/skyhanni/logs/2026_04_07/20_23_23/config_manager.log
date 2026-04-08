@@ -1,0 +1,178 @@
+20:23:24 Trying to load config from config/skyhanni/config.json
+20:23:24 load-config-now
+20:23:24 Loaded config from file
+20:23:24 Trying to load sacks from config/skyhanni/sacks.json
+20:23:24 load-sacks-now
+20:23:24 Loaded sacks from file
+20:23:24 Trying to load friends from config/skyhanni/friends.json
+20:23:24 load-friends-now
+20:23:24 Loaded friends from file
+20:23:24 Trying to load known_features from config/skyhanni/known_features.json
+20:23:24 load-known_features-now
+20:23:24 Loaded known_features from file
+20:23:24 Trying to load jacob_contests from config/skyhanni/jacob_contests.json
+20:23:24 load-jacob_contests-now
+20:23:24 Loaded jacob_contests from file
+20:23:24 Trying to load visual_words from config/skyhanni/visual_words.json
+20:23:24 Setting visual_words to be blank as it did not exist. It will be saved once something is written to it
+20:23:24 Trying to load pets from config/skyhanni/pets.json
+20:23:24 load-pets-now
+20:23:24 Loaded pets from file
+20:23:24 Trying to load storage from config/skyhanni/storage.json
+20:23:24 load-storage-now
+20:23:24 Loaded storage from file
+20:23:24 Trying to load routes from config/skyhanni/routes.json
+20:23:24 load-routes-now
+20:23:24 Loaded routes from file
+20:23:24 Trying to load custom_todos from config/skyhanni/custom_todos.json
+20:23:24 Setting custom_todos to be blank as it did not exist. It will be saved once something is written to it
+20:23:24 Trying to load sea_creature_settings from config/skyhanni/sea_creature_settings.json
+20:23:24 load-sea_creature_settings-now
+20:23:24 Loaded sea_creature_settings from file
+20:23:24 Trying to load achievements from config/skyhanni/achievements.json
+20:23:24 load-achievements-now
+20:23:24 Loaded achievements from file
+20:23:24 saveConfig: achievements loaded
+20:23:24 Saving achievements file
+20:23:24 Saved achievements file successfully
+20:23:24 saveConfig: achievements loaded
+20:23:24 Saving achievements file
+20:23:24 Saved achievements file successfully
+20:23:24 saveConfig: save file
+20:23:24 Saving sea_creature_settings file
+20:23:24 Saved sea_creature_settings file successfully
+20:23:24 saveConfig: save file
+20:23:24 Saving sea_creature_settings file
+20:23:24 Saved sea_creature_settings file successfully
+20:23:43 saveConfig: Updated known feature flags
+20:23:43 Saving known_features file
+20:23:43 Saved known_features file successfully
+20:23:43 saveConfig: Updated known feature flags
+20:23:43 Saving known_features file
+20:23:43 Saved known_features file successfully
+20:24:24 saveConfig: auto-save-60s
+20:24:24 Saving config file
+20:24:24 Saved config file successfully
+20:24:24 saveConfig: auto-save-60s
+20:24:24 Saving config file
+20:24:24 Saved config file successfully
+20:25:24 saveConfig: auto-save-60s
+20:25:24 Saving config file
+20:25:24 Saved config file successfully
+20:25:24 saveConfig: auto-save-60s
+20:25:24 Saving config file
+20:25:24 Saved config file successfully
+20:26:09 saveConfig: saving-data
+20:26:09 Saving pets file
+20:26:09 Saved pets file successfully
+20:26:09 saveConfig: saving-data
+20:26:09 Saving pets file
+20:26:09 Saved pets file successfully
+20:26:24 saveConfig: auto-save-60s
+20:26:24 Saving config file
+20:26:24 Saved config file successfully
+20:26:24 saveConfig: auto-save-60s
+20:26:24 Saving config file
+20:26:24 Saved config file successfully
+20:26:39 saveConfig: saving-data
+20:26:39 Saving pets file
+20:26:39 Saved pets file successfully
+20:26:39 saveConfig: saving-data
+20:26:39 Saving pets file
+20:26:39 Saved pets file successfully
+20:27:10 saveConfig: saving-data
+20:27:10 Saving pets file
+20:27:10 Saved pets file successfully
+20:27:10 saveConfig: saving-data
+20:27:10 Saving pets file
+20:27:10 Saved pets file successfully
+20:27:24 saveConfig: auto-save-60s
+20:27:24 Saving config file
+20:27:24 Saved config file successfully
+20:27:24 saveConfig: auto-save-60s
+20:27:24 Saving config file
+20:27:24 Saved config file successfully
+20:27:41 saveConfig: saving-data
+20:27:41 Saving pets file
+20:27:41 Saved pets file successfully
+20:27:41 saveConfig: saving-data
+20:27:41 Saving pets file
+20:27:41 Saved pets file successfully
+20:28:12 saveConfig: saving-data
+20:28:12 Saving pets file
+20:28:12 Saved pets file successfully
+20:28:12 saveConfig: saving-data
+20:28:12 Saving pets file
+20:28:12 Saved pets file successfully
+20:28:24 saveConfig: auto-save-60s
+20:28:24 Saving config file
+20:28:24 Saved config file successfully
+20:28:24 saveConfig: auto-save-60s
+20:28:24 Saving config file
+20:28:24 Saved config file successfully
+20:28:43 saveConfig: saving-data
+20:28:43 Saving pets file
+20:28:43 Saved pets file successfully
+20:28:43 saveConfig: saving-data
+20:28:43 Saving pets file
+20:28:43 Saved pets file successfully
+20:29:07 saveConfig: achievement progress update
+20:29:07 Saving achievements file
+20:29:07 Saved achievements file successfully
+20:29:07 saveConfig: achievement progress update
+20:29:07 Saving achievements file
+20:29:07 Saved achievements file successfully
+20:29:13 saveConfig: saving-data
+20:29:13 Saving pets file
+20:29:13 Saved pets file successfully
+20:29:13 saveConfig: saving-data
+20:29:13 Saving pets file
+20:29:13 Saved pets file successfully
+20:29:24 saveConfig: auto-save-60s
+20:29:24 Saving config file
+20:29:24 Saved config file successfully
+20:29:24 saveConfig: auto-save-60s
+20:29:24 Saving config file
+20:29:24 Saved config file successfully
+20:30:16 saveConfig: saving-data
+20:30:16 Saving pets file
+20:30:16 Saved pets file successfully
+20:30:16 saveConfig: saving-data
+20:30:16 Saving pets file
+20:30:16 Saved pets file successfully
+20:30:24 saveConfig: auto-save-60s
+20:30:24 Saving config file
+20:30:24 Saved config file successfully
+20:30:24 saveConfig: auto-save-60s
+20:30:24 Saving config file
+20:30:24 Saved config file successfully
+20:30:46 saveConfig: saving-data
+20:30:46 Saving pets file
+20:30:46 Saved pets file successfully
+20:30:46 saveConfig: saving-data
+20:30:46 Saving pets file
+20:30:46 Saved pets file successfully
+20:31:24 saveConfig: auto-save-60s
+20:31:24 Saving config file
+20:31:24 Saved config file successfully
+20:31:24 saveConfig: auto-save-60s
+20:31:24 Saving config file
+20:31:24 Saved config file successfully
+20:32:24 saveConfig: auto-save-60s
+20:32:24 Saving config file
+20:32:24 Saved config file successfully
+20:32:24 saveConfig: auto-save-60s
+20:32:24 Saving config file
+20:32:24 Saved config file successfully
+20:33:24 saveConfig: auto-save-60s
+20:33:24 Saving config file
+20:33:24 Saved config file successfully
+20:33:24 saveConfig: auto-save-60s
+20:33:24 Saving config file
+20:33:24 Saved config file successfully
+20:33:35 saveConfig: shutdown-hook
+20:33:35 Saving config file
+20:33:35 Saved config file successfully
+20:33:35 saveConfig: shutdown-hook
+20:33:35 Saving config file
+20:33:35 Saved config file successfully

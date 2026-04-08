@@ -1,0 +1,17 @@
+filename = 'SBO-0.2.1-beta+1.21.11-fabric.jar'
+name = 'SBO'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11', '1.21.11' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.2.1-beta-1.21.11'
+
+[download]
+hash = 'b485d3f6e8cd199cb86e247bd9ef3bf633949602bb7275b5a4f6bdae272fbc5b76b224aed02b04911fa2dea7b981ab04ba2eaaba06ecf9f63bc822b593c75478'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9lBqVbQF/versions/hVc8Dsnd/SBO-0.2.1-beta%2B1.21.11-fabric.jar'
+
+[update.modrinth]
+mod-id = '9lBqVbQF'
+version = 'hVc8Dsnd'

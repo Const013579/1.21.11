@@ -1,0 +1,996 @@
+{
+  "knownContests": [
+    {
+      "startTime": 1762049700000,
+      "crops": [
+        "MUSHROOM",
+        "PUMPKIN",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762053300000,
+      "crops": [
+        "PUMPKIN",
+        "CACTUS",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762056900000,
+      "crops": [
+        "NETHER_WART",
+        "WHEAT",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762060500000,
+      "crops": [
+        "CARROT",
+        "SUGAR_CANE",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762064100000,
+      "crops": [
+        "PUMPKIN",
+        "COCOA_BEANS",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762067700000,
+      "crops": [
+        "SUGAR_CANE",
+        "MELON",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762071300000,
+      "crops": [
+        "CACTUS",
+        "MUSHROOM",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762074900000,
+      "crops": [
+        "POTATO",
+        "CARROT",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762078500000,
+      "crops": [
+        "MELON",
+        "MUSHROOM",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762082100000,
+      "crops": [
+        "NETHER_WART",
+        "COCOA_BEANS",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762085700000,
+      "crops": [
+        "MUSHROOM",
+        "COCOA_BEANS",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762089300000,
+      "crops": [
+        "MELON",
+        "POTATO",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762092900000,
+      "crops": [
+        "SUGAR_CANE",
+        "PUMPKIN",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762096500000,
+      "crops": [
+        "SUGAR_CANE",
+        "POTATO",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762100100000,
+      "crops": [
+        "COCOA_BEANS",
+        "PUMPKIN",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762103700000,
+      "crops": [
+        "CARROT",
+        "NETHER_WART",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762107300000,
+      "crops": [
+        "POTATO",
+        "SUGAR_CANE",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762110900000,
+      "crops": [
+        "WHEAT",
+        "COCOA_BEANS",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762114500000,
+      "crops": [
+        "CACTUS",
+        "PUMPKIN",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762118100000,
+      "crops": [
+        "POTATO",
+        "NETHER_WART",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762121700000,
+      "crops": [
+        "MUSHROOM",
+        "CARROT",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762125300000,
+      "crops": [
+        "COCOA_BEANS",
+        "MELON",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762128900000,
+      "crops": [
+        "MUSHROOM",
+        "SUGAR_CANE",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762132500000,
+      "crops": [
+        "CARROT",
+        "CACTUS",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762136100000,
+      "crops": [
+        "MELON",
+        "COCOA_BEANS",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762139700000,
+      "crops": [
+        "MELON",
+        "PUMPKIN",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762143300000,
+      "crops": [
+        "COCOA_BEANS",
+        "WHEAT",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762146900000,
+      "crops": [
+        "SUGAR_CANE",
+        "POTATO",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762150500000,
+      "crops": [
+        "MUSHROOM",
+        "CARROT",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762154100000,
+      "crops": [
+        "CACTUS",
+        "POTATO",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762157700000,
+      "crops": [
+        "SUGAR_CANE",
+        "WHEAT",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762161300000,
+      "crops": [
+        "SUGAR_CANE",
+        "NETHER_WART",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762164900000,
+      "crops": [
+        "MELON",
+        "PUMPKIN",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762168500000,
+      "crops": [
+        "MUSHROOM",
+        "POTATO",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762172100000,
+      "crops": [
+        "MUSHROOM",
+        "NETHER_WART",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762175700000,
+      "crops": [
+        "SUGAR_CANE",
+        "COCOA_BEANS",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762179300000,
+      "crops": [
+        "MELON",
+        "CACTUS",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762182900000,
+      "crops": [
+        "CACTUS",
+        "WHEAT",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762186500000,
+      "crops": [
+        "CARROT",
+        "PUMPKIN",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762190100000,
+      "crops": [
+        "POTATO",
+        "NETHER_WART",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762193700000,
+      "crops": [
+        "NETHER_WART",
+        "POTATO",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762197300000,
+      "crops": [
+        "COCOA_BEANS",
+        "SUGAR_CANE",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762200900000,
+      "crops": [
+        "WHEAT",
+        "CACTUS",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762204500000,
+      "crops": [
+        "NETHER_WART",
+        "PUMPKIN",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762208100000,
+      "crops": [
+        "WHEAT",
+        "COCOA_BEANS",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762211700000,
+      "crops": [
+        "MUSHROOM",
+        "SUGAR_CANE",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762215300000,
+      "crops": [
+        "CARROT",
+        "WHEAT",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762218900000,
+      "crops": [
+        "NETHER_WART",
+        "CACTUS",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762222500000,
+      "crops": [
+        "COCOA_BEANS",
+        "PUMPKIN",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762226100000,
+      "crops": [
+        "COCOA_BEANS",
+        "PUMPKIN",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762229700000,
+      "crops": [
+        "MUSHROOM",
+        "CARROT",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762233300000,
+      "crops": [
+        "POTATO",
+        "MELON",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762236900000,
+      "crops": [
+        "CACTUS",
+        "POTATO",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762240500000,
+      "crops": [
+        "NETHER_WART",
+        "COCOA_BEANS",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762244100000,
+      "crops": [
+        "WHEAT",
+        "PUMPKIN",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762247700000,
+      "crops": [
+        "POTATO",
+        "CARROT",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762251300000,
+      "crops": [
+        "WHEAT",
+        "MELON",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762254900000,
+      "crops": [
+        "SUGAR_CANE",
+        "MUSHROOM",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762258500000,
+      "crops": [
+        "MELON",
+        "MUSHROOM",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762262100000,
+      "crops": [
+        "COCOA_BEANS",
+        "NETHER_WART",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762265700000,
+      "crops": [
+        "PUMPKIN",
+        "WHEAT",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762269300000,
+      "crops": [
+        "MUSHROOM",
+        "WHEAT",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762272900000,
+      "crops": [
+        "CACTUS",
+        "PUMPKIN",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762276500000,
+      "crops": [
+        "NETHER_WART",
+        "COCOA_BEANS",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762280100000,
+      "crops": [
+        "NETHER_WART",
+        "PUMPKIN",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762283700000,
+      "crops": [
+        "COCOA_BEANS",
+        "CARROT",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762287300000,
+      "crops": [
+        "WHEAT",
+        "MUSHROOM",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762290900000,
+      "crops": [
+        "COCOA_BEANS",
+        "PUMPKIN",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762294500000,
+      "crops": [
+        "CARROT",
+        "POTATO",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762298100000,
+      "crops": [
+        "MUSHROOM",
+        "SUGAR_CANE",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762301700000,
+      "crops": [
+        "COCOA_BEANS",
+        "SUGAR_CANE",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762305300000,
+      "crops": [
+        "CACTUS",
+        "PUMPKIN",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762308900000,
+      "crops": [
+        "NETHER_WART",
+        "POTATO",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762312500000,
+      "crops": [
+        "SUGAR_CANE",
+        "CARROT",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762316100000,
+      "crops": [
+        "MUSHROOM",
+        "WHEAT",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762319700000,
+      "crops": [
+        "PUMPKIN",
+        "MELON",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762323300000,
+      "crops": [
+        "WHEAT",
+        "CACTUS",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762326900000,
+      "crops": [
+        "POTATO",
+        "SUGAR_CANE",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762330500000,
+      "crops": [
+        "CARROT",
+        "PUMPKIN",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762334100000,
+      "crops": [
+        "PUMPKIN",
+        "CACTUS",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762337700000,
+      "crops": [
+        "CARROT",
+        "NETHER_WART",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762341300000,
+      "crops": [
+        "MUSHROOM",
+        "MELON",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762344900000,
+      "crops": [
+        "CACTUS",
+        "MELON",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762348500000,
+      "crops": [
+        "SUGAR_CANE",
+        "CARROT",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762352100000,
+      "crops": [
+        "MUSHROOM",
+        "WHEAT",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762355700000,
+      "crops": [
+        "SUGAR_CANE",
+        "MELON",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762359300000,
+      "crops": [
+        "CACTUS",
+        "POTATO",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762362900000,
+      "crops": [
+        "PUMPKIN",
+        "CARROT",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762366500000,
+      "crops": [
+        "NETHER_WART",
+        "POTATO",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762370100000,
+      "crops": [
+        "MUSHROOM",
+        "COCOA_BEANS",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762373700000,
+      "crops": [
+        "CARROT",
+        "WHEAT",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762377300000,
+      "crops": [
+        "MELON",
+        "PUMPKIN",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762380900000,
+      "crops": [
+        "COCOA_BEANS",
+        "MUSHROOM",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762384500000,
+      "crops": [
+        "CACTUS",
+        "CARROT",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762388100000,
+      "crops": [
+        "SUGAR_CANE",
+        "CACTUS",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762391700000,
+      "crops": [
+        "WHEAT",
+        "MELON",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762395300000,
+      "crops": [
+        "NETHER_WART",
+        "COCOA_BEANS",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762398900000,
+      "crops": [
+        "POTATO",
+        "COCOA_BEANS",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762402500000,
+      "crops": [
+        "MUSHROOM",
+        "WHEAT",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762406100000,
+      "crops": [
+        "PUMPKIN",
+        "SUGAR_CANE",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762409700000,
+      "crops": [
+        "POTATO",
+        "CACTUS",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762413300000,
+      "crops": [
+        "PUMPKIN",
+        "NETHER_WART",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762416900000,
+      "crops": [
+        "CARROT",
+        "MUSHROOM",
+        "MELON"
+      ]
+    },
+    {
+      "startTime": 1762420500000,
+      "crops": [
+        "CARROT",
+        "NETHER_WART",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762424100000,
+      "crops": [
+        "POTATO",
+        "PUMPKIN",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "startTime": 1762427700000,
+      "crops": [
+        "CACTUS",
+        "SUGAR_CANE",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762431300000,
+      "crops": [
+        "POTATO",
+        "MUSHROOM",
+        "WHEAT"
+      ]
+    },
+    {
+      "startTime": 1762434900000,
+      "crops": [
+        "CACTUS",
+        "CARROT",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762438500000,
+      "crops": [
+        "MELON",
+        "COCOA_BEANS",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762442100000,
+      "crops": [
+        "POTATO",
+        "SUGAR_CANE",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762445700000,
+      "crops": [
+        "WHEAT",
+        "MUSHROOM",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762449300000,
+      "crops": [
+        "CARROT",
+        "MELON",
+        "NETHER_WART"
+      ]
+    },
+    {
+      "startTime": 1762452900000,
+      "crops": [
+        "MELON",
+        "PUMPKIN",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762456500000,
+      "crops": [
+        "MUSHROOM",
+        "COCOA_BEANS",
+        "SUGAR_CANE"
+      ]
+    },
+    {
+      "startTime": 1762460100000,
+      "crops": [
+        "WHEAT",
+        "CACTUS",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762463700000,
+      "crops": [
+        "NETHER_WART",
+        "SUGAR_CANE",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762467300000,
+      "crops": [
+        "MUSHROOM",
+        "POTATO",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762470900000,
+      "crops": [
+        "COCOA_BEANS",
+        "WHEAT",
+        "CACTUS"
+      ]
+    },
+    {
+      "startTime": 1762474500000,
+      "crops": [
+        "CARROT",
+        "WHEAT",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "startTime": 1762478100000,
+      "crops": [
+        "CACTUS",
+        "MUSHROOM",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762481700000,
+      "crops": [
+        "NETHER_WART",
+        "MELON",
+        "POTATO"
+      ]
+    },
+    {
+      "startTime": 1762485300000,
+      "crops": [
+        "MELON",
+        "CACTUS",
+        "COCOA_BEANS"
+      ]
+    },
+    {
+      "startTime": 1762488900000,
+      "crops": [
+        "SUGAR_CANE",
+        "WHEAT",
+        "CARROT"
+      ]
+    },
+    {
+      "startTime": 1762492500000,
+      "crops": [
+        "POTATO",
+        "NETHER_WART",
+        "MUSHROOM"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+20:25:53 `0elrmy493i`33368 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-17.0, y=73.49375, z=-36.625)
+ DistanceC: 22.72623910531624
+Relative Position: LorenzVec(x=-22.72623910531624, y=1.4937500000000057, z=-22.061470999561955)
+ }
+20:26:04 `Farmer`7598596 missed {
+ is already Found: false).
+ Position: LorenzVec(x=5.5, y=63.5, z=9.5)
+ DistanceC: 7.170393245141705
+Relative Position: LorenzVec(x=-0.12695549342541046, y=-97.5, z=7.170393245141705)
+ }
+20:26:25 `7t9fg21666`28007 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-17.0, y=73.49375, z=-36.625)
+ DistanceC: 22.243127053151035
+Relative Position: LorenzVec(x=-22.243127053151035, y=1.4937500000000057, z=-20.81279728038447)
+ }

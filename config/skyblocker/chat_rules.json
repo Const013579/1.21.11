@@ -1,0 +1,324 @@
+{
+  "rules": [
+    {
+      "name": "Profile ID",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Profile ID: 6b884a95-5692-4318-97d9-7fa0737ed675",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "WD4",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Blacklisted modifications are a bannable offense!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "WD3",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Staff have banned an additional",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "WD2",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Watchdog has banned",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "WD1",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "[WATCHDOG ANNOUNCEMENT]",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You have reached the maximum num",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You have reached the maximum number of Dropped Items allowed on your island.",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You have reached the maximum num",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You have reached the maximum number of Slimes allowed on your island.",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Can\u0027t find a player by the ",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Can\u0027t find a player by the name of",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "The Duke\u0027s Flaming Fist hit",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "The Duke\u0027s Flaming Fist hit you for",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You attacked from outside the Fl",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You attacked from outside the Flame Domain! Your attack was nullified!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Ashfang\u0027s Scorched Barrier ",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Ashfang\u0027s Scorched Barrier hit you for",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Ashfang Underling can only be da",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Ashfang Underling can only be damaged by Non-Melee Attacks.",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Barbarian Duke\u0027s Leap damag",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Barbarian Duke\u0027s Leap damaged and stunned you for",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Ashfang Follower Cryogeni",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Ashfang Follower\u0027s Cryogenic Blast hit you for",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Ashfang Follower can only be dam",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Ashfang Follower can only be damaged",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Your attack was nullified by the",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Your attack was nullified by the Scorch",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You are too cold to use abilitie",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You are too cold to use abilities!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Noxious Ash Cloud hit you for",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Noxious Ash Cloud hit you for",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "RARE DROP! Netherrack-Looking Su",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "RARE DROP! Netherrack-Looking Sunshade",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Your hit was reduced by Hellion ",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Your hit was reduced by Hellion Shield!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Strike using the",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Strike using the",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "from playing SkyBlock!",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "from playing SkyBlock!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You used your Pickobulus Pickaxe",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You used your Pickobulus Pickaxe Ability!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You were tipped by",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You were tipped by",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "Your Pickobulus destroyed",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "Your Pickobulus destroyed",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You have successfully picked the",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You have successfully picked the lock on this chest!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "The wind has changed direction!",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "The wind has changed direction!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You are playing on profile: Coco",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You are playing on profile: Coconut (Co-op)",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "There are blocks in the way!",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "There are blocks in the way!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "GEXP from playing SkyBlock!",
+      "enabled": true,
+      "partialMatch": true,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "GEXP from playing SkyBlock!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "COMPACT! You found an",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "COMPACT! You found an",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
+      "name": "You tipped",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You tipped",
+      "locations": [],
+      "hideOriginalMessage": true
+    }
+  ]
+}

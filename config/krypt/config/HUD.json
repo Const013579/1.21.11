@@ -1,0 +1,64 @@
+{
+  "layouts": {
+    "Fire Freeze Timer": [
+      20.0,
+      20.0,
+      1.0
+    ],
+    "Breaker Charge Display": [
+      20.0,
+      20.0,
+      1.0
+    ],
+    "Mask Timers": [
+      164.0,
+      0.0,
+      1.0
+    ],
+    "Room Name": [
+      20.0,
+      20.0,
+      1.0
+    ],
+    "Secrets Display": [
+      588.5,
+      505.0,
+      1.0
+    ],
+    "Freeze Indicator": [
+      20.0,
+      20.0,
+      1.0
+    ],
+    "Split Timers": [
+      20.0,
+      20.0,
+      1.0
+    ],
+    "Spring Boots Overlay": [
+      20.0,
+      20.0,
+      1.0
+    ],
+    "Tick Timers": [
+      20.0,
+      20.0,
+      1.0
+    ],
+    "Dungeon Map": [
+      0.0,
+      -0.25,
+      1.1000026
+    ],
+    "Ice Spray Timer": [
+      20.0,
+      20.0,
+      1.0
+    ],
+    "Quiz Solver": [
+      20.0,
+      20.0,
+      1.0
+    ]
+  }
+}

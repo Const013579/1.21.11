@@ -1,0 +1,21 @@
+20:30:52 SkyHanni Repo auto loading on init
+20:30:52 fetchAndUnpackRepo
+20:30:52 prepCleanRepoFileSystem
+20:30:52 deleteRecursively
+20:30:52 createAndClean
+20:30:52 mkdirs
+20:30:52 createNewFile
+20:30:52 done with prepCleanRepoFileSystem
+20:30:52 downloadCommitZipToFile
+20:30:52 loadFromZip
+20:30:52 loadFromZip
+20:30:52 zipFile entries collect
+20:30:52 done writing zip entries (0 empty entries skipped)
+20:30:52 writeToFile: fetchAndUnpackRepo
+20:30:52 reloadRepository
+20:30:52 extraReloadCoroutineWork
+20:30:52 posting events: RepositoryReloadEvent
+20:30:52 post done
+20:30:52 transitionAfterReload
+20:30:52 transitionAfterReload done
+20:30:52 done reloading sh repo

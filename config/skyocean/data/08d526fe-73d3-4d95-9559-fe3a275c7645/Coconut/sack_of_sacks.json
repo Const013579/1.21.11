@@ -1,0 +1,1182 @@
+{
+  "@skyocean:version": 0,
+  "@skyocean:data": [
+    {
+      "id": "minecraft:player_head",
+      "count": 1,
+      "components": {
+        "minecraft:tooltip_display": {
+          "hidden_components": [
+            "minecraft:jukebox_playable",
+            "minecraft:painting/variant",
+            "minecraft:map_id",
+            "minecraft:fireworks",
+            "minecraft:attribute_modifiers",
+            "minecraft:unbreakable",
+            "minecraft:written_book_content",
+            "minecraft:banner_patterns",
+            "minecraft:trim",
+            "minecraft:potion_contents",
+            "minecraft:block_entity_data",
+            "minecraft:dyed_color"
+          ]
+        },
+        "minecraft:custom_name": {
+          "text": "",
+          "extra": [
+            {
+              "text": "Small Agronomy Sack",
+              "color": "green"
+            }
+          ],
+          "italic": false
+        },
+        "minecraft:lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Item pickups go directly into your",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "sacks.",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Items: ",
+                "color": "gray"
+              },
+              {
+                "text": "Brown Mushroom",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Cactus",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Cactus Green",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Carrot",
+                "color": "green"
+              },
+              {
+                "text": ",",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Cocoa Beans",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Compost",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Cropie",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Golden Carrot",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Hay Bale",
+                "color": "green"
+              },
+              {
+                "text": ",",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Jack o\u0027 Lantern",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Melon Slice",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Nether Wart",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Poisonous",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Potato",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Potato",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Pumpkin",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Red Mushroom",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Seeds",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Squash",
+                "color": "green"
+              },
+              {
+                "text": ",",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Sugar Cane",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Wheat",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Capacity: ",
+                "color": "gray"
+              },
+              {
+                "text": "2,240 per item",
+                "color": "yellow"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Sacks sum their capacity.",
+                "color": "dark_gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Right Click to open sack!",
+                "color": "yellow"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "UNCOMMON",
+                "bold": true,
+                "color": "green"
+              }
+            ],
+            "italic": false
+          }
+        ],
+        "minecraft:profile": {
+          "id": [
+            -184541119,
+            -86623436,
+            -1542397969,
+            1858887616
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "ewogICJ0aW1lc3RhbXAiIDogMTYxNTAzODQ5ODI5NiwKICAicHJvZmlsZUlkIiA6ICI4MzdjZjgzZGJiZGU0OTUxOWI1ZGEzZTZhY2E1ZDBkMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJGYXJkaW5fTmV0aGVyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJhYjg3OWUxZTU5MDA0MTE0NmJjNzhjMDE4YWY1ODc3ZDM5ZTU0NzVlYjdkYjM2OGZjYWYyYWNkYTM3MzgzM2QiCiAgICB9CiAgfQp9",
+              "signature": "PrShfrgN59l3B07Z7ul52o1JRRuinVjOXNq07kxRvSz/qbeDhYMg+B74romh+7d/jSXYfGrmjW9Rw7IK8OoV8Bg5T+9jpVFUmOMGvQE/Xpi9kIaf7pPoGLlDQ700/dVMPYbmLb9zCiF7GRl/7YnI/p3Acp4JSl1x3e33vu8RYqQZa2wVOtbhLOY2Te9aq3U146xFPl8e/LUkFGfRQ4cKwRj9JuVFI7tyqdC0mxedbM5eWPfJUuUELMK4k/G2DhPJlXNa0wvk+ywpL0Y6I7vOjrVARFj5jb/1HokY5Pknjc7iHWvZuT7g789khYkFvUOe8d71Iyspih0O66pha+8/XrYTvG+K/2MQTt5eOWzul87OaghoX47iJKMCsmXUkJ+/zLRtPf/d8uXjIyDAcGzXtPyb2MxxIsmzqn94VSKh37bQT1f4XaXhkT/b8cFJZONosgAZn4DJgUywOQ8xDodEmWuig6Ohee7GH9SXWsuGUslDt7QBhygSaJNyAs8yrr6GoARtPfmM5bJQGr5Ipoj7qeV7vQ5HJga2+akV1vsiftUH6erwTQb0LccZG5u1zhAkmtfcYGSVuoU8Ncng87ycJHHZfSK00p3lFi0eyreiGca2i8fEYSeNAfwIm0fzRhXOCuoTK+XNrKLlCiu8638GlbRXkhtsSmWY38vaSqmKnNU\u003d"
+            }
+          ]
+        },
+        "minecraft:custom_data": {
+          "uuid": "61660c3b-8414-491e-aac5-6bd23eaea21d",
+          "timestamp": 1681326180000,
+          "id": "SMALL_AGRONOMY_SACK"
+        }
+      }
+    },
+    {
+      "id": "minecraft:player_head",
+      "count": 1,
+      "components": {
+        "minecraft:tooltip_display": {
+          "hidden_components": [
+            "minecraft:jukebox_playable",
+            "minecraft:painting/variant",
+            "minecraft:map_id",
+            "minecraft:fireworks",
+            "minecraft:attribute_modifiers",
+            "minecraft:unbreakable",
+            "minecraft:written_book_content",
+            "minecraft:banner_patterns",
+            "minecraft:trim",
+            "minecraft:potion_contents",
+            "minecraft:block_entity_data",
+            "minecraft:dyed_color"
+          ]
+        },
+        "minecraft:custom_name": {
+          "text": "",
+          "extra": [
+            {
+              "text": "Large Enchanted Mining Sack",
+              "color": "dark_purple"
+            }
+          ],
+          "italic": false
+        },
+        "minecraft:lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Item pickups go directly into your",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "sacks.",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "This sack can contain all enchanted versions",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "of these materials:",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Coal",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Cobblestone",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Diamond",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Emerald",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "End Stone",
+                "color": "green"
+              },
+              {
+                "text": ",",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Flint",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Glacite",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Glowstone Dust",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Gold Ingot",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Hard",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Stone",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Iron Ingot",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Lapis Lazuli",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Mithril",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Mycelium",
+                "color": "green"
+              },
+              {
+                "text": ",",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Nether Quartz",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Netherrack",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Obsidian",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Red Sand",
+                "color": "green"
+              },
+              {
+                "text": ",",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Redstone Dust",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Sand",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Sulphur",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Titanium",
+                "color": "green"
+              },
+              {
+                "text": ",",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Tungsten",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Umber",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Capacity: ",
+                "color": "gray"
+              },
+              {
+                "text": "20,160 per item",
+                "color": "yellow"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Sacks sum their capacity.",
+                "color": "dark_gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Right Click to open sack!",
+                "color": "yellow"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "EPIC",
+                "bold": true,
+                "color": "dark_purple"
+              }
+            ],
+            "italic": false
+          }
+        ],
+        "minecraft:profile": {
+          "id": [
+            -1262109219,
+            1686780650,
+            -1835361540,
+            -1641399722
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0NTMyMDMxNywKICAicHJvZmlsZUlkIiA6ICI1OGZmZWI5NTMxNGQ0ODcwYTQwYjVjYjQyZDRlYTU5OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTa2luREJuZXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWVkYzY5ZmVmYWQxODRlZThjOTE4NjkyOGRhOTgyYWRkZmQ3ODNiZWQ5OGQ5NTA4MzQwOGJmNDE5ZTBjY2NkMCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+              "signature": "sFPlABiTkHy+weZ4KTBr6Xax+mJ4WLVD2UdKEfm98qV34PSYLfa3AGcVgZw/zcqN8Qz9lAWHg63ya/97tPDUQ9FI/ibvphuOilJNGmEb2/U+sNMYTIea6BKm0Z46nONOZ/fjy1MCLhjvYXZCtZGyzguZfqKe4zK/XKDejFZcrVGnj5ciYss1x8nYFRTHNFswGkFsiZ4ZiMtkdnISER0p80enF7P/eUT7J3EdloAgar+dbTCYb+fq8m7XW0Bm3uZhO2KYX8haxdcdzqgwCwKgHbvsXEOU/kJnsFCY7hU4H/FRVbSPsfE62f5xRjnkILU0x3C4ch+RcCCi2OjPpqDfMdnDS37xdWHtVhPIqbe7AV6u5fJRoDJjpXOkPZBDqmK/Dxdzq7lSdtGBIPp2c6O8zFIo/PEgP2YfXYi5BrW00SbvBrVt5CaIbcLwv9EUJofgwKSsc12yQIewEjasUg61QBLV/iXM67/3+oJSeQwnr0PEdreFNIOHlTpcYief0DxQUF4oFko81kWgaepASafjyKYdjCI/wAaRWeQyyf9ofeFYP6FOD+vTiwWu/Anql8tMeh64426Jth36AWl9NIbDLyDHCYZ6zuHSryRxGX5efS+QpfaX3ki7i08RPk8kEXUFRV6pra05ZHwfCoL5njehTMGQi2CR/fpDG6SgdsH51oc\u003d"
+            }
+          ]
+        },
+        "minecraft:custom_data": {
+          "uuid": "0f84f691-ffaf-4be2-8f37-43116904d480",
+          "timestamp": 1732996675410,
+          "id": "LARGE_ENCHANTED_MINING_SACK"
+        }
+      }
+    },
+    {
+      "id": "minecraft:player_head",
+      "count": 1,
+      "components": {
+        "minecraft:tooltip_display": {
+          "hidden_components": [
+            "minecraft:jukebox_playable",
+            "minecraft:painting/variant",
+            "minecraft:map_id",
+            "minecraft:fireworks",
+            "minecraft:attribute_modifiers",
+            "minecraft:unbreakable",
+            "minecraft:written_book_content",
+            "minecraft:banner_patterns",
+            "minecraft:trim",
+            "minecraft:potion_contents",
+            "minecraft:block_entity_data",
+            "minecraft:dyed_color"
+          ]
+        },
+        "minecraft:custom_name": {
+          "text": "",
+          "extra": [
+            {
+              "text": "Large Foraging Sack",
+              "color": "dark_purple"
+            }
+          ],
+          "italic": false
+        },
+        "minecraft:lore": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Item pickups go directly into your",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "sacks.",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Items: ",
+                "color": "gray"
+              },
+              {
+                "text": "Acacia Log",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Acacia Sapling",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Apple",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Bamboo",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Birch",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Log",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Birch Sapling",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Dark Oak Log",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Dark Oak Sapling",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Deep",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Root",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Fig Log",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Flexbone",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Gill Membrane",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Jungle Log",
+                "color": "green"
+              },
+              {
+                "text": ",",
+                "color": "gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "",
+                "color": "gray"
+              },
+              {
+                "text": "Jungle Sapling",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Lushlilac",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Mangrove Log",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Oak Log",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Oak",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Sapling",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Sea Lumies",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Spruce Log",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Spruce Sapling",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Starlyn",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Prize",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Stick",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Stretching Sticks",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Sturdy Bone",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Tender",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Wood",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Vinesap",
+                "color": "green"
+              },
+              {
+                "text": ", ",
+                "color": "gray"
+              },
+              {
+                "text": "Wet Water",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Capacity: ",
+                "color": "gray"
+              },
+              {
+                "text": "20,160 per item",
+                "color": "yellow"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Sacks sum their capacity.",
+                "color": "dark_gray"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Right Click to open sack!",
+                "color": "yellow"
+              }
+            ],
+            "italic": false
+          },
+          {
+            "text": "",
+            "italic": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "EPIC",
+                "bold": true,
+                "color": "dark_purple"
+              }
+            ],
+            "italic": false
+          }
+        ],
+        "minecraft:profile": {
+          "id": [
+            -1203572142,
+            -1748746281,
+            -1231975865,
+            -501166845
+          ],
+          "properties": [
+            {
+              "name": "textures",
+              "value": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0NTI4Mzc4NywKICAicHJvZmlsZUlkIiA6ICIzZGE2ZDgxOTI5MTY0MTNlODhlNzg2MjQ3NzA4YjkzZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJGZXJTdGlsZSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yYzZlMjRkZjQ5OGJhNGE1ODljMjU5ZDlmYzBkM2RiMzQ4ZjkzY2RmMjZhNWZlNDYxNTcxYzFkYTcwNmVmYWYzIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0\u003d",
+              "signature": "q6MtQXzr2/vSZG7qqmwP3CerAGGK3kG5iotKZFsIJlNEuCPb+PC7WyNdeYG6pULYYpKsJe3wOQ5X90iBP1c6gSaFsRrfC0Vs2TzF0TubSAQQkmc2bt+c2YWBT+d/0CnsVyBtMc7Dasq1DRZgPjEdZk++XmCHgjxbgH8kOkj8l/SrRuUrtkgVBOL4E62imtrvIahBX95rasy1bya0Ru0nX61Iv2H72BvLFKIxrZC3cEC+967Ie8EdPs9J577TpTqfz2OSvLmQldRqu/yLNEu5EQ3IvBSFLJ+g40e8LoiyEhxHTLLSSrKm8RxZ0dQ7DwT8YPH3RAXifFwSXWLQiKa68Xxnalj74oHzlpV0O9tJKyDUCS+eBiQQKvcsx26+4DGD+pZ0jW/1NE3ZeYwTo8nh2mMvXruBGWmJElsEKlOCb3LTb6KoF74eG+4Iyt/yeSnyGLf5PUjRpS/uu50QTJbiMbEG5wqKrzh53UCRSgGD3yDiWoT0PFeE8TN+nLGk+6Xbc+pvf7sGx103zIKpDoXxpfmrokQ/1DGECiZ6vR0ye7VSZtwA6vcq6+hv86MEBMo4PW1waLJ74g8wOQe12K41ZVtQ6k5RY1aKct7m8sVGh+MGx5COEkx2nDV+zpszNIgn6AVvjvqSb1QLU0aNKH+RWWyOn7aTOv1KnZh0G+f+KWM\u003d"
+            }
+          ]
+        },
+        "minecraft:custom_data": {
+          "uuid": "3e10dfae-e7d6-48e8-bb60-02ceb2b033c6",
+          "timestamp": 1751425681029,
+          "id": "LARGE_FORAGING_SACK"
+        }
+      }
+    }
+  ]
+}

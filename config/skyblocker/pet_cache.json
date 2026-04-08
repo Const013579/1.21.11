@@ -1,0 +1,64 @@
+{
+  "0220dff8a1094e18bef1699a405798f6": {
+    "bf241f8a-047e-4f56-9015-5b180dfd58b6": {
+      "type": "MONKEY",
+      "exp": 509964.7087000055,
+      "tier": "COMMON",
+      "uuid": "c02da511-faee-40dd-9366-150cef8c1bca",
+      "heldItem": "PET_ITEM_FORAGING_SKILL_BOOST_COMMON"
+    },
+    "a1ee9c6d-3b60-4ba4-a8b5-e3092c1c6697": {
+      "name": "[Lvl 80] Bingo",
+      "type": "BINGO",
+      "exp": 1345026.7850291433,
+      "tier": "LEGENDARY",
+      "heldItem": "PET_ITEM_ALL_SKILLS_BOOST_COMMON"
+    },
+    "edd1ca9a-8838-4191-a092-a741d9cbb876": {
+      "type": "BINGO",
+      "exp": 1009619.6643660606,
+      "tier": "LEGENDARY",
+      "heldItem": "PET_ITEM_ALL_SKILLS_BOOST_COMMON"
+    },
+    "6b884a95-5692-4318-97d9-7fa0737ed675": {
+      "name": "⭐ [Lvl 100] Jellyfish",
+      "type": "JELLYFISH",
+      "exp": 2.6687200661042478E7,
+      "tier": "LEGENDARY",
+      "uuid": "2894416e-8947-4579-8024-51341e21786b",
+      "heldItem": "PET_ITEM_ALL_SKILLS_BOOST_COMMON"
+    },
+    "215306a0-3d3e-4cca-baf2-a71b6992deab": {
+      "name": "[Lvl 98] Bingo",
+      "type": "BINGO",
+      "exp": 4885296.028934602,
+      "tier": "LEGENDARY",
+      "heldItem": "PET_ITEM_ALL_SKILLS_BOOST_COMMON"
+    }
+  },
+  "b1f180fd26c1409799da90d5487d22ea": {},
+  "08d526fe73d34d959559fe3a275c7645": {
+    "6b884a95-5692-4318-97d9-7fa0737ed675": {
+      "name": "[Lvl 100] Rabbit",
+      "type": "RABBIT",
+      "exp": 8.841450501709382E7,
+      "tier": "MYTHIC",
+      "uuid": "f86ecb07-a5c2-48f6-8506-0a8e6021b221",
+      "heldItem": "YELLOW_BANDANA"
+    },
+    "304fb39c-3ab1-4ea6-80a7-8899b2cd0da6": {
+      "name": "[Lvl 1] Rock",
+      "type": "ROCK",
+      "tier": "RARE",
+      "uuid": "bcf2c4f7-4f4a-4bd6-ace2-c9363fbb4d23"
+    }
+  },
+  "2e8569c8363b4ec9bb53d20d143b3348": {
+    "91cd7df7-821f-48fa-a746-3127a2baf98c": {
+      "type": "GOLDEN_DRAGON",
+      "exp": 2.10255385E8,
+      "tier": "LEGENDARY"
+    }
+  },
+  "7f44010bf7df43c1bc4f4b4d42182534": {}
+}

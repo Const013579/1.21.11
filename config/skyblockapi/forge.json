@@ -1,0 +1,72 @@
+{
+  "@skyblockapi:version": 1,
+  "@skyblockapi:data": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "Coconut": {}
+    },
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "Coconut": {
+        "1": {
+          "skyBlockId": "item:refined_mithril",
+          "expiryTime": 1762469506190
+        },
+        "2": {
+          "skyBlockId": "item:refined_mithril",
+          "expiryTime": 1762469506243
+        },
+        "3": {
+          "skyBlockId": "item:refined_mithril",
+          "expiryTime": 1762469508190
+        },
+        "4": {
+          "skyBlockId": "item:refined_mithril",
+          "expiryTime": 1762469508243
+        },
+        "5": {
+          "skyBlockId": "item:refined_mithril",
+          "expiryTime": 1762469510191
+        },
+        "6": {
+          "skyBlockId": "item:refined_mithril",
+          "expiryTime": 1762469510191
+        },
+        "7": {
+          "skyBlockId": "item:refined_mithril",
+          "expiryTime": 1762469511243
+        }
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "1": {
+          "skyBlockId": "item:refined_titanium",
+          "expiryTime": 1775275569182
+        },
+        "2": {
+          "skyBlockId": "item:refined_titanium",
+          "expiryTime": 1775275571182
+        },
+        "3": {
+          "skyBlockId": "item:refined_titanium",
+          "expiryTime": 1775275573183
+        },
+        "4": {
+          "skyBlockId": "item:refined_titanium",
+          "expiryTime": 1775275575183
+        },
+        "5": {
+          "skyBlockId": "item:refined_titanium",
+          "expiryTime": 1775275577183
+        },
+        "6": {
+          "skyBlockId": "item:refined_titanium",
+          "expiryTime": 1775275580183
+        },
+        "7": {
+          "skyBlockId": "item:refined_titanium",
+          "expiryTime": 1775275584183
+        }
+      }
+    }
+  }
+}

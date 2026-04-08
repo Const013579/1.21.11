@@ -1,0 +1,20 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "rank": "dignitary",
+      "gems": 416,
+      "bitsAvailable": {
+        "Coconut": 861143,
+        "Blueberry": 1018979
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "rank": "ambassador",
+      "gems": 3400,
+      "bitsAvailable": {
+        "Zucchini": 0
+      }
+    }
+  }
+}

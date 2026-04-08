@@ -1,0 +1,77 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "profileType": {
+        "Coconut": "NORMAL",
+        "tunocoC": "NORMAL",
+        "Watermelon": "BINGO",
+        "Lemon": "BINGO",
+        "Cucumber": "NORMAL",
+        "Pear": "NORMAL",
+        "Blueberry": "IRONMAN",
+        "Kiwi": "BINGO"
+      },
+      "sbLevel": {
+        "Coconut": 541,
+        "Watermelon": 23,
+        "Lemon": 26,
+        "Pear": 37,
+        "Blueberry": 148,
+        "Kiwi": 2
+      },
+      "sbLevelProgress": {
+        "Coconut": 26,
+        "Watermelon": 9,
+        "Lemon": 70,
+        "Cucumber": 5,
+        "Pear": 21,
+        "Blueberry": 81,
+        "Kiwi": 30
+      },
+      "coop": {
+        "Coconut": true,
+        "Pear": true,
+        "Blueberry": true
+      },
+      "profileId": {},
+      "bingoRank": "LEGENDARY"
+    },
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "profileType": {
+        "Coconut": "NORMAL",
+        "Papaya": "BINGO",
+        "tunocoC": "NORMAL"
+      },
+      "sbLevel": {
+        "Coconut": 296,
+        "Papaya": 25
+      },
+      "sbLevelProgress": {
+        "Coconut": 53,
+        "Papaya": 50
+      },
+      "coop": {
+        "Coconut": true
+      },
+      "profileId": {}
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "profileType": {
+        "Zucchini": "NORMAL"
+      },
+      "sbLevel": {
+        "Zucchini": 435
+      },
+      "sbLevelProgress": {
+        "Zucchini": 84
+      },
+      "coop": {
+        "Zucchini": true
+      },
+      "profileId": {
+        "Zucchini": "7f44010b-f7df-43c1-bc4f-4b4d42182534"
+      }
+    }
+  }
+}

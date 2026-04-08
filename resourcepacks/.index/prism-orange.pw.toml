@@ -1,0 +1,40 @@
+filename = '!      §fp§6rism §8[§f16§6x§8] [1.21].zip'
+name = 'prism - orange'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21',
+    '1.21.1',
+    '1.21.1',
+    '1.21.10',
+    '1.21.10',
+    '1.21.2',
+    '1.21.2',
+    '1.21.3',
+    '1.21.3',
+    '1.21.4',
+    '1.21.4',
+    '1.21.5',
+    '1.21.5',
+    '1.21.6',
+    '1.21.6',
+    '1.21.7',
+    '1.21.7',
+    '1.21.8',
+    '1.21.8',
+    '1.21.9',
+    '1.21.9'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.1'
+
+[download]
+hash = '272eae50a02dbe53df4c3a3e3d9fbe2b803978d75338a71b33985cf2f4d0b490eea59dbfb52c64303871ad908d127fab695be6ef18707c99531822c4cf0a7333'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Ksi06j9L/versions/oe85coVH/%21      §fp§6rism §8%5B§f16§6x§8%5D %5B1.21%5D.zip'
+
+[update.modrinth]
+mod-id = 'Ksi06j9L'
+version = 'oe85coVH'

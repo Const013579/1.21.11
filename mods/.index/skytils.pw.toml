@@ -1,0 +1,17 @@
+filename = 'Skytils-1.21.11-2.0.0-alpha.6.jar'
+name = 'Skytils'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11', '1.21.11' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '2.0.0-alpha.6'
+
+[download]
+hash = '173d8e435eca6f5fd0edbd4a1e53170d53fbf1207809115f696b8a9b1795f08a9e35b54039e866da92108da590d24d18b8629901f4ec470a89c53aea10c5e393'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4n01lSmJ/versions/ZBWLQnNX/Skytils-1.21.11-2.0.0-alpha.6.jar'
+
+[update.modrinth]
+mod-id = '4n01lSmJ'
+version = 'ZBWLQnNX'

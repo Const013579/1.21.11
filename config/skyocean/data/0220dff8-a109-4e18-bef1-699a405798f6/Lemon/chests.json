@@ -1,0 +1,3377 @@
+{
+  "@skyocean:version": 0,
+  "@skyocean:data": [
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -1772908929,
+              1800811863,
+              -1686289014,
+              -29214231
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyJ9fX0K"
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "50004d47-286b-47ae-9049-fef958067f8f",
+            "timestamp": 1683865500000,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 0,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -1772908929,
+              1800811863,
+              -1686289014,
+              -29214231
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyJ9fX0K"
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "36b9dcf3-8105-4e49-96bb-4d862cbe0d34",
+            "timestamp": 1684552380000,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 1,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -1772908929,
+              1800811863,
+              -1686289014,
+              -29214231
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyJ9fX0K"
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "78c5ee68-f780-4ec2-aa9f-5401ea516f0f",
+            "timestamp": 1683865500000,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 2,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "4423385a-4972-4f79-aac7-02c172a44b78",
+            "timestamp": 1767502347028,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 3,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "694cdf64-ace5-40d0-8006-5d025bc9a836",
+            "timestamp": 1767502347030,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 4,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "b6cc66bb-b28e-46dd-b44a-fad0ad66c6a7",
+            "timestamp": 1767502347030,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 5,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "1c7cc6f8-5248-48ca-bbd6-ec97cd810b64",
+            "timestamp": 1767502347031,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 6,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "e3543dd4-0a9d-4489-89f6-1ee549fb9611",
+            "timestamp": 1767502347026,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 7,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "17447c76-163a-4d51-ad35-6f3e435559c6",
+            "timestamp": 1767502347030,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 8,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "57bcc1ad-a3b7-42c4-98b2-743b2db1f365",
+            "timestamp": 1767502347027,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 9,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "c846b3a4-1150-4d96-b36e-199921761290",
+            "timestamp": 1767502347027,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 10,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "69ea4d73-9faf-4550-a4d0-5d4576f37276",
+            "timestamp": 1767502347027,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 11,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "2e3240dc-6b8f-4a54-bbd9-cae2c325e907",
+            "timestamp": 1767502347027,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 12,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "de0cf88d-ff49-4d35-9043-1427fbf51d1d",
+            "timestamp": 1767502347027,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 13,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "cc1f8b25-d61b-4321-8133-73eb059ec599",
+            "timestamp": 1767502347029,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 14,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "2ab9b1b5-7932-4f64-9943-eda7fc676a6f",
+            "timestamp": 1767502347028,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 15,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "f2b94fe7-5e1a-46d0-868e-717de0d477de",
+            "timestamp": 1767502347026,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 16,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "cf51e045-f690-4a23-89a7-a1e04cc4290e",
+            "timestamp": 1767502347028,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 17,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "44f18d3f-4359-4fc1-8673-dcfa8f2ec816",
+            "timestamp": 1767502347030,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 18,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "4151dd79-7b0a-40f5-9455-429154933f8d",
+            "timestamp": 1767502347029,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 19,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "19a3f731-a022-4baa-b41c-78b3e0094654",
+            "timestamp": 1767502347030,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 20,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "023927ed-9851-4133-97a9-6f9bff9ebbad",
+            "timestamp": 1767502347030,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 21,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "5a9de7bc-bf13-4b67-94cb-62e220fce6cf",
+            "timestamp": 1767502347031,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 22,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "e121d35b-717d-47dd-bdb4-b63c6dac4382",
+            "timestamp": 1767502347029,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 23,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "018c630c-0705-42e7-988b-e738f212122d",
+            "timestamp": 1767502347031,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 24,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "65eaf8b8-a201-4c9a-aeb0-12b5c3d7bb8f",
+            "timestamp": 1767502347031,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 25,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Recombobulator 3000",
+                "color": "gold"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "Combinable in Reforge Anvil",
+                  "color": "dark_gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Permanently increases the rarity of",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "an item. Can only be applied to an",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "item once.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "LEGENDARY DUNGEON ITEM",
+                  "bold": true,
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -990428130,
+              -1374798758,
+              -1654692122,
+              151240449
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwOTY2NDE2NjkxMSwKICAicHJvZmlsZUlkIiA6ICI5ZWEwMjA0NDZhNGM0ZTQ2ODZiOGU1ZDBiZGU4Y2U1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYW01MTAyMDgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTdjY2QzNmRjOGY3MmFkY2IxZjhjOGU2MWVlODJjZDk2ZWFkMTQwY2YyYTE2YTEzNjZiZTliNWE4ZTNjYzNmYyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+                "signature": "Ob7ZY3QbmCh+LktwflA8+CFigisY/udfPyK4tbpxgQFddSyhD1hv11kvAgo+zmoF3UXElWM799EsIq5HxvUqSkxovJpsQnUNDMeIAyi6dm+mDcbWwUrzYlq3Qm41cCM/IR0/eRbcAQkKSHnyx8qxi2Gbs1YM7+R+uAP3ZzGtUjtyrCgHc4m5XnXZC26TVyFGx4g7GDYi4rWN569KBfDs9dpaKFGwT0bjpYapqZPMoPfK0AAlogCSi5zyc/xvUOfp1yIfzG417ayVggiJIzWhsACOtIGCZP7lk8tqAvTNCxULATy4O4Kxm2qeWCayOu3AUCmvDmBs2xV6f/wKKOc3ytwGxoEuIy0S8Ga6zAFj/K7WQvRdD6xtdEeSkGae8xai0SjX88WcEMMlZWBaj8Wmr7yeLBv9x05dctD1yoTL2A5xvUosHEn7JWsF4tZ6L9cZvepDTh9SBrwhHZ/uMIRl9eofM5qpctX0PJEPfbG62qwwcs5ULIAcrShbDGHGap0dA2qRJhTi95kYOBQqVVH+hP7SGFtxws+E2apvizRl5xH0+RMsbmFS5IjXP9YC8r6l9yHX0V1rvBs1ONJ7rUwId0ZTFzGDUPV9hYuv40RL4b+kEyx7zKKEFW/d5RvOl+UhvfhMTjppxDstFbno9LqkSc5gG4ZARfV91hEpRDZmi3w="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "uuid": "b7ee7d84-fddb-4c70-8b0e-b548a6a4db68",
+            "timestamp": 1767502347029,
+            "id": "RECOMBOBULATOR_3000"
+          }
+        }
+      },
+      "slot": 26,
+      "pos": [
+        7,
+        100,
+        19
+      ]
+    }
+  ]
+}

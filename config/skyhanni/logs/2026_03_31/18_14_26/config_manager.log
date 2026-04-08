@@ -1,0 +1,4926 @@
+18:14:27 Trying to load config from config/skyhanni/config.json
+18:14:27 load-config-now
+18:14:27 Loaded config from file
+18:14:27 Trying to load sacks from config/skyhanni/sacks.json
+18:14:27 load-sacks-now
+18:14:27 Loaded sacks from file
+18:14:27 Trying to load friends from config/skyhanni/friends.json
+18:14:27 load-friends-now
+18:14:27 Loaded friends from file
+18:14:27 Trying to load known_features from config/skyhanni/known_features.json
+18:14:27 load-known_features-now
+18:14:27 Loaded known_features from file
+18:14:27 Trying to load jacob_contests from config/skyhanni/jacob_contests.json
+18:14:27 load-jacob_contests-now
+18:14:27 Loaded jacob_contests from file
+18:14:27 Trying to load visual_words from config/skyhanni/visual_words.json
+18:14:27 Setting visual_words to be blank as it did not exist. It will be saved once something is written to it
+18:14:27 Trying to load pets from config/skyhanni/pets.json
+18:14:27 load-pets-now
+18:14:27 Loaded pets from file
+18:14:27 Trying to load storage from config/skyhanni/storage.json
+18:14:27 load-storage-now
+18:14:27 Loaded storage from file
+18:14:27 Trying to load routes from config/skyhanni/routes.json
+18:14:27 load-routes-now
+18:14:27 Loaded routes from file
+18:14:27 Trying to load custom_todos from config/skyhanni/custom_todos.json
+18:14:27 Setting custom_todos to be blank as it did not exist. It will be saved once something is written to it
+18:14:50 saveConfig: Updated known feature flags
+18:14:50 Saving known_features file
+18:14:50 Saved known_features file successfully
+18:14:50 saveConfig: Updated known feature flags
+18:14:50 Saving known_features file
+18:14:50 Saved known_features file successfully
+18:15:27 saveConfig: auto-save-60s
+18:15:27 Saving config file
+18:15:27 Saved config file successfully
+18:15:27 saveConfig: auto-save-60s
+18:15:27 Saving config file
+18:15:27 Saved config file successfully
+18:16:27 saveConfig: auto-save-60s
+18:16:27 Saving config file
+18:16:27 Saved config file successfully
+18:16:27 saveConfig: auto-save-60s
+18:16:27 Saving config file
+18:16:27 Saved config file successfully
+18:17:27 saveConfig: auto-save-60s
+18:17:27 Saving config file
+18:17:27 Saved config file successfully
+18:17:27 saveConfig: auto-save-60s
+18:17:27 Saving config file
+18:17:27 Saved config file successfully
+18:18:27 saveConfig: auto-save-60s
+18:18:27 Saving config file
+18:18:27 Saved config file successfully
+18:18:27 saveConfig: auto-save-60s
+18:18:27 Saving config file
+18:18:27 Saved config file successfully
+18:19:27 saveConfig: auto-save-60s
+18:19:27 Saving config file
+18:19:27 Saved config file successfully
+18:19:27 saveConfig: auto-save-60s
+18:19:27 Saving config file
+18:19:27 Saved config file successfully
+18:20:27 saveConfig: auto-save-60s
+18:20:27 Saving config file
+18:20:27 Saved config file successfully
+18:20:27 saveConfig: auto-save-60s
+18:20:27 Saving config file
+18:20:27 Saved config file successfully
+18:21:27 saveConfig: auto-save-60s
+18:21:27 Saving config file
+18:21:27 Saved config file successfully
+18:21:27 saveConfig: auto-save-60s
+18:21:27 Saving config file
+18:21:27 Saved config file successfully
+18:22:27 saveConfig: auto-save-60s
+18:22:27 Saving config file
+18:22:27 Saved config file successfully
+18:22:27 saveConfig: auto-save-60s
+18:22:27 Saving config file
+18:22:27 Saved config file successfully
+18:23:27 saveConfig: auto-save-60s
+18:23:27 Saving config file
+18:23:27 Saved config file successfully
+18:23:27 saveConfig: auto-save-60s
+18:23:27 Saving config file
+18:23:27 Saved config file successfully
+18:24:27 saveConfig: auto-save-60s
+18:24:27 Saving config file
+18:24:27 Saved config file successfully
+18:24:27 saveConfig: auto-save-60s
+18:24:27 Saving config file
+18:24:27 Saved config file successfully
+18:25:27 saveConfig: auto-save-60s
+18:25:27 Saving config file
+18:25:27 Saved config file successfully
+18:25:27 saveConfig: auto-save-60s
+18:25:27 Saving config file
+18:25:27 Saved config file successfully
+18:25:30 saveConfig: saving-data
+18:25:30 Saving sacks file
+18:25:30 Saved sacks file successfully
+18:25:30 saveConfig: saving-data
+18:25:30 Saving sacks file
+18:25:30 Saved sacks file successfully
+18:26:27 saveConfig: auto-save-60s
+18:26:27 Saving config file
+18:26:27 Saved config file successfully
+18:26:27 saveConfig: auto-save-60s
+18:26:27 Saving config file
+18:26:27 Saved config file successfully
+18:27:27 saveConfig: auto-save-60s
+18:27:27 Saving config file
+18:27:27 Saved config file successfully
+18:27:27 saveConfig: auto-save-60s
+18:27:27 Saving config file
+18:27:27 Saved config file successfully
+18:28:27 saveConfig: auto-save-60s
+18:28:27 Saving config file
+18:28:27 Saved config file successfully
+18:28:27 saveConfig: auto-save-60s
+18:28:27 Saving config file
+18:28:27 Saved config file successfully
+18:29:27 saveConfig: auto-save-60s
+18:29:27 Saving config file
+18:29:27 Saved config file successfully
+18:29:27 saveConfig: auto-save-60s
+18:29:27 Saving config file
+18:29:27 Saved config file successfully
+18:30:27 saveConfig: auto-save-60s
+18:30:27 Saving config file
+18:30:27 Saved config file successfully
+18:30:27 saveConfig: auto-save-60s
+18:30:27 Saving config file
+18:30:27 Saved config file successfully
+18:31:27 saveConfig: auto-save-60s
+18:31:27 Saving config file
+18:31:27 Saved config file successfully
+18:31:27 saveConfig: auto-save-60s
+18:31:27 Saving config file
+18:31:27 Saved config file successfully
+18:32:27 saveConfig: auto-save-60s
+18:32:27 Saving config file
+18:32:27 Saved config file successfully
+18:32:27 saveConfig: auto-save-60s
+18:32:27 Saving config file
+18:32:27 Saved config file successfully
+18:33:27 saveConfig: auto-save-60s
+18:33:27 Saving config file
+18:33:27 Saved config file successfully
+18:33:27 saveConfig: auto-save-60s
+18:33:27 Saving config file
+18:33:27 Saved config file successfully
+18:34:27 saveConfig: auto-save-60s
+18:34:27 Saving config file
+18:34:27 Saved config file successfully
+18:34:27 saveConfig: auto-save-60s
+18:34:27 Saving config file
+18:34:27 Saved config file successfully
+18:35:27 saveConfig: auto-save-60s
+18:35:27 Saving config file
+18:35:27 Saved config file successfully
+18:35:27 saveConfig: auto-save-60s
+18:35:27 Saving config file
+18:35:27 Saved config file successfully
+18:36:27 saveConfig: auto-save-60s
+18:36:27 Saving config file
+18:36:27 Saved config file successfully
+18:36:27 saveConfig: auto-save-60s
+18:36:27 Saving config file
+18:36:27 Saved config file successfully
+18:37:27 saveConfig: auto-save-60s
+18:37:27 Saving config file
+18:37:27 Saved config file successfully
+18:37:27 saveConfig: auto-save-60s
+18:37:27 Saving config file
+18:37:27 Saved config file successfully
+18:38:27 saveConfig: auto-save-60s
+18:38:27 Saving config file
+18:38:27 Saved config file successfully
+18:38:27 saveConfig: auto-save-60s
+18:38:27 Saving config file
+18:38:27 Saved config file successfully
+18:39:27 saveConfig: auto-save-60s
+18:39:27 Saving config file
+18:39:27 Saved config file successfully
+18:39:27 saveConfig: auto-save-60s
+18:39:27 Saving config file
+18:39:27 Saved config file successfully
+18:39:52 saveConfig: saving-data
+18:39:52 Saving sacks file
+18:39:52 Saved sacks file successfully
+18:39:52 saveConfig: saving-data
+18:39:52 Saving sacks file
+18:39:52 Saved sacks file successfully
+18:40:27 saveConfig: auto-save-60s
+18:40:27 Saving config file
+18:40:27 Saved config file successfully
+18:40:27 saveConfig: auto-save-60s
+18:40:27 Saving config file
+18:40:27 Saved config file successfully
+18:41:27 saveConfig: auto-save-60s
+18:41:27 Saving config file
+18:41:27 Saved config file successfully
+18:41:27 saveConfig: auto-save-60s
+18:41:27 Saving config file
+18:41:27 Saved config file successfully
+18:42:27 saveConfig: auto-save-60s
+18:42:27 Saving config file
+18:42:27 Saved config file successfully
+18:42:27 saveConfig: auto-save-60s
+18:42:27 Saving config file
+18:42:27 Saved config file successfully
+18:43:27 saveConfig: auto-save-60s
+18:43:27 Saving config file
+18:43:27 Saved config file successfully
+18:43:27 saveConfig: auto-save-60s
+18:43:27 Saving config file
+18:43:27 Saved config file successfully
+18:44:27 saveConfig: auto-save-60s
+18:44:27 Saving config file
+18:44:27 Saved config file successfully
+18:44:27 saveConfig: auto-save-60s
+18:44:27 Saving config file
+18:44:27 Saved config file successfully
+18:45:27 saveConfig: auto-save-60s
+18:45:27 Saving config file
+18:45:27 Saved config file successfully
+18:45:27 saveConfig: auto-save-60s
+18:45:27 Saving config file
+18:45:27 Saved config file successfully
+18:46:27 saveConfig: auto-save-60s
+18:46:27 Saving config file
+18:46:27 Saved config file successfully
+18:46:27 saveConfig: auto-save-60s
+18:46:27 Saving config file
+18:46:27 Saved config file successfully
+18:47:27 saveConfig: auto-save-60s
+18:47:27 Saving config file
+18:47:27 Saved config file successfully
+18:47:27 saveConfig: auto-save-60s
+18:47:27 Saving config file
+18:47:27 Saved config file successfully
+18:48:17 saveConfig: saving-data
+18:48:17 Saving sacks file
+18:48:17 Saved sacks file successfully
+18:48:17 saveConfig: saving-data
+18:48:17 Saving sacks file
+18:48:17 Saved sacks file successfully
+18:48:27 saveConfig: auto-save-60s
+18:48:27 Saving config file
+18:48:27 Saved config file successfully
+18:48:27 saveConfig: auto-save-60s
+18:48:27 Saving config file
+18:48:27 Saved config file successfully
+18:49:27 saveConfig: auto-save-60s
+18:49:27 Saving config file
+18:49:27 Saved config file successfully
+18:49:27 saveConfig: auto-save-60s
+18:49:27 Saving config file
+18:49:27 Saved config file successfully
+18:50:08 saveConfig: saving-data
+18:50:08 Saving sacks file
+18:50:08 Saved sacks file successfully
+18:50:08 saveConfig: saving-data
+18:50:08 Saving sacks file
+18:50:08 Saved sacks file successfully
+18:50:27 saveConfig: auto-save-60s
+18:50:27 Saving config file
+18:50:27 Saved config file successfully
+18:50:27 saveConfig: auto-save-60s
+18:50:27 Saving config file
+18:50:27 Saved config file successfully
+18:51:27 saveConfig: auto-save-60s
+18:51:27 Saving config file
+18:51:27 Saved config file successfully
+18:51:27 saveConfig: auto-save-60s
+18:51:27 Saving config file
+18:51:27 Saved config file successfully
+18:52:27 saveConfig: auto-save-60s
+18:52:27 Saving config file
+18:52:27 Saved config file successfully
+18:52:27 saveConfig: auto-save-60s
+18:52:27 Saving config file
+18:52:27 Saved config file successfully
+18:53:27 saveConfig: auto-save-60s
+18:53:27 Saving config file
+18:53:27 Saved config file successfully
+18:53:27 saveConfig: auto-save-60s
+18:53:27 Saving config file
+18:53:27 Saved config file successfully
+18:54:27 saveConfig: auto-save-60s
+18:54:27 Saving config file
+18:54:27 Saved config file successfully
+18:54:27 saveConfig: auto-save-60s
+18:54:27 Saving config file
+18:54:27 Saved config file successfully
+18:55:27 saveConfig: auto-save-60s
+18:55:27 Saving config file
+18:55:27 Saved config file successfully
+18:55:27 saveConfig: auto-save-60s
+18:55:27 Saving config file
+18:55:27 Saved config file successfully
+18:56:27 saveConfig: auto-save-60s
+18:56:27 Saving config file
+18:56:27 Saved config file successfully
+18:56:27 saveConfig: auto-save-60s
+18:56:27 Saving config file
+18:56:27 Saved config file successfully
+18:57:27 saveConfig: auto-save-60s
+18:57:27 Saving config file
+18:57:27 Saved config file successfully
+18:57:27 saveConfig: auto-save-60s
+18:57:27 Saving config file
+18:57:27 Saved config file successfully
+18:58:27 saveConfig: auto-save-60s
+18:58:27 Saving config file
+18:58:27 Saved config file successfully
+18:58:27 saveConfig: auto-save-60s
+18:58:27 Saving config file
+18:58:27 Saved config file successfully
+18:59:27 saveConfig: auto-save-60s
+18:59:27 Saving config file
+18:59:27 Saved config file successfully
+18:59:27 saveConfig: auto-save-60s
+18:59:27 Saving config file
+18:59:27 Saved config file successfully
+19:00:27 saveConfig: auto-save-60s
+19:00:27 Saving config file
+19:00:27 Saved config file successfully
+19:00:27 saveConfig: auto-save-60s
+19:00:27 Saving config file
+19:00:27 Saved config file successfully
+19:01:27 saveConfig: auto-save-60s
+19:01:27 Saving config file
+19:01:27 Saved config file successfully
+19:01:27 saveConfig: auto-save-60s
+19:01:27 Saving config file
+19:01:27 Saved config file successfully
+19:02:27 saveConfig: auto-save-60s
+19:02:27 Saving config file
+19:02:27 Saved config file successfully
+19:02:27 saveConfig: auto-save-60s
+19:02:27 Saving config file
+19:02:27 Saved config file successfully
+19:03:27 saveConfig: auto-save-60s
+19:03:27 Saving config file
+19:03:27 Saved config file successfully
+19:03:27 saveConfig: auto-save-60s
+19:03:27 Saving config file
+19:03:27 Saved config file successfully
+19:04:27 saveConfig: auto-save-60s
+19:04:27 Saving config file
+19:04:27 Saved config file successfully
+19:04:27 saveConfig: auto-save-60s
+19:04:27 Saving config file
+19:04:27 Saved config file successfully
+19:05:27 saveConfig: auto-save-60s
+19:05:27 Saving config file
+19:05:27 Saved config file successfully
+19:05:27 saveConfig: auto-save-60s
+19:05:27 Saving config file
+19:05:27 Saved config file successfully
+19:06:27 saveConfig: auto-save-60s
+19:06:27 Saving config file
+19:06:27 Saved config file successfully
+19:06:27 saveConfig: auto-save-60s
+19:06:27 Saving config file
+19:06:27 Saved config file successfully
+19:07:27 saveConfig: auto-save-60s
+19:07:27 Saving config file
+19:07:27 Saved config file successfully
+19:07:27 saveConfig: auto-save-60s
+19:07:27 Saving config file
+19:07:27 Saved config file successfully
+19:08:27 saveConfig: auto-save-60s
+19:08:27 Saving config file
+19:08:27 Saved config file successfully
+19:08:27 saveConfig: auto-save-60s
+19:08:27 Saving config file
+19:08:27 Saved config file successfully
+19:09:27 saveConfig: auto-save-60s
+19:09:27 Saving config file
+19:09:27 Saved config file successfully
+19:09:27 saveConfig: auto-save-60s
+19:09:27 Saving config file
+19:09:27 Saved config file successfully
+19:10:08 saveConfig: saving-data
+19:10:08 Saving sacks file
+19:10:08 Saved sacks file successfully
+19:10:08 saveConfig: saving-data
+19:10:08 Saving sacks file
+19:10:08 Saved sacks file successfully
+19:10:10 saveConfig: saving-data
+19:10:10 Saving sacks file
+19:10:10 Saved sacks file successfully
+19:10:10 saveConfig: saving-data
+19:10:10 Saving sacks file
+19:10:10 Saved sacks file successfully
+19:10:27 saveConfig: auto-save-60s
+19:10:27 Saving config file
+19:10:27 Saved config file successfully
+19:10:27 saveConfig: auto-save-60s
+19:10:27 Saving config file
+19:10:27 Saved config file successfully
+19:11:27 saveConfig: auto-save-60s
+19:11:27 Saving config file
+19:11:27 Saved config file successfully
+19:11:27 saveConfig: auto-save-60s
+19:11:27 Saving config file
+19:11:27 Saved config file successfully
+19:12:27 saveConfig: auto-save-60s
+19:12:27 Saving config file
+19:12:27 Saved config file successfully
+19:12:27 saveConfig: auto-save-60s
+19:12:27 Saving config file
+19:12:27 Saved config file successfully
+19:13:27 saveConfig: auto-save-60s
+19:13:27 Saving config file
+19:13:27 Saved config file successfully
+19:13:27 saveConfig: auto-save-60s
+19:13:27 Saving config file
+19:13:27 Saved config file successfully
+19:14:27 saveConfig: auto-save-60s
+19:14:27 Saving config file
+19:14:27 Saved config file successfully
+19:14:27 saveConfig: auto-save-60s
+19:14:27 Saving config file
+19:14:27 Saved config file successfully
+19:15:27 saveConfig: auto-save-60s
+19:15:27 Saving config file
+19:15:27 Saved config file successfully
+19:15:27 saveConfig: auto-save-60s
+19:15:27 Saving config file
+19:15:27 Saved config file successfully
+19:16:27 saveConfig: auto-save-60s
+19:16:27 Saving config file
+19:16:27 Saved config file successfully
+19:16:27 saveConfig: auto-save-60s
+19:16:27 Saving config file
+19:16:27 Saved config file successfully
+19:17:27 saveConfig: auto-save-60s
+19:17:27 Saving config file
+19:17:27 Saved config file successfully
+19:17:27 saveConfig: auto-save-60s
+19:17:27 Saving config file
+19:17:27 Saved config file successfully
+19:18:27 saveConfig: auto-save-60s
+19:18:27 Saving config file
+19:18:27 Saved config file successfully
+19:18:27 saveConfig: auto-save-60s
+19:18:27 Saving config file
+19:18:27 Saved config file successfully
+19:19:27 saveConfig: auto-save-60s
+19:19:27 Saving config file
+19:19:27 Saved config file successfully
+19:19:27 saveConfig: auto-save-60s
+19:19:27 Saving config file
+19:19:27 Saved config file successfully
+19:20:27 saveConfig: auto-save-60s
+19:20:27 Saving config file
+19:20:27 Saved config file successfully
+19:20:27 saveConfig: auto-save-60s
+19:20:27 Saving config file
+19:20:27 Saved config file successfully
+19:21:27 saveConfig: auto-save-60s
+19:21:27 Saving config file
+19:21:27 Saved config file successfully
+19:21:27 saveConfig: auto-save-60s
+19:21:27 Saving config file
+19:21:27 Saved config file successfully
+19:22:27 saveConfig: auto-save-60s
+19:22:27 Saving config file
+19:22:27 Saved config file successfully
+19:22:27 saveConfig: auto-save-60s
+19:22:27 Saving config file
+19:22:27 Saved config file successfully
+19:23:27 saveConfig: auto-save-60s
+19:23:27 Saving config file
+19:23:27 Saved config file successfully
+19:23:27 saveConfig: auto-save-60s
+19:23:27 Saving config file
+19:23:27 Saved config file successfully
+19:24:27 saveConfig: auto-save-60s
+19:24:27 Saving config file
+19:24:27 Saved config file successfully
+19:24:27 saveConfig: auto-save-60s
+19:24:27 Saving config file
+19:24:27 Saved config file successfully
+19:25:27 saveConfig: auto-save-60s
+19:25:27 Saving config file
+19:25:27 Saved config file successfully
+19:25:27 saveConfig: auto-save-60s
+19:25:27 Saving config file
+19:25:27 Saved config file successfully
+19:26:27 saveConfig: auto-save-60s
+19:26:27 Saving config file
+19:26:27 Saved config file successfully
+19:26:27 saveConfig: auto-save-60s
+19:26:27 Saving config file
+19:26:27 Saved config file successfully
+19:27:27 saveConfig: auto-save-60s
+19:27:27 Saving config file
+19:27:27 Saved config file successfully
+19:27:27 saveConfig: auto-save-60s
+19:27:27 Saving config file
+19:27:27 Saved config file successfully
+19:28:27 saveConfig: auto-save-60s
+19:28:27 Saving config file
+19:28:27 Saved config file successfully
+19:28:27 saveConfig: auto-save-60s
+19:28:27 Saving config file
+19:28:27 Saved config file successfully
+19:29:27 saveConfig: auto-save-60s
+19:29:27 Saving config file
+19:29:27 Saved config file successfully
+19:29:27 saveConfig: auto-save-60s
+19:29:27 Saving config file
+19:29:27 Saved config file successfully
+19:30:27 saveConfig: auto-save-60s
+19:30:27 Saving config file
+19:30:27 Saved config file successfully
+19:30:27 saveConfig: auto-save-60s
+19:30:27 Saving config file
+19:30:27 Saved config file successfully
+19:31:27 saveConfig: auto-save-60s
+19:31:27 Saving config file
+19:31:27 Saved config file successfully
+19:31:27 saveConfig: auto-save-60s
+19:31:27 Saving config file
+19:31:27 Saved config file successfully
+19:32:27 saveConfig: auto-save-60s
+19:32:27 Saving config file
+19:32:27 Saved config file successfully
+19:32:27 saveConfig: auto-save-60s
+19:32:27 Saving config file
+19:32:27 Saved config file successfully
+19:33:27 saveConfig: auto-save-60s
+19:33:27 Saving config file
+19:33:27 Saved config file successfully
+19:33:27 saveConfig: auto-save-60s
+19:33:27 Saving config file
+19:33:27 Saved config file successfully
+19:34:27 saveConfig: auto-save-60s
+19:34:27 Saving config file
+19:34:27 Saved config file successfully
+19:34:27 saveConfig: auto-save-60s
+19:34:27 Saving config file
+19:34:27 Saved config file successfully
+19:35:27 saveConfig: auto-save-60s
+19:35:27 Saving config file
+19:35:27 Saved config file successfully
+19:35:27 saveConfig: auto-save-60s
+19:35:27 Saving config file
+19:35:27 Saved config file successfully
+19:36:27 saveConfig: auto-save-60s
+19:36:27 Saving config file
+19:36:27 Saved config file successfully
+19:36:27 saveConfig: auto-save-60s
+19:36:27 Saving config file
+19:36:27 Saved config file successfully
+19:37:27 saveConfig: auto-save-60s
+19:37:27 Saving config file
+19:37:27 Saved config file successfully
+19:37:27 saveConfig: auto-save-60s
+19:37:27 Saving config file
+19:37:27 Saved config file successfully
+19:38:27 saveConfig: auto-save-60s
+19:38:27 Saving config file
+19:38:27 Saved config file successfully
+19:38:27 saveConfig: auto-save-60s
+19:38:27 Saving config file
+19:38:27 Saved config file successfully
+19:39:27 saveConfig: auto-save-60s
+19:39:27 Saving config file
+19:39:27 Saved config file successfully
+19:39:27 saveConfig: auto-save-60s
+19:39:27 Saving config file
+19:39:27 Saved config file successfully
+19:40:27 saveConfig: auto-save-60s
+19:40:27 Saving config file
+19:40:27 Saved config file successfully
+19:40:27 saveConfig: auto-save-60s
+19:40:27 Saving config file
+19:40:27 Saved config file successfully
+19:40:59 saveConfig: Updated Items
+19:40:59 Saving storage file
+19:41:00 Saved storage file successfully
+19:41:00 saveConfig: Updated Items
+19:41:00 Saving storage file
+19:41:00 Saved storage file successfully
+19:41:00 saveConfig: Updated Items
+19:41:00 Saving storage file
+19:41:00 Saved storage file successfully
+19:41:00 saveConfig: Updated Items
+19:41:00 Saving storage file
+19:41:01 Saved storage file successfully
+19:41:01 saveConfig: Updated Items
+19:41:01 Saving storage file
+19:41:01 Saved storage file successfully
+19:41:01 saveConfig: Updated Items
+19:41:01 Saving storage file
+19:41:02 Saved storage file successfully
+19:41:02 saveConfig: Updated Items
+19:41:02 Saving storage file
+19:41:02 Saved storage file successfully
+19:41:02 saveConfig: Updated Items
+19:41:02 Saving storage file
+19:41:02 Saved storage file successfully
+19:41:13 saveConfig: Updated Items
+19:41:13 Saving storage file
+19:41:14 Saved storage file successfully
+19:41:14 saveConfig: Updated Items
+19:41:14 Saving storage file
+19:41:14 Saved storage file successfully
+19:41:14 saveConfig: saving-data
+19:41:14 Saving pets file
+19:41:14 Saved pets file successfully
+19:41:14 saveConfig: saving-data
+19:41:14 Saving pets file
+19:41:14 Saved pets file successfully
+19:41:20 saveConfig: Updated Items
+19:41:20 Saving storage file
+19:41:20 Saved storage file successfully
+19:41:20 saveConfig: Updated Items
+19:41:20 Saving storage file
+19:41:21 Saved storage file successfully
+19:41:27 saveConfig: auto-save-60s
+19:41:27 Saving config file
+19:41:27 Saved config file successfully
+19:41:27 saveConfig: auto-save-60s
+19:41:27 Saving config file
+19:41:27 Saved config file successfully
+19:41:45 saveConfig: saving-data
+19:41:45 Saving pets file
+19:41:45 Saved pets file successfully
+19:41:45 saveConfig: saving-data
+19:41:45 Saving pets file
+19:41:45 Saved pets file successfully
+19:42:27 saveConfig: auto-save-60s
+19:42:27 Saving config file
+19:42:27 Saved config file successfully
+19:42:27 saveConfig: auto-save-60s
+19:42:27 Saving config file
+19:42:27 Saved config file successfully
+19:42:42 saveConfig: Updated Items
+19:42:42 Saving storage file
+19:42:42 Saved storage file successfully
+19:42:42 saveConfig: Updated Items
+19:42:42 Saving storage file
+19:42:43 Saved storage file successfully
+19:43:27 saveConfig: auto-save-60s
+19:43:27 Saving config file
+19:43:27 Saved config file successfully
+19:43:27 saveConfig: auto-save-60s
+19:43:27 Saving config file
+19:43:27 Saved config file successfully
+19:44:17 saveConfig: Updated Items
+19:44:17 Saving storage file
+19:44:17 Saved storage file successfully
+19:44:17 saveConfig: Updated Items
+19:44:17 Saving storage file
+19:44:18 Saved storage file successfully
+19:44:19 saveConfig: saving-data
+19:44:19 Saving pets file
+19:44:19 Saved pets file successfully
+19:44:19 saveConfig: saving-data
+19:44:19 Saving pets file
+19:44:19 Saved pets file successfully
+19:44:27 saveConfig: auto-save-60s
+19:44:27 Saving config file
+19:44:27 Saved config file successfully
+19:44:27 saveConfig: auto-save-60s
+19:44:27 Saving config file
+19:44:27 Saved config file successfully
+19:44:31 saveConfig: Updated Items
+19:44:31 Saving storage file
+19:44:31 Saved storage file successfully
+19:44:31 saveConfig: Updated Items
+19:44:31 Saving storage file
+19:44:32 Saved storage file successfully
+19:45:27 saveConfig: auto-save-60s
+19:45:27 Saving config file
+19:45:27 Saved config file successfully
+19:45:27 saveConfig: auto-save-60s
+19:45:27 Saving config file
+19:45:27 Saved config file successfully
+19:46:23 saveConfig: saving-data
+19:46:23 Saving pets file
+19:46:23 Saved pets file successfully
+19:46:23 saveConfig: saving-data
+19:46:23 Saving pets file
+19:46:23 Saved pets file successfully
+19:46:24 saveConfig: Updated Items
+19:46:24 Saving storage file
+19:46:24 Saved storage file successfully
+19:46:24 saveConfig: Updated Items
+19:46:24 Saving storage file
+19:46:25 Saved storage file successfully
+19:46:25 saveConfig: Updated Items
+19:46:25 Saving storage file
+19:46:26 Saved storage file successfully
+19:46:26 saveConfig: Updated Items
+19:46:26 Saving storage file
+19:46:26 Saved storage file successfully
+19:46:27 saveConfig: auto-save-60s
+19:46:27 Saving config file
+19:46:27 Saved config file successfully
+19:46:27 saveConfig: auto-save-60s
+19:46:27 Saving config file
+19:46:27 Saved config file successfully
+19:47:27 saveConfig: auto-save-60s
+19:47:27 Saving config file
+19:47:27 Saved config file successfully
+19:47:27 saveConfig: auto-save-60s
+19:47:27 Saving config file
+19:47:27 Saved config file successfully
+19:48:12 saveConfig: saving-data
+19:48:12 Saving pets file
+19:48:12 saveConfig: Updated Items
+19:48:12 Saving storage file
+19:48:12 Saved pets file successfully
+19:48:12 saveConfig: saving-data
+19:48:12 Saving pets file
+19:48:12 Saved pets file successfully
+19:48:12 Saved storage file successfully
+19:48:12 saveConfig: Updated Items
+19:48:12 Saving storage file
+19:48:13 Saved storage file successfully
+19:48:13 saveConfig: Updated Items
+19:48:13 Saving storage file
+19:48:13 Saved storage file successfully
+19:48:13 saveConfig: Updated Items
+19:48:13 Saving storage file
+19:48:14 Saved storage file successfully
+19:48:14 saveConfig: Updated Items
+19:48:14 Saving storage file
+19:48:14 Saved storage file successfully
+19:48:14 saveConfig: Updated Items
+19:48:14 Saving storage file
+19:48:15 Saved storage file successfully
+19:48:27 saveConfig: auto-save-60s
+19:48:27 Saving config file
+19:48:27 Saved config file successfully
+19:48:27 saveConfig: auto-save-60s
+19:48:27 Saving config file
+19:48:27 Saved config file successfully
+19:48:43 saveConfig: saving-data
+19:48:43 Saving pets file
+19:48:43 Saved pets file successfully
+19:48:43 saveConfig: saving-data
+19:48:43 Saving pets file
+19:48:43 Saved pets file successfully
+19:49:02 saveConfig: Updated Items
+19:49:02 Saving storage file
+19:49:02 Saved storage file successfully
+19:49:02 saveConfig: Updated Items
+19:49:02 Saving storage file
+19:49:03 Saved storage file successfully
+19:49:03 saveConfig: Updated Items
+19:49:03 Saving storage file
+19:49:03 Saved storage file successfully
+19:49:03 saveConfig: Updated Items
+19:49:03 Saving storage file
+19:49:04 Saved storage file successfully
+19:49:04 saveConfig: Updated Items
+19:49:04 Saving storage file
+19:49:04 Saved storage file successfully
+19:49:04 saveConfig: Updated Items
+19:49:04 Saving storage file
+19:49:05 Saved storage file successfully
+19:49:14 saveConfig: saving-data
+19:49:14 Saving pets file
+19:49:14 Saved pets file successfully
+19:49:14 saveConfig: saving-data
+19:49:14 Saving pets file
+19:49:14 Saved pets file successfully
+19:49:27 saveConfig: auto-save-60s
+19:49:27 Saving config file
+19:49:27 Saved config file successfully
+19:49:27 saveConfig: auto-save-60s
+19:49:27 Saving config file
+19:49:27 Saved config file successfully
+19:50:27 saveConfig: auto-save-60s
+19:50:27 Saving config file
+19:50:27 Saved config file successfully
+19:50:27 saveConfig: auto-save-60s
+19:50:27 Saving config file
+19:50:27 Saved config file successfully
+19:50:46 saveConfig: saving-data
+19:50:46 Saving pets file
+19:50:46 saveConfig: Updated Items
+19:50:46 Saving storage file
+19:50:46 Saved pets file successfully
+19:50:46 saveConfig: saving-data
+19:50:46 Saving pets file
+19:50:46 Saved pets file successfully
+19:50:46 Saved storage file successfully
+19:50:46 saveConfig: Updated Items
+19:50:46 Saving storage file
+19:50:47 Saved storage file successfully
+19:50:47 saveConfig: Updated Items
+19:50:47 Saving storage file
+19:50:47 Saved storage file successfully
+19:50:47 saveConfig: Updated Items
+19:50:47 Saving storage file
+19:50:48 Saved storage file successfully
+19:50:51 saveConfig: Updated Items
+19:50:51 Saving storage file
+19:50:51 Saved storage file successfully
+19:50:51 saveConfig: Updated Items
+19:50:51 Saving storage file
+19:50:52 Saved storage file successfully
+19:50:53 saveConfig: Updated Items
+19:50:53 Saving storage file
+19:50:53 Saved storage file successfully
+19:50:53 saveConfig: Updated Items
+19:50:53 Saving storage file
+19:50:54 Saved storage file successfully
+19:50:55 saveConfig: Updated Items
+19:50:55 Saving storage file
+19:50:55 Saved storage file successfully
+19:50:55 saveConfig: Updated Items
+19:50:55 Saving storage file
+19:50:56 Saved storage file successfully
+19:50:56 saveConfig: Updated Items
+19:50:56 Saving storage file
+19:50:56 Saved storage file successfully
+19:50:56 saveConfig: Updated Items
+19:50:56 Saving storage file
+19:50:57 Saved storage file successfully
+19:50:57 saveConfig: Updated Items
+19:50:57 Saving storage file
+19:50:57 Saved storage file successfully
+19:50:57 saveConfig: Updated Items
+19:50:57 Saving storage file
+19:50:58 Saved storage file successfully
+19:50:58 saveConfig: Updated Items
+19:50:58 Saving storage file
+19:50:59 Saved storage file successfully
+19:50:59 saveConfig: Updated Items
+19:50:59 Saving storage file
+19:50:59 Saved storage file successfully
+19:50:59 saveConfig: Updated Items
+19:50:59 Saving storage file
+19:50:59 Saved storage file successfully
+19:50:59 saveConfig: Updated Items
+19:50:59 Saving storage file
+19:51:00 Saved storage file successfully
+19:51:00 saveConfig: Updated Items
+19:51:00 Saving storage file
+19:51:00 Saved storage file successfully
+19:51:00 saveConfig: Updated Items
+19:51:00 Saving storage file
+19:51:01 Saved storage file successfully
+19:51:01 saveConfig: Updated Items
+19:51:01 Saving storage file
+19:51:01 Saved storage file successfully
+19:51:01 saveConfig: Updated Items
+19:51:01 Saving storage file
+19:51:02 Saved storage file successfully
+19:51:02 saveConfig: Updated Items
+19:51:02 Saving storage file
+19:51:02 Saved storage file successfully
+19:51:02 saveConfig: Updated Items
+19:51:02 Saving storage file
+19:51:03 Saved storage file successfully
+19:51:27 saveConfig: auto-save-60s
+19:51:27 Saving config file
+19:51:27 Saved config file successfully
+19:51:27 saveConfig: auto-save-60s
+19:51:27 Saving config file
+19:51:27 Saved config file successfully
+19:52:27 saveConfig: auto-save-60s
+19:52:27 Saving config file
+19:52:27 Saved config file successfully
+19:52:27 saveConfig: auto-save-60s
+19:52:27 Saving config file
+19:52:27 Saved config file successfully
+19:53:27 saveConfig: auto-save-60s
+19:53:27 Saving config file
+19:53:27 Saved config file successfully
+19:53:27 saveConfig: auto-save-60s
+19:53:27 Saving config file
+19:53:27 Saved config file successfully
+19:54:27 saveConfig: auto-save-60s
+19:54:27 Saving config file
+19:54:27 Saved config file successfully
+19:54:27 saveConfig: auto-save-60s
+19:54:27 Saving config file
+19:54:27 Saved config file successfully
+19:54:59 saveConfig: Updated Items
+19:54:59 Saving storage file
+19:54:59 Saved storage file successfully
+19:54:59 saveConfig: Updated Items
+19:54:59 Saving storage file
+19:55:00 Saved storage file successfully
+19:55:01 saveConfig: Updated Items
+19:55:01 Saving storage file
+19:55:01 Saved storage file successfully
+19:55:01 saveConfig: Updated Items
+19:55:01 Saving storage file
+19:55:02 Saved storage file successfully
+19:55:03 saveConfig: Updated Items
+19:55:03 Saving storage file
+19:55:03 Saved storage file successfully
+19:55:03 saveConfig: Updated Items
+19:55:03 Saving storage file
+19:55:04 Saved storage file successfully
+19:55:05 saveConfig: Updated Items
+19:55:05 Saving storage file
+19:55:05 Saved storage file successfully
+19:55:05 saveConfig: Updated Items
+19:55:05 Saving storage file
+19:55:06 Saved storage file successfully
+19:55:07 saveConfig: Updated Items
+19:55:07 Saving storage file
+19:55:07 Saved storage file successfully
+19:55:07 saveConfig: Updated Items
+19:55:07 Saving storage file
+19:55:07 Saved storage file successfully
+19:55:09 saveConfig: Updated Items
+19:55:09 Saving storage file
+19:55:09 Saved storage file successfully
+19:55:09 saveConfig: Updated Items
+19:55:09 Saving storage file
+19:55:09 Saved storage file successfully
+19:55:14 saveConfig: Updated Items
+19:55:14 Saving storage file
+19:55:14 Saved storage file successfully
+19:55:14 saveConfig: Updated Items
+19:55:14 Saving storage file
+19:55:15 Saved storage file successfully
+19:55:15 saveConfig: Updated Items
+19:55:15 Saving storage file
+19:55:15 Saved storage file successfully
+19:55:15 saveConfig: Updated Items
+19:55:15 Saving storage file
+19:55:16 Saved storage file successfully
+19:55:18 saveConfig: Updated Items
+19:55:18 Saving storage file
+19:55:18 Saved storage file successfully
+19:55:18 saveConfig: Updated Items
+19:55:18 Saving storage file
+19:55:19 Saved storage file successfully
+19:55:20 saveConfig: Updated Items
+19:55:20 Saving storage file
+19:55:20 Saved storage file successfully
+19:55:20 saveConfig: Updated Items
+19:55:20 Saving storage file
+19:55:21 Saved storage file successfully
+19:55:22 saveConfig: Updated Items
+19:55:22 Saving storage file
+19:55:22 Saved storage file successfully
+19:55:22 saveConfig: Updated Items
+19:55:22 Saving storage file
+19:55:23 Saved storage file successfully
+19:55:23 saveConfig: Updated Items
+19:55:23 Saving storage file
+19:55:23 Saved storage file successfully
+19:55:23 saveConfig: Updated Items
+19:55:23 Saving storage file
+19:55:24 Saved storage file successfully
+19:55:25 saveConfig: Updated Items
+19:55:25 Saving storage file
+19:55:25 Saved storage file successfully
+19:55:25 saveConfig: Updated Items
+19:55:25 Saving storage file
+19:55:26 Saved storage file successfully
+19:55:27 saveConfig: auto-save-60s
+19:55:27 Saving config file
+19:55:27 Saved config file successfully
+19:55:27 saveConfig: auto-save-60s
+19:55:27 Saving config file
+19:55:27 Saved config file successfully
+19:55:27 saveConfig: Updated Items
+19:55:27 Saving storage file
+19:55:27 Saved storage file successfully
+19:55:27 saveConfig: Updated Items
+19:55:27 Saving storage file
+19:55:27 Saved storage file successfully
+19:55:28 saveConfig: Updated Items
+19:55:28 Saving storage file
+19:55:28 Saved storage file successfully
+19:55:28 saveConfig: Updated Items
+19:55:28 Saving storage file
+19:55:29 Saved storage file successfully
+19:55:30 saveConfig: Updated Items
+19:55:30 Saving storage file
+19:55:30 Saved storage file successfully
+19:55:30 saveConfig: Updated Items
+19:55:30 Saving storage file
+19:55:31 Saved storage file successfully
+19:55:31 saveConfig: Updated Items
+19:55:31 Saving storage file
+19:55:31 Saved storage file successfully
+19:55:31 saveConfig: Updated Items
+19:55:31 Saving storage file
+19:55:32 Saved storage file successfully
+19:55:33 saveConfig: Updated Items
+19:55:33 Saving storage file
+19:55:33 Saved storage file successfully
+19:55:33 saveConfig: Updated Items
+19:55:33 Saving storage file
+19:55:33 Saved storage file successfully
+19:55:35 saveConfig: Updated Items
+19:55:35 Saving storage file
+19:55:35 Saved storage file successfully
+19:55:35 saveConfig: Updated Items
+19:55:35 Saving storage file
+19:55:36 Saved storage file successfully
+19:55:41 saveConfig: Updated Items
+19:55:41 Saving storage file
+19:55:41 Saved storage file successfully
+19:55:41 saveConfig: Updated Items
+19:55:41 Saving storage file
+19:55:42 Saved storage file successfully
+19:55:42 saveConfig: Updated Items
+19:55:42 Saving storage file
+19:55:42 Saved storage file successfully
+19:55:42 saveConfig: Updated Items
+19:55:42 Saving storage file
+19:55:43 Saved storage file successfully
+19:55:44 saveConfig: Updated Items
+19:55:44 Saving storage file
+19:55:44 Saved storage file successfully
+19:55:44 saveConfig: Updated Items
+19:55:44 Saving storage file
+19:55:45 Saved storage file successfully
+19:55:45 saveConfig: Updated Items
+19:55:45 Saving storage file
+19:55:45 Saved storage file successfully
+19:55:45 saveConfig: Updated Items
+19:55:45 Saving storage file
+19:55:46 Saved storage file successfully
+19:56:22 saveConfig: saving-data
+19:56:22 Saving pets file
+19:56:22 saveConfig: Updated Items
+19:56:22 Saving storage file
+19:56:22 Saved pets file successfully
+19:56:22 saveConfig: saving-data
+19:56:22 Saving pets file
+19:56:22 Saved pets file successfully
+19:56:22 Saved storage file successfully
+19:56:22 saveConfig: Updated Items
+19:56:22 Saving storage file
+19:56:23 Saved storage file successfully
+19:56:25 saveConfig: Updated Items
+19:56:25 Saving storage file
+19:56:25 Saved storage file successfully
+19:56:25 saveConfig: Updated Items
+19:56:25 Saving storage file
+19:56:26 Saved storage file successfully
+19:56:26 saveConfig: Updated Items
+19:56:26 Saving storage file
+19:56:26 Saved storage file successfully
+19:56:26 saveConfig: Updated Items
+19:56:26 Saving storage file
+19:56:27 Saved storage file successfully
+19:56:27 saveConfig: auto-save-60s
+19:56:27 Saving config file
+19:56:27 Saved config file successfully
+19:56:27 saveConfig: auto-save-60s
+19:56:27 Saving config file
+19:56:27 Saved config file successfully
+19:57:27 saveConfig: auto-save-60s
+19:57:27 Saving config file
+19:57:27 Saved config file successfully
+19:57:27 saveConfig: auto-save-60s
+19:57:27 Saving config file
+19:57:27 Saved config file successfully
+19:58:27 saveConfig: auto-save-60s
+19:58:27 Saving config file
+19:58:27 Saved config file successfully
+19:58:27 saveConfig: auto-save-60s
+19:58:27 Saving config file
+19:58:27 Saved config file successfully
+19:58:53 saveConfig: saving-data
+19:58:53 Saving pets file
+19:58:53 Saved pets file successfully
+19:58:53 saveConfig: saving-data
+19:58:53 Saving pets file
+19:58:53 Saved pets file successfully
+19:59:00 saveConfig: Updated Items
+19:59:00 Saving storage file
+19:59:00 Saved storage file successfully
+19:59:00 saveConfig: Updated Items
+19:59:00 Saving storage file
+19:59:01 Saved storage file successfully
+19:59:01 saveConfig: Updated Items
+19:59:01 Saving storage file
+19:59:01 Saved storage file successfully
+19:59:01 saveConfig: Updated Items
+19:59:01 Saving storage file
+19:59:02 Saved storage file successfully
+19:59:27 saveConfig: auto-save-60s
+19:59:27 Saving config file
+19:59:27 Saved config file successfully
+19:59:27 saveConfig: auto-save-60s
+19:59:27 Saving config file
+19:59:27 Saved config file successfully
+20:00:27 saveConfig: auto-save-60s
+20:00:27 Saving config file
+20:00:27 Saved config file successfully
+20:00:27 saveConfig: auto-save-60s
+20:00:27 Saving config file
+20:00:27 Saved config file successfully
+20:01:27 saveConfig: auto-save-60s
+20:01:27 Saving config file
+20:01:27 Saved config file successfully
+20:01:27 saveConfig: auto-save-60s
+20:01:27 Saving config file
+20:01:27 Saved config file successfully
+20:02:27 saveConfig: auto-save-60s
+20:02:27 Saving config file
+20:02:27 Saved config file successfully
+20:02:27 saveConfig: auto-save-60s
+20:02:27 Saving config file
+20:02:27 Saved config file successfully
+20:03:27 saveConfig: auto-save-60s
+20:03:27 Saving config file
+20:03:27 Saved config file successfully
+20:03:27 saveConfig: auto-save-60s
+20:03:27 Saving config file
+20:03:27 Saved config file successfully
+20:04:27 saveConfig: auto-save-60s
+20:04:27 Saving config file
+20:04:27 Saved config file successfully
+20:04:27 saveConfig: auto-save-60s
+20:04:27 Saving config file
+20:04:27 Saved config file successfully
+20:05:27 saveConfig: auto-save-60s
+20:05:27 Saving config file
+20:05:27 Saved config file successfully
+20:05:27 saveConfig: auto-save-60s
+20:05:27 Saving config file
+20:05:27 Saved config file successfully
+20:06:27 saveConfig: auto-save-60s
+20:06:27 Saving config file
+20:06:27 Saved config file successfully
+20:06:27 saveConfig: auto-save-60s
+20:06:27 Saving config file
+20:06:27 Saved config file successfully
+20:07:27 saveConfig: auto-save-60s
+20:07:27 Saving config file
+20:07:27 Saved config file successfully
+20:07:27 saveConfig: auto-save-60s
+20:07:27 Saving config file
+20:07:27 Saved config file successfully
+20:08:17 saveConfig: saving-data
+20:08:17 saveConfig: Updated Items
+20:08:17 Saving storage file
+20:08:17 Saving pets file
+20:08:17 Saved pets file successfully
+20:08:17 saveConfig: saving-data
+20:08:17 Saving pets file
+20:08:17 Saved pets file successfully
+20:08:17 Saved storage file successfully
+20:08:17 saveConfig: Updated Items
+20:08:17 Saving storage file
+20:08:18 Saved storage file successfully
+20:08:19 saveConfig: Updated Items
+20:08:19 Saving storage file
+20:08:19 Saved storage file successfully
+20:08:19 saveConfig: Updated Items
+20:08:19 Saving storage file
+20:08:20 Saved storage file successfully
+20:08:27 saveConfig: auto-save-60s
+20:08:27 Saving config file
+20:08:27 Saved config file successfully
+20:08:27 saveConfig: auto-save-60s
+20:08:27 Saving config file
+20:08:27 Saved config file successfully
+20:09:27 saveConfig: auto-save-60s
+20:09:27 Saving config file
+20:09:27 Saved config file successfully
+20:09:27 saveConfig: auto-save-60s
+20:09:27 Saving config file
+20:09:27 Saved config file successfully
+20:09:35 saveConfig: Updated Items
+20:09:35 Saving storage file
+20:09:35 Saved storage file successfully
+20:09:35 saveConfig: Updated Items
+20:09:35 Saving storage file
+20:09:36 Saved storage file successfully
+20:10:27 saveConfig: auto-save-60s
+20:10:27 Saving config file
+20:10:27 Saved config file successfully
+20:10:27 saveConfig: auto-save-60s
+20:10:27 Saving config file
+20:10:27 Saved config file successfully
+20:11:27 saveConfig: auto-save-60s
+20:11:27 Saving config file
+20:11:27 Saved config file successfully
+20:11:27 saveConfig: auto-save-60s
+20:11:27 Saving config file
+20:11:27 Saved config file successfully
+20:12:27 saveConfig: auto-save-60s
+20:12:27 Saving config file
+20:12:27 Saved config file successfully
+20:12:27 saveConfig: auto-save-60s
+20:12:27 Saving config file
+20:12:27 Saved config file successfully
+20:13:26 saveConfig: Updated Items
+20:13:26 Saving storage file
+20:13:26 Saved storage file successfully
+20:13:26 saveConfig: Updated Items
+20:13:26 Saving storage file
+20:13:26 Saved storage file successfully
+20:13:27 saveConfig: auto-save-60s
+20:13:27 Saving config file
+20:13:27 Saved config file successfully
+20:13:27 saveConfig: auto-save-60s
+20:13:27 Saving config file
+20:13:27 Saved config file successfully
+20:13:27 saveConfig: Updated Items
+20:13:27 Saving storage file
+20:13:27 Saved storage file successfully
+20:13:27 saveConfig: Updated Items
+20:13:27 Saving storage file
+20:13:28 Saved storage file successfully
+20:13:49 saveConfig: Updated Items
+20:13:49 Saving storage file
+20:13:49 Saved storage file successfully
+20:13:49 saveConfig: Updated Items
+20:13:49 Saving storage file
+20:13:50 Saved storage file successfully
+20:13:50 saveConfig: Updated Items
+20:13:50 Saving storage file
+20:13:50 Saved storage file successfully
+20:13:50 saveConfig: Updated Items
+20:13:50 Saving storage file
+20:13:51 Saved storage file successfully
+20:13:51 saveConfig: Updated Items
+20:13:51 Saving storage file
+20:13:51 Saved storage file successfully
+20:13:51 saveConfig: Updated Items
+20:13:51 Saving storage file
+20:13:52 Saved storage file successfully
+20:13:58 saveConfig: Updated Items
+20:13:58 Saving storage file
+20:13:58 Saved storage file successfully
+20:13:58 saveConfig: Updated Items
+20:13:58 Saving storage file
+20:13:59 Saved storage file successfully
+20:13:59 saveConfig: Updated Items
+20:13:59 Saving storage file
+20:13:59 Saved storage file successfully
+20:13:59 saveConfig: Updated Items
+20:13:59 Saving storage file
+20:14:00 Saved storage file successfully
+20:14:00 saveConfig: Updated Items
+20:14:00 Saving storage file
+20:14:00 Saved storage file successfully
+20:14:00 saveConfig: Updated Items
+20:14:00 Saving storage file
+20:14:01 Saved storage file successfully
+20:14:03 saveConfig: Updated Items
+20:14:03 Saving storage file
+20:14:03 Saved storage file successfully
+20:14:03 saveConfig: Updated Items
+20:14:03 Saving storage file
+20:14:04 Saved storage file successfully
+20:14:04 saveConfig: Updated Items
+20:14:04 Saving storage file
+20:14:04 Saved storage file successfully
+20:14:04 saveConfig: Updated Items
+20:14:04 Saving storage file
+20:14:04 Saved storage file successfully
+20:14:05 saveConfig: Updated Items
+20:14:05 Saving storage file
+20:14:05 Saved storage file successfully
+20:14:05 saveConfig: Updated Items
+20:14:05 Saving storage file
+20:14:05 Saved storage file successfully
+20:14:08 saveConfig: Updated Items
+20:14:08 Saving storage file
+20:14:08 Saved storage file successfully
+20:14:08 saveConfig: Updated Items
+20:14:08 Saving storage file
+20:14:09 Saved storage file successfully
+20:14:10 saveConfig: Updated Items
+20:14:10 Saving storage file
+20:14:10 Saved storage file successfully
+20:14:10 saveConfig: Updated Items
+20:14:10 Saving storage file
+20:14:11 Saved storage file successfully
+20:14:13 saveConfig: Updated Items
+20:14:13 Saving storage file
+20:14:13 Saved storage file successfully
+20:14:13 saveConfig: Updated Items
+20:14:13 Saving storage file
+20:14:14 Saved storage file successfully
+20:14:14 saveConfig: Updated Items
+20:14:14 Saving storage file
+20:14:14 Saved storage file successfully
+20:14:14 saveConfig: Updated Items
+20:14:14 Saving storage file
+20:14:15 Saved storage file successfully
+20:14:15 saveConfig: Updated Items
+20:14:15 Saving storage file
+20:14:15 Saved storage file successfully
+20:14:15 saveConfig: Updated Items
+20:14:15 Saving storage file
+20:14:15 Saved storage file successfully
+20:14:27 saveConfig: auto-save-60s
+20:14:27 Saving config file
+20:14:27 Saved config file successfully
+20:14:27 saveConfig: auto-save-60s
+20:14:27 Saving config file
+20:14:27 Saved config file successfully
+20:14:45 saveConfig: saving-data
+20:14:45 Saving pets file
+20:14:45 saveConfig: Updated Items
+20:14:45 Saving storage file
+20:14:45 Saved pets file successfully
+20:14:45 saveConfig: saving-data
+20:14:45 Saving pets file
+20:14:45 Saved pets file successfully
+20:14:45 Saved storage file successfully
+20:14:45 saveConfig: Updated Items
+20:14:45 Saving storage file
+20:14:46 Saved storage file successfully
+20:14:47 saveConfig: Updated Items
+20:14:47 Saving storage file
+20:14:47 Saved storage file successfully
+20:14:47 saveConfig: Updated Items
+20:14:47 Saving storage file
+20:14:48 Saved storage file successfully
+20:14:55 saveConfig: Updated Items
+20:14:55 Saving storage file
+20:14:55 Saved storage file successfully
+20:14:55 saveConfig: Updated Items
+20:14:55 Saving storage file
+20:14:56 Saved storage file successfully
+20:14:56 saveConfig: Updated Items
+20:14:56 Saving storage file
+20:14:56 Saved storage file successfully
+20:14:56 saveConfig: Updated Items
+20:14:56 Saving storage file
+20:14:57 Saved storage file successfully
+20:14:57 saveConfig: Updated Items
+20:14:57 Saving storage file
+20:14:57 Saved storage file successfully
+20:14:57 saveConfig: Updated Items
+20:14:57 Saving storage file
+20:14:58 Saved storage file successfully
+20:14:58 saveConfig: Updated Items
+20:14:58 Saving storage file
+20:14:58 Saved storage file successfully
+20:14:58 saveConfig: Updated Items
+20:14:58 Saving storage file
+20:14:59 Saved storage file successfully
+20:14:59 saveConfig: Updated Items
+20:14:59 Saving storage file
+20:15:00 Saved storage file successfully
+20:15:00 saveConfig: Updated Items
+20:15:00 Saving storage file
+20:15:00 Saved storage file successfully
+20:15:00 saveConfig: Updated Items
+20:15:00 Saving storage file
+20:15:00 Saved storage file successfully
+20:15:00 saveConfig: Updated Items
+20:15:00 Saving storage file
+20:15:01 Saved storage file successfully
+20:15:01 saveConfig: Updated Items
+20:15:01 Saving storage file
+20:15:01 Saved storage file successfully
+20:15:01 saveConfig: Updated Items
+20:15:01 Saving storage file
+20:15:02 Saved storage file successfully
+20:15:27 saveConfig: auto-save-60s
+20:15:27 Saving config file
+20:15:27 Saved config file successfully
+20:15:27 saveConfig: auto-save-60s
+20:15:27 Saving config file
+20:15:27 Saved config file successfully
+20:15:50 saveConfig: saving-data
+20:15:50 Saving pets file
+20:15:50 saveConfig: Updated Items
+20:15:50 Saving storage file
+20:15:50 Saved pets file successfully
+20:15:50 saveConfig: saving-data
+20:15:50 Saving pets file
+20:15:50 Saved pets file successfully
+20:15:50 Saved storage file successfully
+20:15:50 saveConfig: Updated Items
+20:15:50 Saving storage file
+20:15:51 Saved storage file successfully
+20:15:51 saveConfig: Updated Items
+20:15:51 Saving storage file
+20:15:51 Saved storage file successfully
+20:15:51 saveConfig: Updated Items
+20:15:51 Saving storage file
+20:15:52 Saved storage file successfully
+20:15:53 saveConfig: Updated Items
+20:15:53 Saving storage file
+20:15:53 Saved storage file successfully
+20:15:53 saveConfig: Updated Items
+20:15:53 Saving storage file
+20:15:54 Saved storage file successfully
+20:15:58 saveConfig: Updated Items
+20:15:58 Saving storage file
+20:15:58 Saved storage file successfully
+20:15:58 saveConfig: Updated Items
+20:15:58 Saving storage file
+20:15:59 Saved storage file successfully
+20:16:21 saveConfig: saving-data
+20:16:21 Saving pets file
+20:16:21 Saved pets file successfully
+20:16:21 saveConfig: saving-data
+20:16:21 Saving pets file
+20:16:21 Saved pets file successfully
+20:16:27 saveConfig: auto-save-60s
+20:16:27 Saving config file
+20:16:27 Saved config file successfully
+20:16:27 saveConfig: auto-save-60s
+20:16:27 Saving config file
+20:16:27 Saved config file successfully
+20:16:54 saveConfig: saving-data
+20:16:54 Saving pets file
+20:16:54 saveConfig: Updated Items
+20:16:54 Saving storage file
+20:16:54 Saved pets file successfully
+20:16:54 saveConfig: saving-data
+20:16:54 Saving pets file
+20:16:54 Saved pets file successfully
+20:16:54 Saved storage file successfully
+20:16:54 saveConfig: Updated Items
+20:16:54 Saving storage file
+20:16:55 Saved storage file successfully
+20:17:27 saveConfig: auto-save-60s
+20:17:27 Saving config file
+20:17:27 Saved config file successfully
+20:17:27 saveConfig: auto-save-60s
+20:17:27 Saving config file
+20:17:27 Saved config file successfully
+20:17:54 saveConfig: Updated Items
+20:17:54 Saving storage file
+20:17:54 Saved storage file successfully
+20:17:54 saveConfig: Updated Items
+20:17:54 Saving storage file
+20:17:55 Saved storage file successfully
+20:18:22 saveConfig: Updated Items
+20:18:22 Saving storage file
+20:18:22 Saved storage file successfully
+20:18:22 saveConfig: Updated Items
+20:18:22 Saving storage file
+20:18:23 Saved storage file successfully
+20:18:26 saveConfig: Updated Items
+20:18:26 Saving storage file
+20:18:26 Saved storage file successfully
+20:18:26 saveConfig: Updated Items
+20:18:26 Saving storage file
+20:18:27 Saved storage file successfully
+20:18:27 saveConfig: auto-save-60s
+20:18:27 Saving config file
+20:18:27 Saved config file successfully
+20:18:27 saveConfig: auto-save-60s
+20:18:27 Saving config file
+20:18:27 Saved config file successfully
+20:18:32 saveConfig: Updated Items
+20:18:32 Saving storage file
+20:18:32 Saved storage file successfully
+20:18:32 saveConfig: Updated Items
+20:18:32 Saving storage file
+20:18:33 Saved storage file successfully
+20:18:40 saveConfig: Updated Items
+20:18:40 Saving storage file
+20:18:40 Saved storage file successfully
+20:18:40 saveConfig: Updated Items
+20:18:40 Saving storage file
+20:18:41 Saved storage file successfully
+20:18:46 saveConfig: Updated Items
+20:18:46 Saving storage file
+20:18:46 Saved storage file successfully
+20:18:46 saveConfig: Updated Items
+20:18:46 Saving storage file
+20:18:46 Saved storage file successfully
+20:19:27 saveConfig: auto-save-60s
+20:19:27 Saving config file
+20:19:27 Saved config file successfully
+20:19:27 saveConfig: auto-save-60s
+20:19:27 Saving config file
+20:19:27 Saved config file successfully
+20:20:20 saveConfig: saving-data
+20:20:20 Saving pets file
+20:20:20 Saved pets file successfully
+20:20:20 saveConfig: saving-data
+20:20:20 Saving pets file
+20:20:20 Saved pets file successfully
+20:20:25 saveConfig: Updated Items
+20:20:25 Saving storage file
+20:20:25 Saved storage file successfully
+20:20:25 saveConfig: Updated Items
+20:20:25 Saving storage file
+20:20:26 Saved storage file successfully
+20:20:26 saveConfig: Updated Items
+20:20:26 Saving storage file
+20:20:26 Saved storage file successfully
+20:20:26 saveConfig: Updated Items
+20:20:26 Saving storage file
+20:20:27 Saved storage file successfully
+20:20:27 saveConfig: auto-save-60s
+20:20:27 Saving config file
+20:20:27 Saved config file successfully
+20:20:27 saveConfig: auto-save-60s
+20:20:27 Saving config file
+20:20:27 Saved config file successfully
+20:20:28 saveConfig: Updated Items
+20:20:28 Saving storage file
+20:20:28 Saved storage file successfully
+20:20:28 saveConfig: Updated Items
+20:20:28 Saving storage file
+20:20:29 Saved storage file successfully
+20:20:33 saveConfig: Updated Items
+20:20:33 Saving storage file
+20:20:33 Saved storage file successfully
+20:20:33 saveConfig: Updated Items
+20:20:33 Saving storage file
+20:20:34 Saved storage file successfully
+20:20:34 saveConfig: Updated Items
+20:20:34 Saving storage file
+20:20:34 Saved storage file successfully
+20:20:34 saveConfig: Updated Items
+20:20:34 Saving storage file
+20:20:35 Saved storage file successfully
+20:20:35 saveConfig: Updated Items
+20:20:35 Saving storage file
+20:20:35 Saved storage file successfully
+20:20:35 saveConfig: Updated Items
+20:20:35 Saving storage file
+20:20:36 Saved storage file successfully
+20:20:36 saveConfig: Updated Items
+20:20:36 Saving storage file
+20:20:36 Saved storage file successfully
+20:20:36 saveConfig: Updated Items
+20:20:36 Saving storage file
+20:20:37 Saved storage file successfully
+20:20:37 saveConfig: Updated Items
+20:20:37 Saving storage file
+20:20:37 Saved storage file successfully
+20:20:37 saveConfig: Updated Items
+20:20:37 Saving storage file
+20:20:37 Saved storage file successfully
+20:20:38 saveConfig: Updated Items
+20:20:38 Saving storage file
+20:20:38 Saved storage file successfully
+20:20:38 saveConfig: Updated Items
+20:20:38 Saving storage file
+20:20:39 Saved storage file successfully
+20:20:39 saveConfig: Updated Items
+20:20:39 Saving storage file
+20:20:39 Saved storage file successfully
+20:20:39 saveConfig: Updated Items
+20:20:39 Saving storage file
+20:20:40 Saved storage file successfully
+20:20:41 saveConfig: Updated Items
+20:20:41 Saving storage file
+20:20:41 Saved storage file successfully
+20:20:41 saveConfig: Updated Items
+20:20:41 Saving storage file
+20:20:41 Saved storage file successfully
+20:20:43 saveConfig: Updated Items
+20:20:43 Saving storage file
+20:20:43 Saved storage file successfully
+20:20:43 saveConfig: Updated Items
+20:20:43 Saving storage file
+20:20:44 Saved storage file successfully
+20:20:44 saveConfig: Updated Items
+20:20:44 Saving storage file
+20:20:44 Saved storage file successfully
+20:20:44 saveConfig: Updated Items
+20:20:44 Saving storage file
+20:20:45 Saved storage file successfully
+20:20:45 saveConfig: Updated Items
+20:20:45 Saving storage file
+20:20:45 Saved storage file successfully
+20:20:45 saveConfig: Updated Items
+20:20:45 Saving storage file
+20:20:46 Saved storage file successfully
+20:20:48 saveConfig: Updated Items
+20:20:48 Saving storage file
+20:20:48 Saved storage file successfully
+20:20:48 saveConfig: Updated Items
+20:20:48 Saving storage file
+20:20:49 Saved storage file successfully
+20:20:51 saveConfig: saving-data
+20:20:51 Saving pets file
+20:20:51 Saved pets file successfully
+20:20:51 saveConfig: saving-data
+20:20:51 Saving pets file
+20:20:51 Saved pets file successfully
+20:20:52 saveConfig: Updated Items
+20:20:52 Saving storage file
+20:20:52 Saved storage file successfully
+20:20:52 saveConfig: Updated Items
+20:20:52 Saving storage file
+20:20:53 Saved storage file successfully
+20:20:59 saveConfig: Updated Items
+20:20:59 Saving storage file
+20:20:59 Saved storage file successfully
+20:20:59 saveConfig: Updated Items
+20:20:59 Saving storage file
+20:21:00 Saved storage file successfully
+20:21:05 saveConfig: Updated Items
+20:21:05 Saving storage file
+20:21:05 Saved storage file successfully
+20:21:05 saveConfig: Updated Items
+20:21:05 Saving storage file
+20:21:06 Saved storage file successfully
+20:21:06 saveConfig: Updated Items
+20:21:06 Saving storage file
+20:21:06 Saved storage file successfully
+20:21:06 saveConfig: Updated Items
+20:21:06 Saving storage file
+20:21:07 Saved storage file successfully
+20:21:09 saveConfig: Updated Items
+20:21:09 Saving storage file
+20:21:09 Saved storage file successfully
+20:21:09 saveConfig: Updated Items
+20:21:09 Saving storage file
+20:21:10 Saved storage file successfully
+20:21:11 saveConfig: Updated Items
+20:21:11 Saving storage file
+20:21:11 Saved storage file successfully
+20:21:11 saveConfig: Updated Items
+20:21:11 Saving storage file
+20:21:12 Saved storage file successfully
+20:21:12 saveConfig: Updated Items
+20:21:12 Saving storage file
+20:21:12 Saved storage file successfully
+20:21:12 saveConfig: Updated Items
+20:21:12 Saving storage file
+20:21:13 Saved storage file successfully
+20:21:14 saveConfig: Updated Items
+20:21:14 Saving storage file
+20:21:14 Saved storage file successfully
+20:21:14 saveConfig: Updated Items
+20:21:14 Saving storage file
+20:21:15 Saved storage file successfully
+20:21:15 saveConfig: Updated Items
+20:21:15 Saving storage file
+20:21:15 Saved storage file successfully
+20:21:15 saveConfig: Updated Items
+20:21:15 Saving storage file
+20:21:16 Saved storage file successfully
+20:21:16 saveConfig: Updated Items
+20:21:16 Saving storage file
+20:21:16 Saved storage file successfully
+20:21:16 saveConfig: Updated Items
+20:21:16 Saving storage file
+20:21:17 Saved storage file successfully
+20:21:21 saveConfig: saving-data
+20:21:21 Saving pets file
+20:21:21 Saved pets file successfully
+20:21:21 saveConfig: saving-data
+20:21:21 Saving pets file
+20:21:21 Saved pets file successfully
+20:21:27 saveConfig: auto-save-60s
+20:21:27 Saving config file
+20:21:27 Saved config file successfully
+20:21:27 saveConfig: auto-save-60s
+20:21:27 Saving config file
+20:21:27 Saved config file successfully
+20:21:58 saveConfig: saving-data
+20:21:58 Saving pets file
+20:21:58 saveConfig: Updated Items
+20:21:58 Saving storage file
+20:21:58 Saved pets file successfully
+20:21:58 saveConfig: saving-data
+20:21:58 Saving pets file
+20:21:58 Saved pets file successfully
+20:21:58 Saved storage file successfully
+20:21:58 saveConfig: Updated Items
+20:21:58 Saving storage file
+20:21:59 Saved storage file successfully
+20:22:00 saveConfig: Updated Items
+20:22:00 Saving storage file
+20:22:00 Saved storage file successfully
+20:22:00 saveConfig: Updated Items
+20:22:00 Saving storage file
+20:22:01 Saved storage file successfully
+20:22:02 saveConfig: Updated Items
+20:22:02 Saving storage file
+20:22:02 Saved storage file successfully
+20:22:02 saveConfig: Updated Items
+20:22:02 Saving storage file
+20:22:03 Saved storage file successfully
+20:22:03 saveConfig: Updated Items
+20:22:03 Saving storage file
+20:22:03 Saved storage file successfully
+20:22:03 saveConfig: Updated Items
+20:22:03 Saving storage file
+20:22:04 Saved storage file successfully
+20:22:05 saveConfig: Updated Items
+20:22:05 Saving storage file
+20:22:06 Saved storage file successfully
+20:22:06 saveConfig: Updated Items
+20:22:06 Saving storage file
+20:22:06 Saved storage file successfully
+20:22:06 saveConfig: Updated Items
+20:22:06 Saving storage file
+20:22:06 Saved storage file successfully
+20:22:06 saveConfig: Updated Items
+20:22:06 Saving storage file
+20:22:07 Saved storage file successfully
+20:22:07 saveConfig: Updated Items
+20:22:07 Saving storage file
+20:22:07 Saved storage file successfully
+20:22:07 saveConfig: Updated Items
+20:22:07 Saving storage file
+20:22:08 Saved storage file successfully
+20:22:23 saveConfig: Updated Items
+20:22:23 Saving storage file
+20:22:23 Saved storage file successfully
+20:22:23 saveConfig: Updated Items
+20:22:23 Saving storage file
+20:22:24 Saved storage file successfully
+20:22:24 saveConfig: Updated Items
+20:22:24 Saving storage file
+20:22:24 Saved storage file successfully
+20:22:24 saveConfig: Updated Items
+20:22:24 Saving storage file
+20:22:25 Saved storage file successfully
+20:22:25 saveConfig: Updated Items
+20:22:25 Saving storage file
+20:22:25 Saved storage file successfully
+20:22:25 saveConfig: Updated Items
+20:22:25 Saving storage file
+20:22:26 Saved storage file successfully
+20:22:26 saveConfig: Updated Items
+20:22:26 Saving storage file
+20:22:26 Saved storage file successfully
+20:22:26 saveConfig: Updated Items
+20:22:26 Saving storage file
+20:22:27 Saved storage file successfully
+20:22:27 saveConfig: auto-save-60s
+20:22:27 Saving config file
+20:22:27 Saved config file successfully
+20:22:27 saveConfig: auto-save-60s
+20:22:27 Saving config file
+20:22:27 Saved config file successfully
+20:22:44 saveConfig: Updated Items
+20:22:44 Saving storage file
+20:22:44 Saved storage file successfully
+20:22:44 saveConfig: Updated Items
+20:22:44 Saving storage file
+20:22:45 Saved storage file successfully
+20:22:46 saveConfig: Updated Items
+20:22:46 Saving storage file
+20:22:46 Saved storage file successfully
+20:22:46 saveConfig: Updated Items
+20:22:46 Saving storage file
+20:22:47 Saved storage file successfully
+20:22:54 saveConfig: Updated Items
+20:22:54 Saving storage file
+20:22:54 Saved storage file successfully
+20:22:54 saveConfig: Updated Items
+20:22:54 Saving storage file
+20:22:55 Saved storage file successfully
+20:22:55 saveConfig: Updated Items
+20:22:55 Saving storage file
+20:22:55 Saved storage file successfully
+20:22:55 saveConfig: Updated Items
+20:22:55 Saving storage file
+20:22:56 Saved storage file successfully
+20:22:56 saveConfig: Updated Items
+20:22:56 Saving storage file
+20:22:56 Saved storage file successfully
+20:22:56 saveConfig: Updated Items
+20:22:56 Saving storage file
+20:22:57 Saved storage file successfully
+20:22:57 saveConfig: Updated Items
+20:22:57 Saving storage file
+20:22:57 Saved storage file successfully
+20:22:57 saveConfig: Updated Items
+20:22:57 Saving storage file
+20:22:58 Saved storage file successfully
+20:22:58 saveConfig: Updated Items
+20:22:58 Saving storage file
+20:22:58 Saved storage file successfully
+20:22:58 saveConfig: Updated Items
+20:22:58 Saving storage file
+20:22:59 Saved storage file successfully
+20:23:12 saveConfig: Updated Items
+20:23:12 Saving storage file
+20:23:12 Saved storage file successfully
+20:23:12 saveConfig: Updated Items
+20:23:12 Saving storage file
+20:23:12 Saved storage file successfully
+20:23:15 saveConfig: saving-data
+20:23:15 Saving pets file
+20:23:15 Saved pets file successfully
+20:23:15 saveConfig: saving-data
+20:23:15 Saving pets file
+20:23:15 Saved pets file successfully
+20:23:16 saveConfig: Updated Items
+20:23:16 Saving storage file
+20:23:16 Saved storage file successfully
+20:23:16 saveConfig: Updated Items
+20:23:16 Saving storage file
+20:23:17 Saved storage file successfully
+20:23:17 saveConfig: Updated Items
+20:23:17 Saving storage file
+20:23:17 Saved storage file successfully
+20:23:17 saveConfig: Updated Items
+20:23:17 Saving storage file
+20:23:17 Saved storage file successfully
+20:23:19 saveConfig: Updated Items
+20:23:19 Saving storage file
+20:23:19 Saved storage file successfully
+20:23:19 saveConfig: Updated Items
+20:23:19 Saving storage file
+20:23:20 Saved storage file successfully
+20:23:20 saveConfig: Updated Items
+20:23:20 Saving storage file
+20:23:20 Saved storage file successfully
+20:23:20 saveConfig: Updated Items
+20:23:20 Saving storage file
+20:23:21 Saved storage file successfully
+20:23:21 saveConfig: Updated Items
+20:23:21 Saving storage file
+20:23:21 Saved storage file successfully
+20:23:21 saveConfig: Updated Items
+20:23:21 Saving storage file
+20:23:22 Saved storage file successfully
+20:23:22 saveConfig: Updated Items
+20:23:22 Saving storage file
+20:23:22 Saved storage file successfully
+20:23:22 saveConfig: Updated Items
+20:23:22 Saving storage file
+20:23:23 Saved storage file successfully
+20:23:23 saveConfig: Updated Items
+20:23:23 Saving storage file
+20:23:23 Saved storage file successfully
+20:23:23 saveConfig: Updated Items
+20:23:23 Saving storage file
+20:23:24 Saved storage file successfully
+20:23:24 saveConfig: Updated Items
+20:23:24 Saving storage file
+20:23:24 Saved storage file successfully
+20:23:24 saveConfig: Updated Items
+20:23:24 Saving storage file
+20:23:25 Saved storage file successfully
+20:23:27 saveConfig: auto-save-60s
+20:23:27 Saving config file
+20:23:27 Saved config file successfully
+20:23:27 saveConfig: auto-save-60s
+20:23:27 Saving config file
+20:23:27 Saved config file successfully
+20:23:28 saveConfig: Updated Items
+20:23:28 Saving storage file
+20:23:28 Saved storage file successfully
+20:23:28 saveConfig: Updated Items
+20:23:28 Saving storage file
+20:23:29 Saved storage file successfully
+20:23:34 saveConfig: Updated Items
+20:23:34 Saving storage file
+20:23:34 Saved storage file successfully
+20:23:34 saveConfig: Updated Items
+20:23:34 Saving storage file
+20:23:35 Saved storage file successfully
+20:23:44 saveConfig: Updated Items
+20:23:44 Saving storage file
+20:23:44 Saved storage file successfully
+20:23:44 saveConfig: Updated Items
+20:23:44 Saving storage file
+20:23:45 Saved storage file successfully
+20:23:46 saveConfig: saving-data
+20:23:46 Saving pets file
+20:23:46 Saved pets file successfully
+20:23:46 saveConfig: saving-data
+20:23:46 Saving pets file
+20:23:46 Saved pets file successfully
+20:23:50 saveConfig: Updated Items
+20:23:50 Saving storage file
+20:23:50 Saved storage file successfully
+20:23:50 saveConfig: Updated Items
+20:23:50 Saving storage file
+20:23:51 Saved storage file successfully
+20:23:52 saveConfig: Updated Items
+20:23:52 Saving storage file
+20:23:52 Saved storage file successfully
+20:23:52 saveConfig: Updated Items
+20:23:52 Saving storage file
+20:23:53 Saved storage file successfully
+20:23:53 saveConfig: Updated Items
+20:23:53 Saving storage file
+20:23:53 Saved storage file successfully
+20:23:53 saveConfig: Updated Items
+20:23:53 Saving storage file
+20:23:54 Saved storage file successfully
+20:23:56 saveConfig: Updated Items
+20:23:56 Saving storage file
+20:23:56 Saved storage file successfully
+20:23:56 saveConfig: Updated Items
+20:23:56 Saving storage file
+20:23:57 Saved storage file successfully
+20:23:57 saveConfig: Updated Items
+20:23:57 Saving storage file
+20:23:57 Saved storage file successfully
+20:23:57 saveConfig: Updated Items
+20:23:57 Saving storage file
+20:23:58 Saved storage file successfully
+20:23:59 saveConfig: Updated Items
+20:23:59 Saving storage file
+20:23:59 Saved storage file successfully
+20:23:59 saveConfig: Updated Items
+20:23:59 Saving storage file
+20:24:00 Saved storage file successfully
+20:24:00 saveConfig: Updated Items
+20:24:00 Saving storage file
+20:24:00 Saved storage file successfully
+20:24:00 saveConfig: Updated Items
+20:24:00 Saving storage file
+20:24:01 Saved storage file successfully
+20:24:02 saveConfig: Updated Items
+20:24:02 Saving storage file
+20:24:02 Saved storage file successfully
+20:24:02 saveConfig: Updated Items
+20:24:02 Saving storage file
+20:24:03 Saved storage file successfully
+20:24:03 saveConfig: Updated Items
+20:24:03 Saving storage file
+20:24:03 Saved storage file successfully
+20:24:03 saveConfig: Updated Items
+20:24:03 Saving storage file
+20:24:04 Saved storage file successfully
+20:24:04 saveConfig: Updated Items
+20:24:04 Saving storage file
+20:24:04 Saved storage file successfully
+20:24:04 saveConfig: Updated Items
+20:24:04 Saving storage file
+20:24:05 Saved storage file successfully
+20:24:05 saveConfig: Updated Items
+20:24:05 Saving storage file
+20:24:05 Saved storage file successfully
+20:24:05 saveConfig: Updated Items
+20:24:05 Saving storage file
+20:24:06 Saved storage file successfully
+20:24:15 saveConfig: Updated Items
+20:24:15 Saving storage file
+20:24:15 Saved storage file successfully
+20:24:15 saveConfig: Updated Items
+20:24:15 Saving storage file
+20:24:16 Saved storage file successfully
+20:24:20 saveConfig: Updated Items
+20:24:20 Saving storage file
+20:24:20 Saved storage file successfully
+20:24:20 saveConfig: Updated Items
+20:24:20 Saving storage file
+20:24:21 Saved storage file successfully
+20:24:22 saveConfig: Updated Items
+20:24:22 Saving storage file
+20:24:22 Saved storage file successfully
+20:24:22 saveConfig: Updated Items
+20:24:22 Saving storage file
+20:24:23 Saved storage file successfully
+20:24:24 saveConfig: saving-data
+20:24:24 Saving pets file
+20:24:24 saveConfig: Updated Items
+20:24:24 Saving storage file
+20:24:24 Saved pets file successfully
+20:24:24 saveConfig: saving-data
+20:24:24 Saving pets file
+20:24:24 Saved pets file successfully
+20:24:24 Saved storage file successfully
+20:24:24 saveConfig: Updated Items
+20:24:24 Saving storage file
+20:24:25 Saved storage file successfully
+20:24:27 saveConfig: auto-save-60s
+20:24:27 Saving config file
+20:24:27 Saved config file successfully
+20:24:27 saveConfig: auto-save-60s
+20:24:27 Saving config file
+20:24:27 Saved config file successfully
+20:24:29 saveConfig: Updated Items
+20:24:29 Saving storage file
+20:24:30 Saved storage file successfully
+20:24:30 saveConfig: Updated Items
+20:24:30 Saving storage file
+20:24:30 Saved storage file successfully
+20:24:31 saveConfig: Updated Items
+20:24:31 Saving storage file
+20:24:31 Saved storage file successfully
+20:24:31 saveConfig: Updated Items
+20:24:31 Saving storage file
+20:24:32 Saved storage file successfully
+20:24:34 saveConfig: Updated Items
+20:24:34 Saving storage file
+20:24:34 Saved storage file successfully
+20:24:34 saveConfig: Updated Items
+20:24:34 Saving storage file
+20:24:35 Saved storage file successfully
+20:24:57 saveConfig: saving-data
+20:24:57 Saving pets file
+20:24:57 saveConfig: Updated Items
+20:24:57 Saving storage file
+20:24:57 Saved pets file successfully
+20:24:57 saveConfig: saving-data
+20:24:57 Saving pets file
+20:24:57 Saved pets file successfully
+20:24:57 Saved storage file successfully
+20:24:57 saveConfig: Updated Items
+20:24:57 Saving storage file
+20:24:58 Saved storage file successfully
+20:24:59 saveConfig: Updated Items
+20:24:59 Saving storage file
+20:24:59 Saved storage file successfully
+20:24:59 saveConfig: Updated Items
+20:24:59 Saving storage file
+20:25:00 Saved storage file successfully
+20:25:13 saveConfig: Updated Items
+20:25:13 Saving storage file
+20:25:13 Saved storage file successfully
+20:25:13 saveConfig: Updated Items
+20:25:13 Saving storage file
+20:25:14 Saved storage file successfully
+20:25:14 saveConfig: Updated Items
+20:25:14 Saving storage file
+20:25:14 Saved storage file successfully
+20:25:14 saveConfig: Updated Items
+20:25:14 Saving storage file
+20:25:15 Saved storage file successfully
+20:25:27 saveConfig: auto-save-60s
+20:25:27 Saving config file
+20:25:27 Saved config file successfully
+20:25:27 saveConfig: auto-save-60s
+20:25:27 Saving config file
+20:25:27 Saved config file successfully
+20:25:28 saveConfig: saving-data
+20:25:28 Saving pets file
+20:25:28 Saved pets file successfully
+20:25:28 saveConfig: saving-data
+20:25:28 Saving pets file
+20:25:28 Saved pets file successfully
+20:26:16 saveConfig: Updated Items
+20:26:16 Saving storage file
+20:26:16 Saved storage file successfully
+20:26:16 saveConfig: Updated Items
+20:26:16 Saving storage file
+20:26:17 Saved storage file successfully
+20:26:18 saveConfig: Updated Items
+20:26:18 Saving storage file
+20:26:18 Saved storage file successfully
+20:26:18 saveConfig: Updated Items
+20:26:18 Saving storage file
+20:26:19 Saved storage file successfully
+20:26:20 saveConfig: Updated Items
+20:26:20 Saving storage file
+20:26:20 Saved storage file successfully
+20:26:20 saveConfig: Updated Items
+20:26:20 Saving storage file
+20:26:21 Saved storage file successfully
+20:26:21 saveConfig: Updated Items
+20:26:21 Saving storage file
+20:26:21 Saved storage file successfully
+20:26:21 saveConfig: Updated Items
+20:26:21 Saving storage file
+20:26:22 Saved storage file successfully
+20:26:25 saveConfig: Updated Items
+20:26:25 Saving storage file
+20:26:25 Saved storage file successfully
+20:26:25 saveConfig: Updated Items
+20:26:25 Saving storage file
+20:26:26 Saved storage file successfully
+20:26:27 saveConfig: auto-save-60s
+20:26:27 Saving config file
+20:26:27 Saved config file successfully
+20:26:27 saveConfig: auto-save-60s
+20:26:27 Saving config file
+20:26:27 Saved config file successfully
+20:26:28 saveConfig: Updated Items
+20:26:28 Saving storage file
+20:26:28 Saved storage file successfully
+20:26:28 saveConfig: Updated Items
+20:26:28 Saving storage file
+20:26:29 Saved storage file successfully
+20:26:33 saveConfig: Updated Items
+20:26:33 Saving storage file
+20:26:33 Saved storage file successfully
+20:26:33 saveConfig: Updated Items
+20:26:33 Saving storage file
+20:26:34 Saved storage file successfully
+20:26:34 saveConfig: Updated Items
+20:26:34 Saving storage file
+20:26:34 Saved storage file successfully
+20:26:34 saveConfig: Updated Items
+20:26:34 Saving storage file
+20:26:35 Saved storage file successfully
+20:26:36 saveConfig: Updated Items
+20:26:36 Saving storage file
+20:26:36 Saved storage file successfully
+20:26:36 saveConfig: Updated Items
+20:26:36 Saving storage file
+20:26:37 Saved storage file successfully
+20:27:27 saveConfig: auto-save-60s
+20:27:27 Saving config file
+20:27:27 Saved config file successfully
+20:27:27 saveConfig: auto-save-60s
+20:27:27 Saving config file
+20:27:27 Saved config file successfully
+20:28:27 saveConfig: auto-save-60s
+20:28:27 Saving config file
+20:28:27 Saved config file successfully
+20:28:27 saveConfig: auto-save-60s
+20:28:27 Saving config file
+20:28:27 Saved config file successfully
+20:28:38 saveConfig: Updated Items
+20:28:38 Saving storage file
+20:28:38 Saved storage file successfully
+20:28:38 saveConfig: Updated Items
+20:28:38 Saving storage file
+20:28:39 Saved storage file successfully
+20:28:40 saveConfig: Updated Items
+20:28:40 Saving storage file
+20:28:40 Saved storage file successfully
+20:28:40 saveConfig: Updated Items
+20:28:40 Saving storage file
+20:28:41 Saved storage file successfully
+20:28:42 saveConfig: Updated Items
+20:28:42 Saving storage file
+20:28:42 Saved storage file successfully
+20:28:42 saveConfig: Updated Items
+20:28:42 Saving storage file
+20:28:43 Saved storage file successfully
+20:28:43 saveConfig: Updated Items
+20:28:43 Saving storage file
+20:28:43 Saved storage file successfully
+20:28:43 saveConfig: Updated Items
+20:28:43 Saving storage file
+20:28:44 Saved storage file successfully
+20:28:44 saveConfig: Updated Items
+20:28:44 Saving storage file
+20:28:44 Saved storage file successfully
+20:28:44 saveConfig: Updated Items
+20:28:44 Saving storage file
+20:28:45 Saved storage file successfully
+20:28:45 saveConfig: Updated Items
+20:28:45 Saving storage file
+20:28:45 Saved storage file successfully
+20:28:45 saveConfig: Updated Items
+20:28:45 Saving storage file
+20:28:45 Saved storage file successfully
+20:29:01 saveConfig: Updated Items
+20:29:01 Saving storage file
+20:29:01 Saved storage file successfully
+20:29:01 saveConfig: Updated Items
+20:29:01 Saving storage file
+20:29:02 Saved storage file successfully
+20:29:27 saveConfig: auto-save-60s
+20:29:27 Saving config file
+20:29:27 Saved config file successfully
+20:29:27 saveConfig: auto-save-60s
+20:29:27 Saving config file
+20:29:27 Saved config file successfully
+20:30:27 saveConfig: auto-save-60s
+20:30:27 Saving config file
+20:30:27 Saved config file successfully
+20:30:27 saveConfig: auto-save-60s
+20:30:27 Saving config file
+20:30:27 Saved config file successfully
+20:30:55 saveConfig: Updated Items
+20:30:55 Saving storage file
+20:30:55 Saved storage file successfully
+20:30:55 saveConfig: Updated Items
+20:30:55 Saving storage file
+20:30:56 Saved storage file successfully
+20:31:02 saveConfig: Updated Items
+20:31:02 Saving storage file
+20:31:02 Saved storage file successfully
+20:31:02 saveConfig: Updated Items
+20:31:02 Saving storage file
+20:31:03 Saved storage file successfully
+20:31:20 saveConfig: Updated Items
+20:31:20 Saving storage file
+20:31:20 Saved storage file successfully
+20:31:20 saveConfig: Updated Items
+20:31:20 Saving storage file
+20:31:21 Saved storage file successfully
+20:31:27 saveConfig: auto-save-60s
+20:31:27 Saving config file
+20:31:27 Saved config file successfully
+20:31:27 saveConfig: auto-save-60s
+20:31:27 Saving config file
+20:31:27 Saved config file successfully
+20:32:27 saveConfig: auto-save-60s
+20:32:27 Saving config file
+20:32:27 Saved config file successfully
+20:32:27 saveConfig: auto-save-60s
+20:32:27 Saving config file
+20:32:27 Saved config file successfully
+20:33:05 saveConfig: Updated Items
+20:33:05 Saving storage file
+20:33:05 Saved storage file successfully
+20:33:05 saveConfig: Updated Items
+20:33:05 Saving storage file
+20:33:06 Saved storage file successfully
+20:33:27 saveConfig: auto-save-60s
+20:33:27 Saving config file
+20:33:27 Saved config file successfully
+20:33:27 saveConfig: auto-save-60s
+20:33:27 Saving config file
+20:33:27 Saved config file successfully
+20:33:37 saveConfig: Updated Items
+20:33:37 Saving storage file
+20:33:37 Saved storage file successfully
+20:33:37 saveConfig: Updated Items
+20:33:37 Saving storage file
+20:33:38 Saved storage file successfully
+20:33:42 saveConfig: Updated Items
+20:33:42 Saving storage file
+20:33:42 Saved storage file successfully
+20:33:42 saveConfig: Updated Items
+20:33:42 Saving storage file
+20:33:43 Saved storage file successfully
+20:33:46 saveConfig: Updated Items
+20:33:46 Saving storage file
+20:33:46 Saved storage file successfully
+20:33:46 saveConfig: Updated Items
+20:33:46 Saving storage file
+20:33:47 Saved storage file successfully
+20:33:51 saveConfig: Updated Items
+20:33:51 Saving storage file
+20:33:51 Saved storage file successfully
+20:33:51 saveConfig: Updated Items
+20:33:51 Saving storage file
+20:33:52 Saved storage file successfully
+20:34:02 saveConfig: saving-data
+20:34:02 Saving pets file
+20:34:02 Saved pets file successfully
+20:34:02 saveConfig: saving-data
+20:34:02 Saving pets file
+20:34:02 Saved pets file successfully
+20:34:09 saveConfig: Updated Items
+20:34:09 Saving storage file
+20:34:09 Saved storage file successfully
+20:34:09 saveConfig: Updated Items
+20:34:09 Saving storage file
+20:34:10 Saved storage file successfully
+20:34:27 saveConfig: auto-save-60s
+20:34:27 Saving config file
+20:34:27 Saved config file successfully
+20:34:27 saveConfig: auto-save-60s
+20:34:27 Saving config file
+20:34:27 Saved config file successfully
+20:34:30 saveConfig: Updated Items
+20:34:30 Saving storage file
+20:34:30 Saved storage file successfully
+20:34:30 saveConfig: Updated Items
+20:34:30 Saving storage file
+20:34:31 Saved storage file successfully
+20:34:47 saveConfig: Updated Items
+20:34:47 Saving storage file
+20:34:47 Saved storage file successfully
+20:34:47 saveConfig: Updated Items
+20:34:47 Saving storage file
+20:34:48 Saved storage file successfully
+20:35:01 saveConfig: Updated Items
+20:35:01 Saving storage file
+20:35:01 Saved storage file successfully
+20:35:01 saveConfig: Updated Items
+20:35:01 Saving storage file
+20:35:02 Saved storage file successfully
+20:35:02 saveConfig: Updated Items
+20:35:02 Saving storage file
+20:35:02 Saved storage file successfully
+20:35:02 saveConfig: Updated Items
+20:35:02 Saving storage file
+20:35:03 Saved storage file successfully
+20:35:04 saveConfig: Updated Items
+20:35:04 Saving storage file
+20:35:04 Saved storage file successfully
+20:35:04 saveConfig: Updated Items
+20:35:04 Saving storage file
+20:35:05 Saved storage file successfully
+20:35:27 saveConfig: auto-save-60s
+20:35:27 Saving config file
+20:35:27 Saved config file successfully
+20:35:27 saveConfig: auto-save-60s
+20:35:27 Saving config file
+20:35:27 Saved config file successfully
+20:35:39 saveConfig: Updated Items
+20:35:39 Saving storage file
+20:35:39 Saved storage file successfully
+20:35:39 saveConfig: Updated Items
+20:35:39 Saving storage file
+20:35:40 Saved storage file successfully
+20:36:17 saveConfig: saving-data
+20:36:17 Saving pets file
+20:36:17 Saved pets file successfully
+20:36:17 saveConfig: saving-data
+20:36:17 Saving pets file
+20:36:17 Saved pets file successfully
+20:36:27 saveConfig: auto-save-60s
+20:36:27 Saving config file
+20:36:27 Saved config file successfully
+20:36:27 saveConfig: auto-save-60s
+20:36:27 Saving config file
+20:36:27 Saved config file successfully
+20:37:27 saveConfig: auto-save-60s
+20:37:27 Saving config file
+20:37:27 Saved config file successfully
+20:37:27 saveConfig: auto-save-60s
+20:37:27 Saving config file
+20:37:27 Saved config file successfully
+20:37:48 saveConfig: Updated Items
+20:37:48 Saving storage file
+20:37:48 Saved storage file successfully
+20:37:48 saveConfig: Updated Items
+20:37:48 Saving storage file
+20:37:49 Saved storage file successfully
+20:37:49 saveConfig: Updated Items
+20:37:49 Saving storage file
+20:37:49 Saved storage file successfully
+20:37:49 saveConfig: Updated Items
+20:37:49 Saving storage file
+20:37:49 Saved storage file successfully
+20:38:27 saveConfig: auto-save-60s
+20:38:27 Saving config file
+20:38:27 Saved config file successfully
+20:38:27 saveConfig: auto-save-60s
+20:38:27 Saving config file
+20:38:27 Saved config file successfully
+20:39:27 saveConfig: auto-save-60s
+20:39:27 Saving config file
+20:39:27 Saved config file successfully
+20:39:27 saveConfig: auto-save-60s
+20:39:27 Saving config file
+20:39:27 Saved config file successfully
+20:40:27 saveConfig: auto-save-60s
+20:40:27 Saving config file
+20:40:27 Saved config file successfully
+20:40:27 saveConfig: auto-save-60s
+20:40:27 Saving config file
+20:40:27 Saved config file successfully
+20:40:49 saveConfig: saving-data
+20:40:49 Saving pets file
+20:40:49 Saved pets file successfully
+20:40:49 saveConfig: saving-data
+20:40:49 Saving pets file
+20:40:49 Saved pets file successfully
+20:41:27 saveConfig: auto-save-60s
+20:41:27 Saving config file
+20:41:27 Saved config file successfully
+20:41:27 saveConfig: auto-save-60s
+20:41:27 Saving config file
+20:41:27 Saved config file successfully
+20:41:40 saveConfig: Updated Items
+20:41:40 Saving storage file
+20:41:40 Saved storage file successfully
+20:41:40 saveConfig: Updated Items
+20:41:40 Saving storage file
+20:41:41 Saved storage file successfully
+20:41:41 saveConfig: Updated Items
+20:41:41 Saving storage file
+20:41:41 Saved storage file successfully
+20:41:41 saveConfig: Updated Items
+20:41:41 Saving storage file
+20:41:42 Saved storage file successfully
+20:41:43 saveConfig: Updated Items
+20:41:43 Saving storage file
+20:41:43 Saved storage file successfully
+20:41:43 saveConfig: Updated Items
+20:41:43 Saving storage file
+20:41:43 Saved storage file successfully
+20:41:44 saveConfig: Updated Items
+20:41:44 Saving storage file
+20:41:44 Saved storage file successfully
+20:41:44 saveConfig: Updated Items
+20:41:44 Saving storage file
+20:41:45 Saved storage file successfully
+20:42:27 saveConfig: auto-save-60s
+20:42:27 Saving config file
+20:42:27 Saved config file successfully
+20:42:27 saveConfig: auto-save-60s
+20:42:27 Saving config file
+20:42:27 Saved config file successfully
+20:43:03 saveConfig: Updated Items
+20:43:03 Saving storage file
+20:43:03 Saved storage file successfully
+20:43:03 saveConfig: Updated Items
+20:43:03 Saving storage file
+20:43:04 Saved storage file successfully
+20:43:07 saveConfig: Updated Items
+20:43:07 Saving storage file
+20:43:07 Saved storage file successfully
+20:43:07 saveConfig: Updated Items
+20:43:07 Saving storage file
+20:43:08 Saved storage file successfully
+20:43:11 saveConfig: Updated Items
+20:43:11 Saving storage file
+20:43:11 Saved storage file successfully
+20:43:11 saveConfig: Updated Items
+20:43:11 Saving storage file
+20:43:12 Saved storage file successfully
+20:43:12 saveConfig: Updated Items
+20:43:12 Saving storage file
+20:43:12 Saved storage file successfully
+20:43:12 saveConfig: Updated Items
+20:43:12 Saving storage file
+20:43:13 Saved storage file successfully
+20:43:27 saveConfig: auto-save-60s
+20:43:27 Saving config file
+20:43:27 Saved config file successfully
+20:43:27 saveConfig: auto-save-60s
+20:43:27 Saving config file
+20:43:27 Saved config file successfully
+20:44:27 saveConfig: auto-save-60s
+20:44:27 Saving config file
+20:44:27 Saved config file successfully
+20:44:27 saveConfig: auto-save-60s
+20:44:27 Saving config file
+20:44:27 Saved config file successfully
+20:44:42 saveConfig: saving-data
+20:44:42 Saving pets file
+20:44:42 Saved pets file successfully
+20:44:42 saveConfig: saving-data
+20:44:42 Saving pets file
+20:44:42 Saved pets file successfully
+20:45:27 saveConfig: auto-save-60s
+20:45:27 Saving config file
+20:45:27 Saved config file successfully
+20:45:27 saveConfig: auto-save-60s
+20:45:27 Saving config file
+20:45:27 Saved config file successfully
+20:45:41 saveConfig: Updated Items
+20:45:41 Saving storage file
+20:45:41 Saved storage file successfully
+20:45:41 saveConfig: Updated Items
+20:45:41 Saving storage file
+20:45:42 Saved storage file successfully
+20:45:42 saveConfig: Updated Items
+20:45:42 Saving storage file
+20:45:42 Saved storage file successfully
+20:45:42 saveConfig: Updated Items
+20:45:42 Saving storage file
+20:45:43 Saved storage file successfully
+20:45:43 saveConfig: Updated Items
+20:45:43 Saving storage file
+20:45:43 Saved storage file successfully
+20:45:43 saveConfig: Updated Items
+20:45:43 Saving storage file
+20:45:44 Saved storage file successfully
+20:46:27 saveConfig: auto-save-60s
+20:46:27 Saving config file
+20:46:27 Saved config file successfully
+20:46:27 saveConfig: auto-save-60s
+20:46:27 Saving config file
+20:46:27 Saved config file successfully
+20:47:27 saveConfig: auto-save-60s
+20:47:27 Saving config file
+20:47:27 Saved config file successfully
+20:47:27 saveConfig: auto-save-60s
+20:47:27 Saving config file
+20:47:27 Saved config file successfully
+20:48:27 saveConfig: auto-save-60s
+20:48:27 Saving config file
+20:48:27 Saved config file successfully
+20:48:27 saveConfig: auto-save-60s
+20:48:27 Saving config file
+20:48:27 Saved config file successfully
+20:48:55 saveConfig: saving-data
+20:48:55 Saving pets file
+20:48:55 Saved pets file successfully
+20:48:55 saveConfig: saving-data
+20:48:55 Saving pets file
+20:48:55 Saved pets file successfully
+20:49:27 saveConfig: auto-save-60s
+20:49:27 Saving config file
+20:49:27 Saved config file successfully
+20:49:27 saveConfig: auto-save-60s
+20:49:27 Saving config file
+20:49:27 Saved config file successfully
+20:49:32 saveConfig: Updated Items
+20:49:32 Saving storage file
+20:49:32 Saved storage file successfully
+20:49:32 saveConfig: Updated Items
+20:49:32 Saving storage file
+20:49:33 Saved storage file successfully
+20:49:36 saveConfig: Updated Items
+20:49:36 Saving storage file
+20:49:36 Saved storage file successfully
+20:49:36 saveConfig: Updated Items
+20:49:36 Saving storage file
+20:49:37 Saved storage file successfully
+20:49:47 saveConfig: Updated Items
+20:49:47 Saving storage file
+20:49:47 Saved storage file successfully
+20:49:47 saveConfig: Updated Items
+20:49:47 Saving storage file
+20:49:48 Saved storage file successfully
+20:49:48 saveConfig: Updated Items
+20:49:48 Saving storage file
+20:49:48 Saved storage file successfully
+20:49:48 saveConfig: Updated Items
+20:49:48 Saving storage file
+20:49:49 Saved storage file successfully
+20:49:54 saveConfig: Updated Items
+20:49:54 Saving storage file
+20:49:54 Saved storage file successfully
+20:49:54 saveConfig: Updated Items
+20:49:54 Saving storage file
+20:49:55 Saved storage file successfully
+20:49:57 saveConfig: Updated Items
+20:49:57 Saving storage file
+20:49:57 Saved storage file successfully
+20:49:57 saveConfig: Updated Items
+20:49:57 Saving storage file
+20:49:58 Saved storage file successfully
+20:49:58 saveConfig: Updated Items
+20:49:58 Saving storage file
+20:49:58 Saved storage file successfully
+20:49:58 saveConfig: Updated Items
+20:49:58 Saving storage file
+20:49:59 Saved storage file successfully
+20:49:59 saveConfig: Updated Items
+20:49:59 Saving storage file
+20:49:59 Saved storage file successfully
+20:49:59 saveConfig: Updated Items
+20:49:59 Saving storage file
+20:49:59 Saved storage file successfully
+20:50:00 saveConfig: Updated Items
+20:50:00 Saving storage file
+20:50:00 Saved storage file successfully
+20:50:00 saveConfig: Updated Items
+20:50:00 Saving storage file
+20:50:01 Saved storage file successfully
+20:50:02 saveConfig: Updated Items
+20:50:02 Saving storage file
+20:50:02 Saved storage file successfully
+20:50:02 saveConfig: Updated Items
+20:50:02 Saving storage file
+20:50:03 Saved storage file successfully
+20:50:04 saveConfig: Updated Items
+20:50:04 Saving storage file
+20:50:04 Saved storage file successfully
+20:50:04 saveConfig: Updated Items
+20:50:04 Saving storage file
+20:50:05 Saved storage file successfully
+20:50:05 saveConfig: Updated Items
+20:50:05 Saving storage file
+20:50:06 Saved storage file successfully
+20:50:06 saveConfig: Updated Items
+20:50:06 Saving storage file
+20:50:06 Saved storage file successfully
+20:50:21 saveConfig: Updated Items
+20:50:21 Saving storage file
+20:50:21 Saved storage file successfully
+20:50:21 saveConfig: Updated Items
+20:50:21 Saving storage file
+20:50:22 Saved storage file successfully
+20:50:23 saveConfig: Updated Items
+20:50:23 Saving storage file
+20:50:23 Saved storage file successfully
+20:50:23 saveConfig: Updated Items
+20:50:23 Saving storage file
+20:50:24 Saved storage file successfully
+20:50:24 saveConfig: Updated Items
+20:50:24 Saving storage file
+20:50:24 Saved storage file successfully
+20:50:24 saveConfig: Updated Items
+20:50:24 Saving storage file
+20:50:25 Saved storage file successfully
+20:50:25 saveConfig: Updated Items
+20:50:25 Saving storage file
+20:50:25 Saved storage file successfully
+20:50:25 saveConfig: Updated Items
+20:50:25 Saving storage file
+20:50:26 Saved storage file successfully
+20:50:26 saveConfig: Updated Items
+20:50:26 Saving storage file
+20:50:26 Saved storage file successfully
+20:50:26 saveConfig: Updated Items
+20:50:26 Saving storage file
+20:50:26 Saved storage file successfully
+20:50:27 saveConfig: auto-save-60s
+20:50:27 Saving config file
+20:50:27 Saved config file successfully
+20:50:27 saveConfig: auto-save-60s
+20:50:27 Saving config file
+20:50:27 Saved config file successfully
+20:50:47 saveConfig: Updated Items
+20:50:47 Saving storage file
+20:50:47 Saved storage file successfully
+20:50:47 saveConfig: Updated Items
+20:50:47 Saving storage file
+20:50:48 Saved storage file successfully
+20:51:09 saveConfig: Updated Items
+20:51:09 Saving storage file
+20:51:09 Saved storage file successfully
+20:51:09 saveConfig: Updated Items
+20:51:09 Saving storage file
+20:51:10 Saved storage file successfully
+20:51:12 saveConfig: Updated Items
+20:51:12 Saving storage file
+20:51:12 Saved storage file successfully
+20:51:12 saveConfig: Updated Items
+20:51:12 Saving storage file
+20:51:13 Saved storage file successfully
+20:51:13 saveConfig: Updated Items
+20:51:13 Saving storage file
+20:51:13 Saved storage file successfully
+20:51:13 saveConfig: Updated Items
+20:51:13 Saving storage file
+20:51:14 Saved storage file successfully
+20:51:21 saveConfig: saving-data
+20:51:21 Saving pets file
+20:51:21 saveConfig: Updated Items
+20:51:21 Saving storage file
+20:51:21 Saved pets file successfully
+20:51:21 saveConfig: saving-data
+20:51:21 Saving pets file
+20:51:21 Saved pets file successfully
+20:51:21 Saved storage file successfully
+20:51:21 saveConfig: Updated Items
+20:51:21 Saving storage file
+20:51:22 Saved storage file successfully
+20:51:22 saveConfig: Updated Items
+20:51:22 Saving storage file
+20:51:22 Saved storage file successfully
+20:51:22 saveConfig: Updated Items
+20:51:22 Saving storage file
+20:51:23 Saved storage file successfully
+20:51:27 saveConfig: auto-save-60s
+20:51:27 Saving config file
+20:51:27 Saved config file successfully
+20:51:27 saveConfig: auto-save-60s
+20:51:27 Saving config file
+20:51:27 Saved config file successfully
+20:52:27 saveConfig: auto-save-60s
+20:52:27 Saving config file
+20:52:27 Saved config file successfully
+20:52:27 saveConfig: auto-save-60s
+20:52:27 Saving config file
+20:52:27 Saved config file successfully
+20:52:55 saveConfig: Updated Items
+20:52:55 Saving storage file
+20:52:55 Saved storage file successfully
+20:52:55 saveConfig: Updated Items
+20:52:55 Saving storage file
+20:52:56 Saved storage file successfully
+20:52:56 saveConfig: Updated Items
+20:52:56 Saving storage file
+20:52:56 Saved storage file successfully
+20:52:56 saveConfig: Updated Items
+20:52:56 Saving storage file
+20:52:57 Saved storage file successfully
+20:52:59 saveConfig: Updated Items
+20:52:59 Saving storage file
+20:52:59 Saved storage file successfully
+20:52:59 saveConfig: Updated Items
+20:52:59 Saving storage file
+20:53:00 Saved storage file successfully
+20:53:27 saveConfig: auto-save-60s
+20:53:27 Saving config file
+20:53:27 Saved config file successfully
+20:53:27 saveConfig: auto-save-60s
+20:53:27 Saving config file
+20:53:27 Saved config file successfully
+20:54:27 saveConfig: auto-save-60s
+20:54:27 Saving config file
+20:54:27 Saved config file successfully
+20:54:27 saveConfig: auto-save-60s
+20:54:27 Saving config file
+20:54:27 Saved config file successfully
+20:54:43 saveConfig: saving-data
+20:54:43 Saving pets file
+20:54:43 Saved pets file successfully
+20:54:43 saveConfig: saving-data
+20:54:43 Saving pets file
+20:54:43 Saved pets file successfully
+20:55:27 saveConfig: auto-save-60s
+20:55:27 Saving config file
+20:55:27 Saved config file successfully
+20:55:27 saveConfig: auto-save-60s
+20:55:27 Saving config file
+20:55:27 Saved config file successfully
+20:55:37 saveConfig: Updated Items
+20:55:37 Saving storage file
+20:55:37 Saved storage file successfully
+20:55:37 saveConfig: Updated Items
+20:55:37 Saving storage file
+20:55:38 Saved storage file successfully
+20:56:27 saveConfig: auto-save-60s
+20:56:27 Saving config file
+20:56:27 Saved config file successfully
+20:56:27 saveConfig: auto-save-60s
+20:56:27 Saving config file
+20:56:27 Saved config file successfully
+20:57:27 saveConfig: auto-save-60s
+20:57:27 Saving config file
+20:57:27 Saved config file successfully
+20:57:27 saveConfig: auto-save-60s
+20:57:27 Saving config file
+20:57:27 Saved config file successfully
+20:57:30 saveConfig: Updated Items
+20:57:30 Saving storage file
+20:57:30 Saved storage file successfully
+20:57:30 saveConfig: Updated Items
+20:57:30 Saving storage file
+20:57:31 Saved storage file successfully
+20:58:15 saveConfig: saving-data
+20:58:15 Saving pets file
+20:58:15 Saved pets file successfully
+20:58:15 saveConfig: saving-data
+20:58:15 Saving pets file
+20:58:15 Saved pets file successfully
+20:58:27 saveConfig: auto-save-60s
+20:58:27 Saving config file
+20:58:27 Saved config file successfully
+20:58:27 saveConfig: auto-save-60s
+20:58:27 Saving config file
+20:58:27 Saved config file successfully
+20:58:50 saveConfig: Updated Items
+20:58:50 Saving storage file
+20:58:50 Saved storage file successfully
+20:58:50 saveConfig: Updated Items
+20:58:50 Saving storage file
+20:58:51 Saved storage file successfully
+20:59:27 saveConfig: auto-save-60s
+20:59:27 Saving config file
+20:59:27 Saved config file successfully
+20:59:27 saveConfig: auto-save-60s
+20:59:27 Saving config file
+20:59:27 Saved config file successfully
+21:00:27 saveConfig: auto-save-60s
+21:00:27 Saving config file
+21:00:27 Saved config file successfully
+21:00:27 saveConfig: auto-save-60s
+21:00:27 Saving config file
+21:00:27 Saved config file successfully
+21:01:23 saveConfig: saving-data
+21:01:23 Saving pets file
+21:01:23 Saved pets file successfully
+21:01:23 saveConfig: saving-data
+21:01:23 Saving pets file
+21:01:23 Saved pets file successfully
+21:01:27 saveConfig: auto-save-60s
+21:01:27 Saving config file
+21:01:27 Saved config file successfully
+21:01:27 saveConfig: auto-save-60s
+21:01:27 Saving config file
+21:01:27 Saved config file successfully
+21:02:27 saveConfig: auto-save-60s
+21:02:27 Saving config file
+21:02:27 Saved config file successfully
+21:02:27 saveConfig: auto-save-60s
+21:02:27 Saving config file
+21:02:27 Saved config file successfully
+21:03:27 saveConfig: auto-save-60s
+21:03:27 Saving config file
+21:03:27 Saved config file successfully
+21:03:27 saveConfig: auto-save-60s
+21:03:27 Saving config file
+21:03:27 Saved config file successfully
+21:04:27 saveConfig: auto-save-60s
+21:04:27 Saving config file
+21:04:27 Saved config file successfully
+21:04:27 saveConfig: auto-save-60s
+21:04:27 Saving config file
+21:04:27 Saved config file successfully
+21:05:27 saveConfig: auto-save-60s
+21:05:27 Saving config file
+21:05:27 Saved config file successfully
+21:05:27 saveConfig: auto-save-60s
+21:05:27 Saving config file
+21:05:27 Saved config file successfully
+21:05:46 saveConfig: Updated Items
+21:05:46 Saving storage file
+21:05:46 Saved storage file successfully
+21:05:46 saveConfig: Updated Items
+21:05:46 Saving storage file
+21:05:47 Saved storage file successfully
+21:05:47 saveConfig: Updated Items
+21:05:47 Saving storage file
+21:05:47 Saved storage file successfully
+21:05:47 saveConfig: Updated Items
+21:05:47 Saving storage file
+21:05:48 Saved storage file successfully
+21:05:48 saveConfig: Updated Items
+21:05:48 Saving storage file
+21:05:48 Saved storage file successfully
+21:05:48 saveConfig: Updated Items
+21:05:48 Saving storage file
+21:05:49 Saved storage file successfully
+21:05:49 saveConfig: Updated Items
+21:05:49 Saving storage file
+21:05:49 Saved storage file successfully
+21:05:49 saveConfig: Updated Items
+21:05:49 Saving storage file
+21:05:49 Saved storage file successfully
+21:06:27 saveConfig: auto-save-60s
+21:06:27 Saving config file
+21:06:27 Saved config file successfully
+21:06:27 saveConfig: auto-save-60s
+21:06:27 Saving config file
+21:06:27 Saved config file successfully
+21:07:27 saveConfig: auto-save-60s
+21:07:27 Saving config file
+21:07:27 Saved config file successfully
+21:07:27 saveConfig: auto-save-60s
+21:07:27 Saving config file
+21:07:27 Saved config file successfully
+21:07:43 saveConfig: Updated Items
+21:07:43 Saving storage file
+21:07:43 Saved storage file successfully
+21:07:43 saveConfig: Updated Items
+21:07:43 Saving storage file
+21:07:44 Saved storage file successfully
+21:07:44 saveConfig: Updated Items
+21:07:44 Saving storage file
+21:07:44 Saved storage file successfully
+21:07:44 saveConfig: Updated Items
+21:07:44 Saving storage file
+21:07:45 Saved storage file successfully
+21:07:50 saveConfig: Updated Items
+21:07:50 Saving storage file
+21:07:50 Saved storage file successfully
+21:07:50 saveConfig: Updated Items
+21:07:50 Saving storage file
+21:07:51 Saved storage file successfully
+21:07:52 saveConfig: saving-data
+21:07:52 Saving pets file
+21:07:52 Saved pets file successfully
+21:07:52 saveConfig: saving-data
+21:07:52 Saving pets file
+21:07:52 Saved pets file successfully
+21:08:27 saveConfig: auto-save-60s
+21:08:27 Saving config file
+21:08:27 Saved config file successfully
+21:08:27 saveConfig: auto-save-60s
+21:08:27 Saving config file
+21:08:27 Saved config file successfully
+21:08:43 saveConfig: Updated Items
+21:08:43 Saving storage file
+21:08:43 Saved storage file successfully
+21:08:43 saveConfig: Updated Items
+21:08:43 Saving storage file
+21:08:44 Saved storage file successfully
+21:08:44 saveConfig: Updated Items
+21:08:44 Saving storage file
+21:08:44 Saved storage file successfully
+21:08:44 saveConfig: Updated Items
+21:08:44 Saving storage file
+21:08:45 Saved storage file successfully
+21:08:45 saveConfig: Updated Items
+21:08:45 Saving storage file
+21:08:45 Saved storage file successfully
+21:08:45 saveConfig: Updated Items
+21:08:45 Saving storage file
+21:08:46 Saved storage file successfully
+21:08:47 saveConfig: Updated Items
+21:08:47 Saving storage file
+21:08:47 Saved storage file successfully
+21:08:47 saveConfig: Updated Items
+21:08:47 Saving storage file
+21:08:48 Saved storage file successfully
+21:08:48 saveConfig: Updated Items
+21:08:48 Saving storage file
+21:08:48 Saved storage file successfully
+21:08:48 saveConfig: Updated Items
+21:08:48 Saving storage file
+21:08:49 Saved storage file successfully
+21:09:27 saveConfig: auto-save-60s
+21:09:27 Saving config file
+21:09:27 Saved config file successfully
+21:09:27 saveConfig: auto-save-60s
+21:09:27 Saving config file
+21:09:27 Saved config file successfully
+21:10:27 saveConfig: auto-save-60s
+21:10:27 Saving config file
+21:10:27 Saved config file successfully
+21:10:27 saveConfig: auto-save-60s
+21:10:27 Saving config file
+21:10:27 Saved config file successfully
+21:11:27 saveConfig: auto-save-60s
+21:11:27 Saving config file
+21:11:27 Saved config file successfully
+21:11:27 saveConfig: auto-save-60s
+21:11:27 Saving config file
+21:11:27 Saved config file successfully
+21:11:29 saveConfig: saving-data
+21:11:29 Saving pets file
+21:11:29 Saved pets file successfully
+21:11:29 saveConfig: saving-data
+21:11:29 Saving pets file
+21:11:29 Saved pets file successfully
+21:12:01 saveConfig: Updated Items
+21:12:01 Saving storage file
+21:12:01 Saved storage file successfully
+21:12:01 saveConfig: Updated Items
+21:12:01 Saving storage file
+21:12:02 Saved storage file successfully
+21:12:08 saveConfig: Updated Items
+21:12:08 Saving storage file
+21:12:08 Saved storage file successfully
+21:12:08 saveConfig: Updated Items
+21:12:08 Saving storage file
+21:12:09 Saved storage file successfully
+21:12:09 saveConfig: Updated Items
+21:12:09 Saving storage file
+21:12:09 Saved storage file successfully
+21:12:09 saveConfig: Updated Items
+21:12:09 Saving storage file
+21:12:10 Saved storage file successfully
+21:12:13 saveConfig: Updated Items
+21:12:13 Saving storage file
+21:12:13 Saved storage file successfully
+21:12:13 saveConfig: Updated Items
+21:12:13 Saving storage file
+21:12:13 Saved storage file successfully
+21:12:17 saveConfig: Updated Items
+21:12:17 Saving storage file
+21:12:17 Saved storage file successfully
+21:12:17 saveConfig: Updated Items
+21:12:17 Saving storage file
+21:12:18 Saved storage file successfully
+21:12:18 saveConfig: Updated Items
+21:12:18 Saving storage file
+21:12:18 Saved storage file successfully
+21:12:18 saveConfig: Updated Items
+21:12:18 Saving storage file
+21:12:19 Saved storage file successfully
+21:12:19 saveConfig: Updated Items
+21:12:19 Saving storage file
+21:12:19 Saved storage file successfully
+21:12:19 saveConfig: Updated Items
+21:12:19 Saving storage file
+21:12:20 Saved storage file successfully
+21:12:20 saveConfig: Updated Items
+21:12:20 Saving storage file
+21:12:20 Saved storage file successfully
+21:12:20 saveConfig: Updated Items
+21:12:20 Saving storage file
+21:12:21 Saved storage file successfully
+21:12:21 saveConfig: Updated Items
+21:12:21 Saving storage file
+21:12:21 Saved storage file successfully
+21:12:21 saveConfig: Updated Items
+21:12:21 Saving storage file
+21:12:22 Saved storage file successfully
+21:12:27 saveConfig: auto-save-60s
+21:12:27 Saving config file
+21:12:27 Saved config file successfully
+21:12:27 saveConfig: auto-save-60s
+21:12:27 Saving config file
+21:12:27 Saved config file successfully
+21:12:30 saveConfig: Updated Items
+21:12:30 Saving storage file
+21:12:30 Saved storage file successfully
+21:12:30 saveConfig: Updated Items
+21:12:30 Saving storage file
+21:12:31 Saved storage file successfully
+21:12:31 saveConfig: Updated Items
+21:12:31 Saving storage file
+21:12:31 Saved storage file successfully
+21:12:31 saveConfig: Updated Items
+21:12:31 Saving storage file
+21:12:32 Saved storage file successfully
+21:12:32 saveConfig: Updated Items
+21:12:32 Saving storage file
+21:12:32 Saved storage file successfully
+21:12:32 saveConfig: Updated Items
+21:12:32 Saving storage file
+21:12:33 Saved storage file successfully
+21:12:34 saveConfig: Updated Items
+21:12:34 Saving storage file
+21:12:34 Saved storage file successfully
+21:12:34 saveConfig: Updated Items
+21:12:34 Saving storage file
+21:12:35 Saved storage file successfully
+21:12:35 saveConfig: Updated Items
+21:12:35 Saving storage file
+21:12:35 Saved storage file successfully
+21:12:35 saveConfig: Updated Items
+21:12:35 Saving storage file
+21:12:35 Saved storage file successfully
+21:12:37 saveConfig: Updated Items
+21:12:37 Saving storage file
+21:12:37 Saved storage file successfully
+21:12:37 saveConfig: Updated Items
+21:12:37 Saving storage file
+21:12:38 Saved storage file successfully
+21:12:38 saveConfig: Updated Items
+21:12:38 Saving storage file
+21:12:38 Saved storage file successfully
+21:12:38 saveConfig: Updated Items
+21:12:38 Saving storage file
+21:12:39 Saved storage file successfully
+21:12:39 saveConfig: Updated Items
+21:12:39 Saving storage file
+21:12:39 Saved storage file successfully
+21:12:39 saveConfig: Updated Items
+21:12:39 Saving storage file
+21:12:40 Saved storage file successfully
+21:12:40 saveConfig: Updated Items
+21:12:40 Saving storage file
+21:12:40 Saved storage file successfully
+21:12:40 saveConfig: Updated Items
+21:12:40 Saving storage file
+21:12:41 Saved storage file successfully
+21:12:41 saveConfig: Updated Items
+21:12:41 Saving storage file
+21:12:41 Saved storage file successfully
+21:12:41 saveConfig: Updated Items
+21:12:41 Saving storage file
+21:12:41 Saved storage file successfully
+21:12:43 saveConfig: Updated Items
+21:12:43 Saving storage file
+21:12:43 Saved storage file successfully
+21:12:43 saveConfig: Updated Items
+21:12:43 Saving storage file
+21:12:44 Saved storage file successfully
+21:12:44 saveConfig: Updated Items
+21:12:44 Saving storage file
+21:12:44 Saved storage file successfully
+21:12:44 saveConfig: Updated Items
+21:12:44 Saving storage file
+21:12:45 Saved storage file successfully
+21:12:46 saveConfig: Updated Items
+21:12:46 Saving storage file
+21:12:46 Saved storage file successfully
+21:12:46 saveConfig: Updated Items
+21:12:46 Saving storage file
+21:12:47 Saved storage file successfully
+21:12:47 saveConfig: Updated Items
+21:12:47 Saving storage file
+21:12:47 Saved storage file successfully
+21:12:47 saveConfig: Updated Items
+21:12:47 Saving storage file
+21:12:48 Saved storage file successfully
+21:12:48 saveConfig: Updated Items
+21:12:48 Saving storage file
+21:12:48 Saved storage file successfully
+21:12:48 saveConfig: Updated Items
+21:12:48 Saving storage file
+21:12:49 Saved storage file successfully
+21:12:56 saveConfig: Updated Items
+21:12:56 Saving storage file
+21:12:56 Saved storage file successfully
+21:12:56 saveConfig: Updated Items
+21:12:56 Saving storage file
+21:12:57 Saved storage file successfully
+21:12:57 saveConfig: Updated Items
+21:12:57 Saving storage file
+21:12:57 Saved storage file successfully
+21:12:57 saveConfig: Updated Items
+21:12:57 Saving storage file
+21:12:58 Saved storage file successfully
+21:12:58 saveConfig: Updated Items
+21:12:58 Saving storage file
+21:12:58 Saved storage file successfully
+21:12:58 saveConfig: Updated Items
+21:12:58 Saving storage file
+21:12:58 Saved storage file successfully
+21:12:59 saveConfig: Updated Items
+21:12:59 Saving storage file
+21:12:59 Saved storage file successfully
+21:12:59 saveConfig: Updated Items
+21:12:59 Saving storage file
+21:13:00 Saved storage file successfully
+21:13:00 saveConfig: Updated Items
+21:13:00 Saving storage file
+21:13:00 Saved storage file successfully
+21:13:00 saveConfig: Updated Items
+21:13:00 Saving storage file
+21:13:01 Saved storage file successfully
+21:13:01 saveConfig: Updated Items
+21:13:01 Saving storage file
+21:13:01 Saved storage file successfully
+21:13:01 saveConfig: Updated Items
+21:13:01 Saving storage file
+21:13:01 Saved storage file successfully
+21:13:02 saveConfig: Updated Items
+21:13:02 Saving storage file
+21:13:02 Saved storage file successfully
+21:13:02 saveConfig: Updated Items
+21:13:02 Saving storage file
+21:13:03 Saved storage file successfully
+21:13:04 saveConfig: Updated Items
+21:13:04 Saving storage file
+21:13:04 Saved storage file successfully
+21:13:04 saveConfig: Updated Items
+21:13:04 Saving storage file
+21:13:05 Saved storage file successfully
+21:13:05 saveConfig: Updated Items
+21:13:05 Saving storage file
+21:13:05 Saved storage file successfully
+21:13:05 saveConfig: Updated Items
+21:13:05 Saving storage file
+21:13:06 Saved storage file successfully
+21:13:06 saveConfig: Updated Items
+21:13:06 Saving storage file
+21:13:06 Saved storage file successfully
+21:13:06 saveConfig: Updated Items
+21:13:06 Saving storage file
+21:13:07 Saved storage file successfully
+21:13:07 saveConfig: Updated Items
+21:13:07 Saving storage file
+21:13:07 Saved storage file successfully
+21:13:07 saveConfig: Updated Items
+21:13:07 Saving storage file
+21:13:08 Saved storage file successfully
+21:13:08 saveConfig: Updated Items
+21:13:08 Saving storage file
+21:13:08 Saved storage file successfully
+21:13:08 saveConfig: Updated Items
+21:13:08 Saving storage file
+21:13:09 Saved storage file successfully
+21:13:09 saveConfig: Updated Items
+21:13:09 Saving storage file
+21:13:09 Saved storage file successfully
+21:13:09 saveConfig: Updated Items
+21:13:09 Saving storage file
+21:13:10 Saved storage file successfully
+21:13:11 saveConfig: Updated Items
+21:13:11 Saving storage file
+21:13:11 Saved storage file successfully
+21:13:11 saveConfig: Updated Items
+21:13:11 Saving storage file
+21:13:12 Saved storage file successfully
+21:13:12 saveConfig: Updated Items
+21:13:12 Saving storage file
+21:13:12 Saved storage file successfully
+21:13:12 saveConfig: Updated Items
+21:13:12 Saving storage file
+21:13:13 Saved storage file successfully
+21:13:13 saveConfig: Updated Items
+21:13:13 Saving storage file
+21:13:13 Saved storage file successfully
+21:13:13 saveConfig: Updated Items
+21:13:13 Saving storage file
+21:13:14 Saved storage file successfully
+21:13:14 saveConfig: Updated Items
+21:13:14 Saving storage file
+21:13:14 Saved storage file successfully
+21:13:14 saveConfig: Updated Items
+21:13:14 Saving storage file
+21:13:15 Saved storage file successfully
+21:13:15 saveConfig: Updated Items
+21:13:15 Saving storage file
+21:13:15 Saved storage file successfully
+21:13:15 saveConfig: Updated Items
+21:13:15 Saving storage file
+21:13:16 Saved storage file successfully
+21:13:16 saveConfig: Updated Items
+21:13:16 Saving storage file
+21:13:16 Saved storage file successfully
+21:13:16 saveConfig: Updated Items
+21:13:16 Saving storage file
+21:13:17 Saved storage file successfully
+21:13:17 saveConfig: Updated Items
+21:13:17 Saving storage file
+21:13:17 Saved storage file successfully
+21:13:17 saveConfig: Updated Items
+21:13:17 Saving storage file
+21:13:18 Saved storage file successfully
+21:13:18 saveConfig: Updated Items
+21:13:18 Saving storage file
+21:13:18 Saved storage file successfully
+21:13:18 saveConfig: Updated Items
+21:13:18 Saving storage file
+21:13:19 Saved storage file successfully
+21:13:19 saveConfig: Updated Items
+21:13:19 Saving storage file
+21:13:19 Saved storage file successfully
+21:13:19 saveConfig: Updated Items
+21:13:19 Saving storage file
+21:13:20 Saved storage file successfully
+21:13:20 saveConfig: Updated Items
+21:13:20 Saving storage file
+21:13:20 Saved storage file successfully
+21:13:20 saveConfig: Updated Items
+21:13:20 Saving storage file
+21:13:21 Saved storage file successfully
+21:13:21 saveConfig: Updated Items
+21:13:21 Saving storage file
+21:13:21 Saved storage file successfully
+21:13:21 saveConfig: Updated Items
+21:13:21 Saving storage file
+21:13:22 Saved storage file successfully
+21:13:22 saveConfig: Updated Items
+21:13:22 Saving storage file
+21:13:22 Saved storage file successfully
+21:13:22 saveConfig: Updated Items
+21:13:22 Saving storage file
+21:13:23 Saved storage file successfully
+21:13:23 saveConfig: Updated Items
+21:13:23 Saving storage file
+21:13:23 Saved storage file successfully
+21:13:23 saveConfig: Updated Items
+21:13:23 Saving storage file
+21:13:24 Saved storage file successfully
+21:13:27 saveConfig: auto-save-60s
+21:13:27 Saving config file
+21:13:27 Saved config file successfully
+21:13:27 saveConfig: auto-save-60s
+21:13:27 Saving config file
+21:13:27 Saved config file successfully
+21:13:28 saveConfig: Updated Items
+21:13:28 Saving storage file
+21:13:28 Saved storage file successfully
+21:13:28 saveConfig: Updated Items
+21:13:28 Saving storage file
+21:13:29 Saved storage file successfully
+21:13:33 saveConfig: Updated Items
+21:13:33 Saving storage file
+21:13:33 Saved storage file successfully
+21:13:33 saveConfig: Updated Items
+21:13:33 Saving storage file
+21:13:33 Saved storage file successfully
+21:13:34 saveConfig: Updated Items
+21:13:34 Saving storage file
+21:13:34 Saved storage file successfully
+21:13:34 saveConfig: Updated Items
+21:13:34 Saving storage file
+21:13:35 Saved storage file successfully
+21:13:35 saveConfig: Updated Items
+21:13:35 Saving storage file
+21:13:35 Saved storage file successfully
+21:13:35 saveConfig: Updated Items
+21:13:35 Saving storage file
+21:13:36 Saved storage file successfully
+21:13:36 saveConfig: Updated Items
+21:13:36 Saving storage file
+21:13:36 Saved storage file successfully
+21:13:36 saveConfig: Updated Items
+21:13:36 Saving storage file
+21:13:37 Saved storage file successfully
+21:13:38 saveConfig: Updated Items
+21:13:38 Saving storage file
+21:13:38 Saved storage file successfully
+21:13:38 saveConfig: Updated Items
+21:13:38 Saving storage file
+21:13:39 Saved storage file successfully
+21:13:39 saveConfig: Updated Items
+21:13:39 Saving storage file
+21:13:39 Saved storage file successfully
+21:13:39 saveConfig: Updated Items
+21:13:39 Saving storage file
+21:13:40 Saved storage file successfully
+21:13:40 saveConfig: Updated Items
+21:13:40 Saving storage file
+21:13:40 Saved storage file successfully
+21:13:40 saveConfig: Updated Items
+21:13:40 Saving storage file
+21:13:40 Saved storage file successfully
+21:13:41 saveConfig: Updated Items
+21:13:41 Saving storage file
+21:13:41 Saved storage file successfully
+21:13:41 saveConfig: Updated Items
+21:13:41 Saving storage file
+21:13:42 Saved storage file successfully
+21:13:48 saveConfig: Updated Items
+21:13:48 Saving storage file
+21:13:48 Saved storage file successfully
+21:13:48 saveConfig: Updated Items
+21:13:48 Saving storage file
+21:13:49 Saved storage file successfully
+21:13:51 saveConfig: Updated Items
+21:13:51 Saving storage file
+21:13:51 Saved storage file successfully
+21:13:51 saveConfig: Updated Items
+21:13:51 Saving storage file
+21:13:52 Saved storage file successfully
+21:13:52 saveConfig: Updated Items
+21:13:52 Saving storage file
+21:13:52 Saved storage file successfully
+21:13:52 saveConfig: Updated Items
+21:13:52 Saving storage file
+21:13:53 Saved storage file successfully
+21:13:53 saveConfig: Updated Items
+21:13:53 Saving storage file
+21:13:53 Saved storage file successfully
+21:13:53 saveConfig: Updated Items
+21:13:53 Saving storage file
+21:13:54 Saved storage file successfully
+21:13:54 saveConfig: Updated Items
+21:13:54 Saving storage file
+21:13:54 Saved storage file successfully
+21:13:54 saveConfig: Updated Items
+21:13:54 Saving storage file
+21:13:55 Saved storage file successfully
+21:13:56 saveConfig: Updated Items
+21:13:56 Saving storage file
+21:13:56 Saved storage file successfully
+21:13:56 saveConfig: Updated Items
+21:13:56 Saving storage file
+21:13:57 Saved storage file successfully
+21:13:57 saveConfig: Updated Items
+21:13:57 Saving storage file
+21:13:57 Saved storage file successfully
+21:13:57 saveConfig: Updated Items
+21:13:57 Saving storage file
+21:13:58 Saved storage file successfully
+21:13:58 saveConfig: Updated Items
+21:13:58 Saving storage file
+21:13:58 Saved storage file successfully
+21:13:58 saveConfig: Updated Items
+21:13:58 Saving storage file
+21:13:58 Saved storage file successfully
+21:13:59 saveConfig: Updated Items
+21:13:59 Saving storage file
+21:13:59 Saved storage file successfully
+21:13:59 saveConfig: Updated Items
+21:13:59 Saving storage file
+21:14:00 Saved storage file successfully
+21:14:00 saveConfig: Updated Items
+21:14:00 Saving storage file
+21:14:00 Saved storage file successfully
+21:14:00 saveConfig: Updated Items
+21:14:00 Saving storage file
+21:14:01 Saved storage file successfully
+21:14:01 saveConfig: Updated Items
+21:14:01 Saving storage file
+21:14:01 Saved storage file successfully
+21:14:01 saveConfig: Updated Items
+21:14:01 Saving storage file
+21:14:02 Saved storage file successfully
+21:14:03 saveConfig: Updated Items
+21:14:03 Saving storage file
+21:14:03 Saved storage file successfully
+21:14:03 saveConfig: Updated Items
+21:14:03 Saving storage file
+21:14:04 Saved storage file successfully
+21:14:04 saveConfig: Updated Items
+21:14:04 Saving storage file
+21:14:04 Saved storage file successfully
+21:14:04 saveConfig: Updated Items
+21:14:04 Saving storage file
+21:14:05 Saved storage file successfully
+21:14:05 saveConfig: Updated Items
+21:14:05 Saving storage file
+21:14:05 Saved storage file successfully
+21:14:05 saveConfig: Updated Items
+21:14:05 Saving storage file
+21:14:06 Saved storage file successfully
+21:14:06 saveConfig: Updated Items
+21:14:06 Saving storage file
+21:14:06 Saved storage file successfully
+21:14:06 saveConfig: Updated Items
+21:14:06 Saving storage file
+21:14:07 Saved storage file successfully
+21:14:08 saveConfig: Updated Items
+21:14:08 Saving storage file
+21:14:08 Saved storage file successfully
+21:14:08 saveConfig: Updated Items
+21:14:08 Saving storage file
+21:14:09 Saved storage file successfully
+21:14:10 saveConfig: saving-data
+21:14:10 Saving pets file
+21:14:10 saveConfig: Updated Items
+21:14:10 Saving storage file
+21:14:10 Saved pets file successfully
+21:14:10 saveConfig: saving-data
+21:14:10 Saving pets file
+21:14:10 Saved pets file successfully
+21:14:10 Saved storage file successfully
+21:14:10 saveConfig: Updated Items
+21:14:10 Saving storage file
+21:14:11 Saved storage file successfully
+21:14:12 saveConfig: Updated Items
+21:14:12 Saving storage file
+21:14:12 Saved storage file successfully
+21:14:12 saveConfig: Updated Items
+21:14:12 Saving storage file
+21:14:12 Saved storage file successfully
+21:14:18 saveConfig: Updated Items
+21:14:18 Saving storage file
+21:14:18 Saved storage file successfully
+21:14:18 saveConfig: Updated Items
+21:14:18 Saving storage file
+21:14:19 Saved storage file successfully
+21:14:20 saveConfig: Updated Items
+21:14:20 Saving storage file
+21:14:20 Saved storage file successfully
+21:14:20 saveConfig: Updated Items
+21:14:20 Saving storage file
+21:14:21 Saved storage file successfully
+21:14:21 saveConfig: Updated Items
+21:14:21 Saving storage file
+21:14:21 Saved storage file successfully
+21:14:21 saveConfig: Updated Items
+21:14:21 Saving storage file
+21:14:22 Saved storage file successfully
+21:14:26 saveConfig: Updated Items
+21:14:26 Saving storage file
+21:14:26 Saved storage file successfully
+21:14:26 saveConfig: Updated Items
+21:14:26 Saving storage file
+21:14:27 Saved storage file successfully
+21:14:27 saveConfig: auto-save-60s
+21:14:27 Saving config file
+21:14:27 Saved config file successfully
+21:14:27 saveConfig: auto-save-60s
+21:14:27 Saving config file
+21:14:27 Saved config file successfully
+21:14:27 saveConfig: Updated Items
+21:14:27 Saving storage file
+21:14:27 Saved storage file successfully
+21:14:27 saveConfig: Updated Items
+21:14:27 Saving storage file
+21:14:28 Saved storage file successfully
+21:14:41 saveConfig: saving-data
+21:14:41 Saving pets file
+21:14:41 Saved pets file successfully
+21:14:41 saveConfig: saving-data
+21:14:41 Saving pets file
+21:14:41 Saved pets file successfully
+21:15:04 saveConfig: Updated Items
+21:15:04 Saving storage file
+21:15:04 Saved storage file successfully
+21:15:04 saveConfig: Updated Items
+21:15:04 Saving storage file
+21:15:05 Saved storage file successfully
+21:15:05 saveConfig: Updated Items
+21:15:05 Saving storage file
+21:15:05 Saved storage file successfully
+21:15:05 saveConfig: Updated Items
+21:15:05 Saving storage file
+21:15:06 Saved storage file successfully
+21:15:06 saveConfig: Updated Items
+21:15:06 Saving storage file
+21:15:06 Saved storage file successfully
+21:15:06 saveConfig: Updated Items
+21:15:06 Saving storage file
+21:15:07 Saved storage file successfully
+21:15:07 saveConfig: Updated Items
+21:15:07 Saving storage file
+21:15:07 Saved storage file successfully
+21:15:07 saveConfig: Updated Items
+21:15:07 Saving storage file
+21:15:08 Saved storage file successfully
+21:15:08 saveConfig: Updated Items
+21:15:08 Saving storage file
+21:15:08 Saved storage file successfully
+21:15:08 saveConfig: Updated Items
+21:15:08 Saving storage file
+21:15:09 Saved storage file successfully
+21:15:09 saveConfig: Updated Items
+21:15:09 Saving storage file
+21:15:09 Saved storage file successfully
+21:15:09 saveConfig: Updated Items
+21:15:09 Saving storage file
+21:15:10 Saved storage file successfully
+21:15:10 saveConfig: Updated Items
+21:15:10 Saving storage file
+21:15:10 Saved storage file successfully
+21:15:10 saveConfig: Updated Items
+21:15:10 Saving storage file
+21:15:11 Saved storage file successfully
+21:15:12 saveConfig: saving-data
+21:15:12 Saving pets file
+21:15:12 Saved pets file successfully
+21:15:12 saveConfig: saving-data
+21:15:12 Saving pets file
+21:15:12 Saved pets file successfully
+21:15:13 saveConfig: Updated Items
+21:15:13 Saving storage file
+21:15:13 Saved storage file successfully
+21:15:13 saveConfig: Updated Items
+21:15:13 Saving storage file
+21:15:14 Saved storage file successfully
+21:15:14 saveConfig: Updated Items
+21:15:14 Saving storage file
+21:15:14 Saved storage file successfully
+21:15:14 saveConfig: Updated Items
+21:15:14 Saving storage file
+21:15:15 Saved storage file successfully
+21:15:16 saveConfig: Updated Items
+21:15:16 Saving storage file
+21:15:16 Saved storage file successfully
+21:15:16 saveConfig: Updated Items
+21:15:16 Saving storage file
+21:15:17 Saved storage file successfully
+21:15:17 saveConfig: Updated Items
+21:15:17 Saving storage file
+21:15:17 Saved storage file successfully
+21:15:17 saveConfig: Updated Items
+21:15:17 Saving storage file
+21:15:18 Saved storage file successfully
+21:15:18 saveConfig: Updated Items
+21:15:18 Saving storage file
+21:15:18 Saved storage file successfully
+21:15:18 saveConfig: Updated Items
+21:15:18 Saving storage file
+21:15:19 Saved storage file successfully
+21:15:19 saveConfig: Updated Items
+21:15:19 Saving storage file
+21:15:19 Saved storage file successfully
+21:15:19 saveConfig: Updated Items
+21:15:19 Saving storage file
+21:15:20 Saved storage file successfully
+21:15:26 saveConfig: Updated Items
+21:15:26 Saving storage file
+21:15:26 Saved storage file successfully
+21:15:26 saveConfig: Updated Items
+21:15:26 Saving storage file
+21:15:27 Saved storage file successfully
+21:15:27 saveConfig: auto-save-60s
+21:15:27 Saving config file
+21:15:27 Saved config file successfully
+21:15:27 saveConfig: auto-save-60s
+21:15:27 Saving config file
+21:15:27 Saved config file successfully
+21:15:29 saveConfig: Updated Items
+21:15:29 Saving storage file
+21:15:29 Saved storage file successfully
+21:15:29 saveConfig: Updated Items
+21:15:29 Saving storage file
+21:15:30 Saved storage file successfully
+21:15:33 saveConfig: Updated Items
+21:15:33 Saving storage file
+21:15:33 Saved storage file successfully
+21:15:33 saveConfig: Updated Items
+21:15:33 Saving storage file
+21:15:34 Saved storage file successfully
+21:15:36 saveConfig: Updated Items
+21:15:36 Saving storage file
+21:15:36 Saved storage file successfully
+21:15:36 saveConfig: Updated Items
+21:15:36 Saving storage file
+21:15:37 Saved storage file successfully
+21:15:39 saveConfig: Updated Items
+21:15:39 Saving storage file
+21:15:39 Saved storage file successfully
+21:15:39 saveConfig: Updated Items
+21:15:39 Saving storage file
+21:15:40 Saved storage file successfully
+21:15:43 saveConfig: saving-data
+21:15:43 Saving pets file
+21:15:43 Saved pets file successfully
+21:15:43 saveConfig: saving-data
+21:15:43 Saving pets file
+21:15:43 Saved pets file successfully
+21:16:15 saveConfig: saving-data
+21:16:15 Saving pets file
+21:16:15 saveConfig: Updated Items
+21:16:15 Saving storage file
+21:16:15 Saved pets file successfully
+21:16:15 saveConfig: saving-data
+21:16:15 Saving pets file
+21:16:15 Saved pets file successfully
+21:16:15 Saved storage file successfully
+21:16:15 saveConfig: Updated Items
+21:16:15 Saving storage file
+21:16:16 Saved storage file successfully
+21:16:16 saveConfig: Updated Items
+21:16:16 Saving storage file
+21:16:16 Saved storage file successfully
+21:16:16 saveConfig: Updated Items
+21:16:16 Saving storage file
+21:16:17 Saved storage file successfully
+21:16:17 saveConfig: Updated Items
+21:16:17 Saving storage file
+21:16:17 Saved storage file successfully
+21:16:17 saveConfig: Updated Items
+21:16:17 Saving storage file
+21:16:18 Saved storage file successfully
+21:16:18 saveConfig: Updated Items
+21:16:18 Saving storage file
+21:16:18 Saved storage file successfully
+21:16:18 saveConfig: Updated Items
+21:16:18 Saving storage file
+21:16:18 Saved storage file successfully
+21:16:20 saveConfig: Updated Items
+21:16:20 Saving storage file
+21:16:20 Saved storage file successfully
+21:16:20 saveConfig: Updated Items
+21:16:20 Saving storage file
+21:16:21 Saved storage file successfully
+21:16:22 saveConfig: Updated Items
+21:16:22 Saving storage file
+21:16:22 Saved storage file successfully
+21:16:22 saveConfig: Updated Items
+21:16:22 Saving storage file
+21:16:23 Saved storage file successfully
+21:16:26 saveConfig: Updated Items
+21:16:26 Saving storage file
+21:16:26 Saved storage file successfully
+21:16:26 saveConfig: Updated Items
+21:16:26 Saving storage file
+21:16:27 Saved storage file successfully
+21:16:27 saveConfig: auto-save-60s
+21:16:27 Saving config file
+21:16:27 Saved config file successfully
+21:16:27 saveConfig: auto-save-60s
+21:16:27 Saving config file
+21:16:27 Saved config file successfully
+21:16:27 saveConfig: Updated Items
+21:16:27 Saving storage file
+21:16:27 Saved storage file successfully
+21:16:27 saveConfig: Updated Items
+21:16:27 Saving storage file
+21:16:28 Saved storage file successfully
+21:16:28 saveConfig: Updated Items
+21:16:28 Saving storage file
+21:16:28 Saved storage file successfully
+21:16:28 saveConfig: Updated Items
+21:16:28 Saving storage file
+21:16:29 Saved storage file successfully
+21:16:32 saveConfig: Updated Items
+21:16:32 Saving storage file
+21:16:32 Saved storage file successfully
+21:16:32 saveConfig: Updated Items
+21:16:32 Saving storage file
+21:16:33 Saved storage file successfully
+21:16:33 saveConfig: Updated Items
+21:16:33 Saving storage file
+21:16:33 Saved storage file successfully
+21:16:33 saveConfig: Updated Items
+21:16:33 Saving storage file
+21:16:34 Saved storage file successfully
+21:16:34 saveConfig: Updated Items
+21:16:34 Saving storage file
+21:16:34 Saved storage file successfully
+21:16:34 saveConfig: Updated Items
+21:16:34 Saving storage file
+21:16:35 Saved storage file successfully
+21:16:40 saveConfig: Updated Items
+21:16:40 Saving storage file
+21:16:40 Saved storage file successfully
+21:16:40 saveConfig: Updated Items
+21:16:40 Saving storage file
+21:16:41 Saved storage file successfully
+21:16:41 saveConfig: Updated Items
+21:16:41 Saving storage file
+21:16:41 Saved storage file successfully
+21:16:41 saveConfig: Updated Items
+21:16:41 Saving storage file
+21:16:41 Saved storage file successfully
+21:16:43 saveConfig: Updated Items
+21:16:43 Saving storage file
+21:16:43 Saved storage file successfully
+21:16:43 saveConfig: Updated Items
+21:16:43 Saving storage file
+21:16:44 Saved storage file successfully
+21:16:45 saveConfig: saving-data
+21:16:45 Saving pets file
+21:16:45 Saved pets file successfully
+21:16:45 saveConfig: saving-data
+21:16:45 Saving pets file
+21:16:45 Saved pets file successfully
+21:16:50 saveConfig: Updated Items
+21:16:50 Saving storage file
+21:16:50 Saved storage file successfully
+21:16:50 saveConfig: Updated Items
+21:16:50 Saving storage file
+21:16:51 Saved storage file successfully
+21:16:51 saveConfig: Updated Items
+21:16:51 Saving storage file
+21:16:51 Saved storage file successfully
+21:16:51 saveConfig: Updated Items
+21:16:51 Saving storage file
+21:16:52 Saved storage file successfully
+21:16:52 saveConfig: Updated Items
+21:16:52 Saving storage file
+21:16:52 Saved storage file successfully
+21:16:52 saveConfig: Updated Items
+21:16:52 Saving storage file
+21:16:53 Saved storage file successfully
+21:17:00 saveConfig: Updated Items
+21:17:00 Saving storage file
+21:17:00 Saved storage file successfully
+21:17:00 saveConfig: Updated Items
+21:17:00 Saving storage file
+21:17:01 Saved storage file successfully
+21:17:01 saveConfig: Updated Items
+21:17:01 Saving storage file
+21:17:01 Saved storage file successfully
+21:17:01 saveConfig: Updated Items
+21:17:01 Saving storage file
+21:17:02 Saved storage file successfully
+21:17:02 saveConfig: Updated Items
+21:17:02 Saving storage file
+21:17:02 Saved storage file successfully
+21:17:02 saveConfig: Updated Items
+21:17:02 Saving storage file
+21:17:02 Saved storage file successfully
+21:17:03 saveConfig: Updated Items
+21:17:03 Saving storage file
+21:17:03 Saved storage file successfully
+21:17:03 saveConfig: Updated Items
+21:17:03 Saving storage file
+21:17:04 Saved storage file successfully
+21:17:10 saveConfig: Updated Items
+21:17:10 Saving storage file
+21:17:10 Saved storage file successfully
+21:17:10 saveConfig: Updated Items
+21:17:10 Saving storage file
+21:17:11 Saved storage file successfully
+21:17:11 saveConfig: Updated Items
+21:17:11 Saving storage file
+21:17:11 Saved storage file successfully
+21:17:11 saveConfig: Updated Items
+21:17:11 Saving storage file
+21:17:12 Saved storage file successfully
+21:17:12 saveConfig: Updated Items
+21:17:12 Saving storage file
+21:17:12 Saved storage file successfully
+21:17:12 saveConfig: Updated Items
+21:17:12 Saving storage file
+21:17:13 Saved storage file successfully
+21:17:13 saveConfig: Updated Items
+21:17:13 Saving storage file
+21:17:13 Saved storage file successfully
+21:17:13 saveConfig: Updated Items
+21:17:13 Saving storage file
+21:17:14 Saved storage file successfully
+21:17:16 saveConfig: Updated Items
+21:17:16 Saving storage file
+21:17:16 Saved storage file successfully
+21:17:16 saveConfig: Updated Items
+21:17:16 Saving storage file
+21:17:17 Saved storage file successfully
+21:17:17 saveConfig: Updated Items
+21:17:17 Saving storage file
+21:17:17 Saved storage file successfully
+21:17:17 saveConfig: Updated Items
+21:17:17 Saving storage file
+21:17:18 Saved storage file successfully
+21:17:20 saveConfig: Updated Items
+21:17:20 Saving storage file
+21:17:20 Saved storage file successfully
+21:17:20 saveConfig: Updated Items
+21:17:20 Saving storage file
+21:17:21 Saved storage file successfully
+21:17:23 saveConfig: Updated Items
+21:17:23 Saving storage file
+21:17:23 Saved storage file successfully
+21:17:23 saveConfig: Updated Items
+21:17:23 Saving storage file
+21:17:24 Saved storage file successfully
+21:17:27 saveConfig: auto-save-60s
+21:17:27 Saving config file
+21:17:27 Saved config file successfully
+21:17:27 saveConfig: auto-save-60s
+21:17:27 Saving config file
+21:17:27 Saved config file successfully
+21:17:27 saveConfig: Updated Items
+21:17:27 Saving storage file
+21:17:27 Saved storage file successfully
+21:17:27 saveConfig: Updated Items
+21:17:27 Saving storage file
+21:17:28 Saved storage file successfully
+21:17:31 saveConfig: Updated Items
+21:17:31 Saving storage file
+21:17:31 Saved storage file successfully
+21:17:31 saveConfig: Updated Items
+21:17:31 Saving storage file
+21:17:32 Saved storage file successfully
+21:17:32 saveConfig: Updated Items
+21:17:32 Saving storage file
+21:17:32 Saved storage file successfully
+21:17:32 saveConfig: Updated Items
+21:17:32 Saving storage file
+21:17:33 Saved storage file successfully
+21:17:36 saveConfig: Updated Items
+21:17:36 Saving storage file
+21:17:36 Saved storage file successfully
+21:17:36 saveConfig: Updated Items
+21:17:36 Saving storage file
+21:17:37 Saved storage file successfully
+21:17:37 saveConfig: Updated Items
+21:17:37 Saving storage file
+21:17:37 Saved storage file successfully
+21:17:37 saveConfig: Updated Items
+21:17:37 Saving storage file
+21:17:38 Saved storage file successfully
+21:17:38 saveConfig: Updated Items
+21:17:38 Saving storage file
+21:17:38 Saved storage file successfully
+21:17:38 saveConfig: Updated Items
+21:17:38 Saving storage file
+21:17:39 Saved storage file successfully
+21:17:42 saveConfig: Updated Items
+21:17:42 Saving storage file
+21:17:42 Saved storage file successfully
+21:17:42 saveConfig: Updated Items
+21:17:42 Saving storage file
+21:17:43 Saved storage file successfully
+21:17:43 saveConfig: Updated Items
+21:17:43 Saving storage file
+21:17:43 Saved storage file successfully
+21:17:43 saveConfig: Updated Items
+21:17:43 Saving storage file
+21:17:44 Saved storage file successfully
+21:17:48 saveConfig: Updated Items
+21:17:48 Saving storage file
+21:17:48 Saved storage file successfully
+21:17:48 saveConfig: Updated Items
+21:17:48 Saving storage file
+21:17:49 Saved storage file successfully
+21:17:49 saveConfig: Updated Items
+21:17:49 Saving storage file
+21:17:49 Saved storage file successfully
+21:17:49 saveConfig: Updated Items
+21:17:49 Saving storage file
+21:17:50 Saved storage file successfully
+21:17:50 saveConfig: Updated Items
+21:17:50 Saving storage file
+21:17:50 Saved storage file successfully
+21:17:50 saveConfig: Updated Items
+21:17:50 Saving storage file
+21:17:51 Saved storage file successfully
+21:17:51 saveConfig: Updated Items
+21:17:51 Saving storage file
+21:17:51 Saved storage file successfully
+21:17:51 saveConfig: Updated Items
+21:17:51 Saving storage file
+21:17:52 Saved storage file successfully
+21:17:56 saveConfig: Updated Items
+21:17:56 Saving storage file
+21:17:56 Saved storage file successfully
+21:17:56 saveConfig: Updated Items
+21:17:56 Saving storage file
+21:17:57 Saved storage file successfully
+21:17:57 saveConfig: Updated Items
+21:17:57 Saving storage file
+21:17:57 Saved storage file successfully
+21:17:57 saveConfig: Updated Items
+21:17:57 Saving storage file
+21:17:58 Saved storage file successfully
+21:17:58 saveConfig: Updated Items
+21:17:58 Saving storage file
+21:17:58 Saved storage file successfully
+21:17:58 saveConfig: Updated Items
+21:17:58 Saving storage file
+21:17:59 Saved storage file successfully
+21:18:00 saveConfig: Updated Items
+21:18:00 Saving storage file
+21:18:00 Saved storage file successfully
+21:18:00 saveConfig: Updated Items
+21:18:00 Saving storage file
+21:18:00 Saved storage file successfully
+21:18:01 saveConfig: Updated Items
+21:18:01 Saving storage file
+21:18:01 Saved storage file successfully
+21:18:01 saveConfig: Updated Items
+21:18:01 Saving storage file
+21:18:02 Saved storage file successfully
+21:18:03 saveConfig: saving-data
+21:18:03 Saving pets file
+21:18:03 Saved pets file successfully
+21:18:03 saveConfig: saving-data
+21:18:03 Saving pets file
+21:18:03 Saved pets file successfully
+21:18:04 saveConfig: Updated Items
+21:18:04 Saving storage file
+21:18:04 Saved storage file successfully
+21:18:04 saveConfig: Updated Items
+21:18:04 Saving storage file
+21:18:05 Saved storage file successfully
+21:18:07 saveConfig: Updated Items
+21:18:07 Saving storage file
+21:18:07 Saved storage file successfully
+21:18:07 saveConfig: Updated Items
+21:18:07 Saving storage file
+21:18:08 Saved storage file successfully
+21:18:08 saveConfig: Updated Items
+21:18:08 Saving storage file
+21:18:09 Saved storage file successfully
+21:18:09 saveConfig: Updated Items
+21:18:09 Saving storage file
+21:18:09 Saved storage file successfully
+21:18:09 saveConfig: Updated Items
+21:18:09 Saving storage file
+21:18:09 Saved storage file successfully
+21:18:09 saveConfig: Updated Items
+21:18:09 Saving storage file
+21:18:09 Saved storage file successfully
+21:18:10 saveConfig: Updated Items
+21:18:10 Saving storage file
+21:18:10 Saved storage file successfully
+21:18:10 saveConfig: Updated Items
+21:18:10 Saving storage file
+21:18:11 Saved storage file successfully
+21:18:11 saveConfig: Updated Items
+21:18:11 Saving storage file
+21:18:11 Saved storage file successfully
+21:18:11 saveConfig: Updated Items
+21:18:11 Saving storage file
+21:18:12 Saved storage file successfully
+21:18:13 saveConfig: Updated Items
+21:18:13 Saving storage file
+21:18:13 Saved storage file successfully
+21:18:13 saveConfig: Updated Items
+21:18:13 Saving storage file
+21:18:14 Saved storage file successfully
+21:18:14 saveConfig: Updated Items
+21:18:14 Saving storage file
+21:18:14 Saved storage file successfully
+21:18:14 saveConfig: Updated Items
+21:18:14 Saving storage file
+21:18:15 Saved storage file successfully
+21:18:15 saveConfig: Updated Items
+21:18:15 Saving storage file
+21:18:15 Saved storage file successfully
+21:18:15 saveConfig: Updated Items
+21:18:15 Saving storage file
+21:18:16 Saved storage file successfully
+21:18:16 saveConfig: Updated Items
+21:18:16 Saving storage file
+21:18:16 Saved storage file successfully
+21:18:16 saveConfig: Updated Items
+21:18:16 Saving storage file
+21:18:17 Saved storage file successfully
+21:18:17 saveConfig: Updated Items
+21:18:17 Saving storage file
+21:18:17 Saved storage file successfully
+21:18:17 saveConfig: Updated Items
+21:18:17 Saving storage file
+21:18:18 Saved storage file successfully
+21:18:18 saveConfig: Updated Items
+21:18:18 Saving storage file
+21:18:18 Saved storage file successfully
+21:18:18 saveConfig: Updated Items
+21:18:18 Saving storage file
+21:18:19 Saved storage file successfully
+21:18:19 saveConfig: Updated Items
+21:18:19 Saving storage file
+21:18:19 Saved storage file successfully
+21:18:19 saveConfig: Updated Items
+21:18:19 Saving storage file
+21:18:20 Saved storage file successfully
+21:18:20 saveConfig: Updated Items
+21:18:20 Saving storage file
+21:18:20 Saved storage file successfully
+21:18:20 saveConfig: Updated Items
+21:18:20 Saving storage file
+21:18:21 Saved storage file successfully
+21:18:21 saveConfig: Updated Items
+21:18:21 Saving storage file
+21:18:21 Saved storage file successfully
+21:18:21 saveConfig: Updated Items
+21:18:21 Saving storage file
+21:18:22 Saved storage file successfully
+21:18:22 saveConfig: Updated Items
+21:18:22 Saving storage file
+21:18:22 Saved storage file successfully
+21:18:22 saveConfig: Updated Items
+21:18:22 Saving storage file
+21:18:23 Saved storage file successfully
+21:18:23 saveConfig: Updated Items
+21:18:23 Saving storage file
+21:18:23 Saved storage file successfully
+21:18:23 saveConfig: Updated Items
+21:18:23 Saving storage file
+21:18:24 Saved storage file successfully
+21:18:24 saveConfig: Updated Items
+21:18:24 Saving storage file
+21:18:24 Saved storage file successfully
+21:18:24 saveConfig: Updated Items
+21:18:24 Saving storage file
+21:18:25 Saved storage file successfully
+21:18:25 saveConfig: Updated Items
+21:18:25 Saving storage file
+21:18:25 Saved storage file successfully
+21:18:25 saveConfig: Updated Items
+21:18:25 Saving storage file
+21:18:26 Saved storage file successfully
+21:18:26 saveConfig: Updated Items
+21:18:26 Saving storage file
+21:18:26 Saved storage file successfully
+21:18:26 saveConfig: Updated Items
+21:18:26 Saving storage file
+21:18:27 Saved storage file successfully
+21:18:27 saveConfig: auto-save-60s
+21:18:27 Saving config file
+21:18:27 Saved config file successfully
+21:18:27 saveConfig: auto-save-60s
+21:18:27 Saving config file
+21:18:27 Saved config file successfully
+21:18:27 saveConfig: Updated Items
+21:18:27 Saving storage file
+21:18:27 Saved storage file successfully
+21:18:27 saveConfig: Updated Items
+21:18:27 Saving storage file
+21:18:28 Saved storage file successfully
+21:18:28 saveConfig: Updated Items
+21:18:28 Saving storage file
+21:18:28 Saved storage file successfully
+21:18:28 saveConfig: Updated Items
+21:18:28 Saving storage file
+21:18:29 Saved storage file successfully
+21:18:29 saveConfig: Updated Items
+21:18:29 Saving storage file
+21:18:29 Saved storage file successfully
+21:18:29 saveConfig: Updated Items
+21:18:29 Saving storage file
+21:18:30 Saved storage file successfully
+21:18:30 saveConfig: Updated Items
+21:18:30 Saving storage file
+21:18:30 Saved storage file successfully
+21:18:30 saveConfig: Updated Items
+21:18:30 Saving storage file
+21:18:31 Saved storage file successfully
+21:18:31 saveConfig: Updated Items
+21:18:31 Saving storage file
+21:18:31 Saved storage file successfully
+21:18:31 saveConfig: Updated Items
+21:18:31 Saving storage file
+21:18:32 Saved storage file successfully
+21:18:33 saveConfig: Updated Items
+21:18:33 Saving storage file
+21:18:33 Saved storage file successfully
+21:18:33 saveConfig: Updated Items
+21:18:33 Saving storage file
+21:18:34 Saved storage file successfully
+21:18:53 saveConfig: Updated Items
+21:18:53 Saving storage file
+21:18:53 Saved storage file successfully
+21:18:53 saveConfig: Updated Items
+21:18:53 Saving storage file
+21:18:54 Saved storage file successfully
+21:18:58 saveConfig: saving-data
+21:18:58 Saving pets file
+21:18:58 saveConfig: Updated Items
+21:18:58 Saving storage file
+21:18:58 Saved pets file successfully
+21:18:58 saveConfig: saving-data
+21:18:58 Saving pets file
+21:18:58 Saved pets file successfully
+21:18:58 Saved storage file successfully
+21:18:58 saveConfig: Updated Items
+21:18:58 Saving storage file
+21:18:59 Saved storage file successfully
+21:19:08 saveConfig: Updated Items
+21:19:08 Saving storage file
+21:19:08 Saved storage file successfully
+21:19:08 saveConfig: Updated Items
+21:19:08 Saving storage file
+21:19:09 Saved storage file successfully
+21:19:09 saveConfig: Updated Items
+21:19:09 Saving storage file
+21:19:09 Saved storage file successfully
+21:19:09 saveConfig: Updated Items
+21:19:09 Saving storage file
+21:19:10 Saved storage file successfully
+21:19:20 saveConfig: Updated Items
+21:19:20 Saving storage file
+21:19:20 Saved storage file successfully
+21:19:20 saveConfig: Updated Items
+21:19:20 Saving storage file
+21:19:21 Saved storage file successfully
+21:19:21 saveConfig: Updated Items
+21:19:21 Saving storage file
+21:19:21 Saved storage file successfully
+21:19:21 saveConfig: Updated Items
+21:19:21 Saving storage file
+21:19:22 Saved storage file successfully
+21:19:24 saveConfig: Updated Items
+21:19:24 Saving storage file
+21:19:24 Saved storage file successfully
+21:19:24 saveConfig: Updated Items
+21:19:24 Saving storage file
+21:19:25 Saved storage file successfully
+21:19:25 saveConfig: Updated Items
+21:19:25 Saving storage file
+21:19:25 Saved storage file successfully
+21:19:25 saveConfig: Updated Items
+21:19:25 Saving storage file
+21:19:25 Saved storage file successfully
+21:19:27 saveConfig: auto-save-60s
+21:19:27 Saving config file
+21:19:27 Saved config file successfully
+21:19:27 saveConfig: auto-save-60s
+21:19:27 Saving config file
+21:19:27 Saved config file successfully
+21:19:29 saveConfig: saving-data
+21:19:29 Saving pets file
+21:19:29 Saved pets file successfully
+21:19:29 saveConfig: saving-data
+21:19:29 Saving pets file
+21:19:29 Saved pets file successfully
+21:19:30 saveConfig: Updated Items
+21:19:30 Saving storage file
+21:19:30 Saved storage file successfully
+21:19:30 saveConfig: Updated Items
+21:19:30 Saving storage file
+21:19:31 Saved storage file successfully
+21:19:32 saveConfig: Updated Items
+21:19:32 Saving storage file
+21:19:32 Saved storage file successfully
+21:19:32 saveConfig: Updated Items
+21:19:32 Saving storage file
+21:19:33 Saved storage file successfully
+21:19:33 saveConfig: Updated Items
+21:19:33 Saving storage file
+21:19:33 Saved storage file successfully
+21:19:33 saveConfig: Updated Items
+21:19:33 Saving storage file
+21:19:34 Saved storage file successfully
+21:19:36 saveConfig: Updated Items
+21:19:36 Saving storage file
+21:19:36 Saved storage file successfully
+21:19:36 saveConfig: Updated Items
+21:19:36 Saving storage file
+21:19:36 Saved storage file successfully
+21:19:38 saveConfig: Updated Items
+21:19:38 Saving storage file
+21:19:38 Saved storage file successfully
+21:19:38 saveConfig: Updated Items
+21:19:38 Saving storage file
+21:19:39 Saved storage file successfully
+21:19:59 saveConfig: saving-data
+21:19:59 Saving pets file
+21:19:59 Saved pets file successfully
+21:19:59 saveConfig: saving-data
+21:19:59 Saving pets file
+21:19:59 Saved pets file successfully
+21:20:03 saveConfig: Updated Items
+21:20:03 Saving storage file
+21:20:03 Saved storage file successfully
+21:20:03 saveConfig: Updated Items
+21:20:03 Saving storage file
+21:20:04 Saved storage file successfully
+21:20:27 saveConfig: auto-save-60s
+21:20:27 Saving config file
+21:20:27 Saved config file successfully
+21:20:27 saveConfig: auto-save-60s
+21:20:27 Saving config file
+21:20:27 Saved config file successfully
+21:20:48 saveConfig: Updated Items
+21:20:48 Saving storage file
+21:20:48 Saved storage file successfully
+21:20:48 saveConfig: Updated Items
+21:20:48 Saving storage file
+21:20:49 Saved storage file successfully
+21:20:52 saveConfig: Updated Items
+21:20:52 Saving storage file
+21:20:52 Saved storage file successfully
+21:20:52 saveConfig: Updated Items
+21:20:52 Saving storage file
+21:20:53 Saved storage file successfully
+21:20:57 saveConfig: Updated Items
+21:20:57 Saving storage file
+21:20:57 Saved storage file successfully
+21:20:57 saveConfig: Updated Items
+21:20:57 Saving storage file
+21:20:58 Saved storage file successfully
+21:21:03 saveConfig: Updated Items
+21:21:03 Saving storage file
+21:21:04 Saved storage file successfully
+21:21:04 saveConfig: Updated Items
+21:21:04 Saving storage file
+21:21:04 Saved storage file successfully
+21:21:04 saveConfig: Updated Items
+21:21:04 Saving storage file
+21:21:04 Saved storage file successfully
+21:21:04 saveConfig: Updated Items
+21:21:04 Saving storage file
+21:21:05 Saved storage file successfully
+21:21:05 saveConfig: Updated Items
+21:21:05 Saving storage file
+21:21:05 Saved storage file successfully
+21:21:05 saveConfig: Updated Items
+21:21:05 Saving storage file
+21:21:06 Saved storage file successfully
+21:21:06 saveConfig: Updated Items
+21:21:06 Saving storage file
+21:21:06 Saved storage file successfully
+21:21:06 saveConfig: Updated Items
+21:21:06 Saving storage file
+21:21:07 Saved storage file successfully
+21:21:07 saveConfig: Updated Items
+21:21:07 Saving storage file
+21:21:07 Saved storage file successfully
+21:21:07 saveConfig: Updated Items
+21:21:07 Saving storage file
+21:21:08 Saved storage file successfully
+21:21:10 saveConfig: Updated Items
+21:21:10 Saving storage file
+21:21:10 Saved storage file successfully
+21:21:10 saveConfig: Updated Items
+21:21:10 Saving storage file
+21:21:11 Saved storage file successfully
+21:21:11 saveConfig: Updated Items
+21:21:11 Saving storage file
+21:21:11 Saved storage file successfully
+21:21:11 saveConfig: Updated Items
+21:21:11 Saving storage file
+21:21:11 Saved storage file successfully
+21:21:12 saveConfig: Updated Items
+21:21:12 Saving storage file
+21:21:12 Saved storage file successfully
+21:21:12 saveConfig: Updated Items
+21:21:12 Saving storage file
+21:21:13 Saved storage file successfully
+21:21:27 saveConfig: auto-save-60s
+21:21:27 Saving config file
+21:21:27 Saved config file successfully
+21:21:27 saveConfig: auto-save-60s
+21:21:27 Saving config file
+21:21:27 Saved config file successfully
+21:22:27 saveConfig: auto-save-60s
+21:22:27 Saving config file
+21:22:27 Saved config file successfully
+21:22:27 saveConfig: auto-save-60s
+21:22:27 Saving config file
+21:22:27 Saved config file successfully
+21:23:27 saveConfig: auto-save-60s
+21:23:27 Saving config file
+21:23:27 Saved config file successfully
+21:23:27 saveConfig: auto-save-60s
+21:23:27 Saving config file
+21:23:27 Saved config file successfully
+21:24:27 saveConfig: auto-save-60s
+21:24:27 Saving config file
+21:24:27 Saved config file successfully
+21:24:27 saveConfig: auto-save-60s
+21:24:27 Saving config file
+21:24:27 Saved config file successfully
+21:25:27 saveConfig: auto-save-60s
+21:25:27 Saving config file
+21:25:27 Saved config file successfully
+21:25:27 saveConfig: auto-save-60s
+21:25:27 Saving config file
+21:25:27 Saved config file successfully
+21:26:27 saveConfig: auto-save-60s
+21:26:27 Saving config file
+21:26:27 Saved config file successfully
+21:26:27 saveConfig: auto-save-60s
+21:26:27 Saving config file
+21:26:27 Saved config file successfully
+21:26:50 saveConfig: Updated Items
+21:26:50 Saving storage file
+21:26:50 Saved storage file successfully
+21:26:50 saveConfig: Updated Items
+21:26:50 Saving storage file
+21:26:51 Saved storage file successfully
+21:26:51 saveConfig: Updated Items
+21:26:51 Saving storage file
+21:26:51 Saved storage file successfully
+21:26:51 saveConfig: Updated Items
+21:26:51 Saving storage file
+21:26:52 Saved storage file successfully
+21:26:57 saveConfig: Updated Items
+21:26:57 Saving storage file
+21:26:57 Saved storage file successfully
+21:26:57 saveConfig: Updated Items
+21:26:57 Saving storage file
+21:26:58 Saved storage file successfully
+21:26:58 saveConfig: Updated Items
+21:26:58 Saving storage file
+21:26:58 Saved storage file successfully
+21:26:58 saveConfig: Updated Items
+21:26:58 Saving storage file
+21:26:59 Saved storage file successfully
+21:26:59 saveConfig: Updated Items
+21:26:59 Saving storage file
+21:26:59 Saved storage file successfully
+21:26:59 saveConfig: Updated Items
+21:26:59 Saving storage file
+21:27:00 Saved storage file successfully
+21:27:03 saveConfig: Updated Items
+21:27:03 Saving storage file
+21:27:03 Saved storage file successfully
+21:27:03 saveConfig: Updated Items
+21:27:03 Saving storage file
+21:27:04 Saved storage file successfully
+21:27:04 saveConfig: Updated Items
+21:27:04 Saving storage file
+21:27:04 Saved storage file successfully
+21:27:04 saveConfig: Updated Items
+21:27:04 Saving storage file
+21:27:05 Saved storage file successfully
+21:27:07 saveConfig: Updated Items
+21:27:07 Saving storage file
+21:27:07 Saved storage file successfully
+21:27:07 saveConfig: Updated Items
+21:27:07 Saving storage file
+21:27:08 Saved storage file successfully
+21:27:09 saveConfig: Updated Items
+21:27:09 Saving storage file
+21:27:09 Saved storage file successfully
+21:27:09 saveConfig: Updated Items
+21:27:09 Saving storage file
+21:27:10 Saved storage file successfully
+21:27:10 saveConfig: Updated Items
+21:27:10 Saving storage file
+21:27:10 Saved storage file successfully
+21:27:10 saveConfig: Updated Items
+21:27:10 Saving storage file
+21:27:11 Saved storage file successfully
+21:27:11 saveConfig: Updated Items
+21:27:11 Saving storage file
+21:27:11 Saved storage file successfully
+21:27:11 saveConfig: Updated Items
+21:27:11 Saving storage file
+21:27:12 Saved storage file successfully
+21:27:12 saveConfig: Updated Items
+21:27:12 Saving storage file
+21:27:12 Saved storage file successfully
+21:27:12 saveConfig: Updated Items
+21:27:12 Saving storage file
+21:27:13 Saved storage file successfully
+21:27:13 saveConfig: Updated Items
+21:27:13 Saving storage file
+21:27:13 Saved storage file successfully
+21:27:13 saveConfig: Updated Items
+21:27:13 Saving storage file
+21:27:14 Saved storage file successfully
+21:27:14 saveConfig: Updated Items
+21:27:14 Saving storage file
+21:27:14 Saved storage file successfully
+21:27:14 saveConfig: Updated Items
+21:27:14 Saving storage file
+21:27:14 Saved storage file successfully
+21:27:16 saveConfig: saving-data
+21:27:16 Saving pets file
+21:27:16 saveConfig: Updated Items
+21:27:16 Saving storage file
+21:27:16 Saved pets file successfully
+21:27:16 saveConfig: saving-data
+21:27:16 Saving pets file
+21:27:16 Saved pets file successfully
+21:27:16 Saved storage file successfully
+21:27:16 saveConfig: Updated Items
+21:27:16 Saving storage file
+21:27:17 Saved storage file successfully
+21:27:19 saveConfig: Updated Items
+21:27:19 Saving storage file
+21:27:19 Saved storage file successfully
+21:27:19 saveConfig: Updated Items
+21:27:19 Saving storage file
+21:27:20 Saved storage file successfully
+21:27:22 saveConfig: Updated Items
+21:27:22 Saving storage file
+21:27:22 Saved storage file successfully
+21:27:22 saveConfig: Updated Items
+21:27:22 Saving storage file
+21:27:23 Saved storage file successfully
+21:27:25 saveConfig: Updated Items
+21:27:25 Saving storage file
+21:27:25 Saved storage file successfully
+21:27:25 saveConfig: Updated Items
+21:27:25 Saving storage file
+21:27:26 Saved storage file successfully
+21:27:27 saveConfig: auto-save-60s
+21:27:27 Saving config file
+21:27:27 Saved config file successfully
+21:27:27 saveConfig: auto-save-60s
+21:27:27 Saving config file
+21:27:27 Saved config file successfully
+21:27:28 saveConfig: Updated Items
+21:27:28 Saving storage file
+21:27:28 Saved storage file successfully
+21:27:28 saveConfig: Updated Items
+21:27:28 Saving storage file
+21:27:29 Saved storage file successfully
+21:27:29 saveConfig: Updated Items
+21:27:29 Saving storage file
+21:27:29 Saved storage file successfully
+21:27:29 saveConfig: Updated Items
+21:27:29 Saving storage file
+21:27:30 Saved storage file successfully
+21:27:30 saveConfig: Updated Items
+21:27:30 Saving storage file
+21:27:30 Saved storage file successfully
+21:27:30 saveConfig: Updated Items
+21:27:30 Saving storage file
+21:27:30 Saved storage file successfully
+21:27:31 saveConfig: Updated Items
+21:27:31 Saving storage file
+21:27:31 Saved storage file successfully
+21:27:31 saveConfig: Updated Items
+21:27:31 Saving storage file
+21:27:32 Saved storage file successfully
+21:27:32 saveConfig: Updated Items
+21:27:32 Saving storage file
+21:27:32 Saved storage file successfully
+21:27:32 saveConfig: Updated Items
+21:27:32 Saving storage file
+21:27:33 Saved storage file successfully
+21:27:33 saveConfig: Updated Items
+21:27:33 Saving storage file
+21:27:33 Saved storage file successfully
+21:27:33 saveConfig: Updated Items
+21:27:33 Saving storage file
+21:27:34 Saved storage file successfully
+21:27:34 saveConfig: Updated Items
+21:27:34 Saving storage file
+21:27:34 Saved storage file successfully
+21:27:34 saveConfig: Updated Items
+21:27:34 Saving storage file
+21:27:35 Saved storage file successfully
+21:27:37 saveConfig: Updated Items
+21:27:37 Saving storage file
+21:27:37 Saved storage file successfully
+21:27:37 saveConfig: Updated Items
+21:27:37 Saving storage file
+21:27:38 Saved storage file successfully
+21:27:39 saveConfig: Updated Items
+21:27:39 Saving storage file
+21:27:39 Saved storage file successfully
+21:27:39 saveConfig: Updated Items
+21:27:39 Saving storage file
+21:27:40 Saved storage file successfully
+21:27:40 saveConfig: Updated Items
+21:27:40 Saving storage file
+21:27:40 Saved storage file successfully
+21:27:40 saveConfig: Updated Items
+21:27:40 Saving storage file
+21:27:41 Saved storage file successfully
+21:27:41 saveConfig: Updated Items
+21:27:41 Saving storage file
+21:27:41 Saved storage file successfully
+21:27:41 saveConfig: Updated Items
+21:27:41 Saving storage file
+21:27:42 Saved storage file successfully
+21:27:42 saveConfig: Updated Items
+21:27:42 Saving storage file
+21:27:42 Saved storage file successfully
+21:27:42 saveConfig: Updated Items
+21:27:42 Saving storage file
+21:27:43 Saved storage file successfully
+21:27:43 saveConfig: Updated Items
+21:27:43 Saving storage file
+21:27:43 Saved storage file successfully
+21:27:43 saveConfig: Updated Items
+21:27:43 Saving storage file
+21:27:44 Saved storage file successfully
+21:27:47 saveConfig: saving-data
+21:27:47 saveConfig: Updated Items
+21:27:47 Saving storage file
+21:27:47 Saving pets file
+21:27:47 Saved pets file successfully
+21:27:47 saveConfig: saving-data
+21:27:47 Saving pets file
+21:27:47 Saved pets file successfully
+21:27:47 Saved storage file successfully
+21:27:47 saveConfig: Updated Items
+21:27:47 Saving storage file
+21:27:48 Saved storage file successfully
+21:27:48 saveConfig: Updated Items
+21:27:48 Saving storage file
+21:27:48 Saved storage file successfully
+21:27:48 saveConfig: Updated Items
+21:27:48 Saving storage file
+21:27:49 Saved storage file successfully
+21:27:49 saveConfig: Updated Items
+21:27:49 Saving storage file
+21:27:49 Saved storage file successfully
+21:27:49 saveConfig: Updated Items
+21:27:49 Saving storage file
+21:27:49 Saved storage file successfully
+21:27:53 saveConfig: Updated Items
+21:27:53 Saving storage file
+21:27:53 Saved storage file successfully
+21:27:53 saveConfig: Updated Items
+21:27:53 Saving storage file
+21:27:54 Saved storage file successfully
+21:27:56 saveConfig: Updated Items
+21:27:56 Saving storage file
+21:27:56 Saved storage file successfully
+21:27:56 saveConfig: Updated Items
+21:27:56 Saving storage file
+21:27:57 Saved storage file successfully
+21:27:59 saveConfig: Updated Items
+21:27:59 Saving storage file
+21:27:59 Saved storage file successfully
+21:27:59 saveConfig: Updated Items
+21:27:59 Saving storage file
+21:28:00 Saved storage file successfully
+21:28:00 saveConfig: Updated Items
+21:28:00 Saving storage file
+21:28:00 Saved storage file successfully
+21:28:00 saveConfig: Updated Items
+21:28:00 Saving storage file
+21:28:01 Saved storage file successfully
+21:28:01 saveConfig: Updated Items
+21:28:01 Saving storage file
+21:28:01 Saved storage file successfully
+21:28:01 saveConfig: Updated Items
+21:28:01 Saving storage file
+21:28:02 Saved storage file successfully
+21:28:02 saveConfig: Updated Items
+21:28:02 Saving storage file
+21:28:02 Saved storage file successfully
+21:28:02 saveConfig: Updated Items
+21:28:02 Saving storage file
+21:28:03 Saved storage file successfully
+21:28:05 saveConfig: Updated Items
+21:28:05 Saving storage file
+21:28:05 Saved storage file successfully
+21:28:05 saveConfig: Updated Items
+21:28:05 Saving storage file
+21:28:06 Saved storage file successfully
+21:28:06 saveConfig: Updated Items
+21:28:06 Saving storage file
+21:28:06 Saved storage file successfully
+21:28:06 saveConfig: Updated Items
+21:28:06 Saving storage file
+21:28:07 Saved storage file successfully
+21:28:08 saveConfig: Updated Items
+21:28:08 Saving storage file
+21:28:08 Saved storage file successfully
+21:28:08 saveConfig: Updated Items
+21:28:08 Saving storage file
+21:28:09 Saved storage file successfully
+21:28:18 saveConfig: saving-data
+21:28:18 Saving pets file
+21:28:18 Saved pets file successfully
+21:28:18 saveConfig: saving-data
+21:28:18 Saving pets file
+21:28:18 Saved pets file successfully
+21:28:19 saveConfig: Updated Items
+21:28:19 Saving storage file
+21:28:19 Saved storage file successfully
+21:28:19 saveConfig: Updated Items
+21:28:19 Saving storage file
+21:28:20 Saved storage file successfully
+21:28:20 saveConfig: Updated Items
+21:28:20 Saving storage file
+21:28:20 Saved storage file successfully
+21:28:20 saveConfig: Updated Items
+21:28:20 Saving storage file
+21:28:21 Saved storage file successfully
+21:28:21 saveConfig: Updated Items
+21:28:21 Saving storage file
+21:28:21 Saved storage file successfully
+21:28:21 saveConfig: Updated Items
+21:28:21 Saving storage file
+21:28:22 Saved storage file successfully
+21:28:22 saveConfig: Updated Items
+21:28:22 Saving storage file
+21:28:22 Saved storage file successfully
+21:28:22 saveConfig: Updated Items
+21:28:22 Saving storage file
+21:28:23 Saved storage file successfully
+21:28:23 saveConfig: Updated Items
+21:28:23 Saving storage file
+21:28:23 Saved storage file successfully
+21:28:23 saveConfig: Updated Items
+21:28:23 Saving storage file
+21:28:24 Saved storage file successfully
+21:28:24 saveConfig: Updated Items
+21:28:24 Saving storage file
+21:28:24 Saved storage file successfully
+21:28:24 saveConfig: Updated Items
+21:28:24 Saving storage file
+21:28:25 Saved storage file successfully
+21:28:27 saveConfig: auto-save-60s
+21:28:27 Saving config file
+21:28:27 Saved config file successfully
+21:28:27 saveConfig: auto-save-60s
+21:28:27 Saving config file
+21:28:27 Saved config file successfully
+21:28:30 saveConfig: Updated Items
+21:28:30 Saving storage file
+21:28:30 Saved storage file successfully
+21:28:30 saveConfig: Updated Items
+21:28:30 Saving storage file
+21:28:31 Saved storage file successfully
+21:28:48 saveConfig: Updated Items
+21:28:48 Saving storage file
+21:28:48 Saved storage file successfully
+21:28:48 saveConfig: Updated Items
+21:28:48 Saving storage file
+21:28:49 Saved storage file successfully
+21:28:49 saveConfig: Updated Items
+21:28:49 Saving storage file
+21:28:49 Saved storage file successfully
+21:28:49 saveConfig: Updated Items
+21:28:49 Saving storage file
+21:28:50 Saved storage file successfully
+21:29:00 saveConfig: Updated Items
+21:29:00 Saving storage file
+21:29:00 Saved storage file successfully
+21:29:00 saveConfig: Updated Items
+21:29:00 Saving storage file
+21:29:01 Saved storage file successfully
+21:29:01 saveConfig: Updated Items
+21:29:01 Saving storage file
+21:29:01 Saved storage file successfully
+21:29:01 saveConfig: Updated Items
+21:29:01 Saving storage file
+21:29:02 Saved storage file successfully
+21:29:02 saveConfig: Updated Items
+21:29:02 Saving storage file
+21:29:02 Saved storage file successfully
+21:29:02 saveConfig: Updated Items
+21:29:02 Saving storage file
+21:29:03 Saved storage file successfully
+21:29:03 saveConfig: Updated Items
+21:29:03 Saving storage file
+21:29:03 Saved storage file successfully
+21:29:03 saveConfig: Updated Items
+21:29:03 Saving storage file
+21:29:04 Saved storage file successfully
+21:29:04 saveConfig: Updated Items
+21:29:04 Saving storage file
+21:29:04 Saved storage file successfully
+21:29:04 saveConfig: Updated Items
+21:29:04 Saving storage file
+21:29:05 Saved storage file successfully
+21:29:08 saveConfig: saving-data
+21:29:08 Saving pets file
+21:29:08 Saved pets file successfully
+21:29:08 saveConfig: saving-data
+21:29:08 Saving pets file
+21:29:08 Saved pets file successfully
+21:29:09 saveConfig: Updated Items
+21:29:09 Saving storage file
+21:29:09 Saved storage file successfully
+21:29:09 saveConfig: Updated Items
+21:29:09 Saving storage file
+21:29:10 Saved storage file successfully
+21:29:13 saveConfig: Updated Items
+21:29:13 Saving storage file
+21:29:13 Saved storage file successfully
+21:29:13 saveConfig: Updated Items
+21:29:13 Saving storage file
+21:29:14 Saved storage file successfully
+21:29:14 saveConfig: Updated Items
+21:29:14 Saving storage file
+21:29:14 Saved storage file successfully
+21:29:14 saveConfig: Updated Items
+21:29:14 Saving storage file
+21:29:15 Saved storage file successfully
+21:29:15 saveConfig: saving-data
+21:29:15 Saving sacks file
+21:29:15 Saved sacks file successfully
+21:29:15 saveConfig: saving-data
+21:29:15 Saving sacks file
+21:29:15 Saved sacks file successfully
+21:29:17 saveConfig: Updated Items
+21:29:17 Saving storage file
+21:29:17 Saved storage file successfully
+21:29:17 saveConfig: Updated Items
+21:29:17 Saving storage file
+21:29:18 Saved storage file successfully
+21:29:19 saveConfig: Updated Items
+21:29:19 Saving storage file
+21:29:19 Saved storage file successfully
+21:29:19 saveConfig: Updated Items
+21:29:19 Saving storage file
+21:29:20 Saved storage file successfully
+21:29:20 saveConfig: Updated Items
+21:29:20 Saving storage file
+21:29:20 Saved storage file successfully
+21:29:20 saveConfig: Updated Items
+21:29:20 Saving storage file
+21:29:21 Saved storage file successfully
+21:29:22 saveConfig: Updated Items
+21:29:22 Saving storage file
+21:29:22 Saved storage file successfully
+21:29:22 saveConfig: Updated Items
+21:29:22 Saving storage file
+21:29:22 Saved storage file successfully
+21:29:23 saveConfig: Updated Items
+21:29:23 Saving storage file
+21:29:23 Saved storage file successfully
+21:29:23 saveConfig: Updated Items
+21:29:23 Saving storage file
+21:29:24 Saved storage file successfully
+21:29:24 saveConfig: Updated Items
+21:29:24 Saving storage file
+21:29:24 Saved storage file successfully
+21:29:24 saveConfig: Updated Items
+21:29:24 Saving storage file
+21:29:25 Saved storage file successfully
+21:29:25 saveConfig: Updated Items
+21:29:25 Saving storage file
+21:29:25 Saved storage file successfully
+21:29:25 saveConfig: Updated Items
+21:29:25 Saving storage file
+21:29:26 Saved storage file successfully
+21:29:26 saveConfig: Updated Items
+21:29:26 Saving storage file
+21:29:26 Saved storage file successfully
+21:29:26 saveConfig: Updated Items
+21:29:26 Saving storage file
+21:29:27 Saved storage file successfully
+21:29:27 saveConfig: auto-save-60s
+21:29:27 Saving config file
+21:29:27 Saved config file successfully
+21:29:27 saveConfig: auto-save-60s
+21:29:27 Saving config file
+21:29:27 Saved config file successfully
+21:29:27 saveConfig: Updated Items
+21:29:27 Saving storage file
+21:29:27 Saved storage file successfully
+21:29:27 saveConfig: Updated Items
+21:29:27 Saving storage file
+21:29:28 Saved storage file successfully
+21:29:28 saveConfig: Updated Items
+21:29:28 Saving storage file
+21:29:28 Saved storage file successfully
+21:29:28 saveConfig: Updated Items
+21:29:28 Saving storage file
+21:29:29 Saved storage file successfully
+21:29:29 saveConfig: Updated Items
+21:29:29 Saving storage file
+21:29:29 Saved storage file successfully
+21:29:29 saveConfig: Updated Items
+21:29:29 Saving storage file
+21:29:30 Saved storage file successfully
+21:29:32 saveConfig: Updated Items
+21:29:32 Saving storage file
+21:29:32 Saved storage file successfully
+21:29:32 saveConfig: Updated Items
+21:29:32 Saving storage file
+21:29:33 Saved storage file successfully
+21:29:33 saveConfig: Updated Items
+21:29:33 Saving storage file
+21:29:33 Saved storage file successfully
+21:29:33 saveConfig: Updated Items
+21:29:33 Saving storage file
+21:29:34 Saved storage file successfully
+21:29:38 saveConfig: Updated Items
+21:29:38 Saving storage file
+21:29:38 Saved storage file successfully
+21:29:38 saveConfig: Updated Items
+21:29:38 Saving storage file
+21:29:39 Saved storage file successfully
+21:29:39 saveConfig: saving-data
+21:29:39 Saving pets file
+21:29:39 Saved pets file successfully
+21:29:39 saveConfig: saving-data
+21:29:39 Saving pets file
+21:29:39 Saved pets file successfully
+21:29:51 saveConfig: Updated Items
+21:29:51 Saving storage file
+21:29:51 Saved storage file successfully
+21:29:51 saveConfig: Updated Items
+21:29:51 Saving storage file
+21:29:52 Saved storage file successfully
+21:29:53 saveConfig: Updated Items
+21:29:53 Saving storage file
+21:29:53 Saved storage file successfully
+21:29:53 saveConfig: Updated Items
+21:29:53 Saving storage file
+21:29:54 Saved storage file successfully
+21:30:27 saveConfig: auto-save-60s
+21:30:27 Saving config file
+21:30:27 Saved config file successfully
+21:30:27 saveConfig: auto-save-60s
+21:30:27 Saving config file
+21:30:27 Saved config file successfully
+21:31:27 saveConfig: auto-save-60s
+21:31:27 Saving config file
+21:31:27 Saved config file successfully
+21:31:27 saveConfig: auto-save-60s
+21:31:27 Saving config file
+21:31:27 Saved config file successfully
+21:31:47 saveConfig: Updated Items
+21:31:47 Saving storage file
+21:31:47 Saved storage file successfully
+21:31:47 saveConfig: Updated Items
+21:31:47 Saving storage file
+21:31:48 Saved storage file successfully
+21:31:55 saveConfig: Updated Items
+21:31:55 Saving storage file
+21:31:55 Saved storage file successfully
+21:31:55 saveConfig: Updated Items
+21:31:55 Saving storage file
+21:31:56 Saved storage file successfully
+21:31:56 saveConfig: Updated Items
+21:31:56 Saving storage file
+21:31:56 Saved storage file successfully
+21:31:56 saveConfig: Updated Items
+21:31:56 Saving storage file
+21:31:57 Saved storage file successfully
+21:32:13 saveConfig: saving-data
+21:32:13 Saving pets file
+21:32:13 Saved pets file successfully
+21:32:13 saveConfig: saving-data
+21:32:13 Saving pets file
+21:32:13 Saved pets file successfully
+21:32:14 saveConfig: Updated Items
+21:32:14 Saving storage file
+21:32:14 Saved storage file successfully
+21:32:14 saveConfig: Updated Items
+21:32:14 Saving storage file
+21:32:15 Saved storage file successfully
+21:32:18 saveConfig: Updated Items
+21:32:18 Saving storage file
+21:32:18 Saved storage file successfully
+21:32:18 saveConfig: Updated Items
+21:32:18 Saving storage file
+21:32:19 Saved storage file successfully
+21:32:20 saveConfig: Updated Items
+21:32:20 Saving storage file
+21:32:20 Saved storage file successfully
+21:32:20 saveConfig: Updated Items
+21:32:20 Saving storage file
+21:32:21 Saved storage file successfully
+21:32:21 saveConfig: Updated Items
+21:32:21 Saving storage file
+21:32:21 Saved storage file successfully
+21:32:21 saveConfig: Updated Items
+21:32:21 Saving storage file
+21:32:22 Saved storage file successfully
+21:32:23 saveConfig: Updated Items
+21:32:23 Saving storage file
+21:32:23 Saved storage file successfully
+21:32:23 saveConfig: Updated Items
+21:32:23 Saving storage file
+21:32:24 Saved storage file successfully
+21:32:27 saveConfig: auto-save-60s
+21:32:27 Saving config file
+21:32:27 Saved config file successfully
+21:32:27 saveConfig: auto-save-60s
+21:32:27 Saving config file
+21:32:27 Saved config file successfully
+21:32:27 saveConfig: Updated Items
+21:32:27 Saving storage file
+21:32:27 Saved storage file successfully
+21:32:27 saveConfig: Updated Items
+21:32:27 Saving storage file
+21:32:28 Saved storage file successfully
+21:32:29 saveConfig: Updated Items
+21:32:29 Saving storage file
+21:32:29 Saved storage file successfully
+21:32:29 saveConfig: Updated Items
+21:32:29 Saving storage file
+21:32:30 Saved storage file successfully
+21:32:30 saveConfig: Updated Items
+21:32:30 Saving storage file
+21:32:30 Saved storage file successfully
+21:32:30 saveConfig: Updated Items
+21:32:30 Saving storage file
+21:32:31 Saved storage file successfully
+21:32:31 saveConfig: Updated Items
+21:32:31 Saving storage file
+21:32:31 Saved storage file successfully
+21:32:31 saveConfig: Updated Items
+21:32:31 Saving storage file
+21:32:32 Saved storage file successfully
+21:32:33 saveConfig: Updated Items
+21:32:33 Saving storage file
+21:32:34 Saved storage file successfully
+21:32:34 saveConfig: Updated Items
+21:32:34 Saving storage file
+21:32:34 Saved storage file successfully
+21:32:44 saveConfig: saving-data
+21:32:44 Saving pets file
+21:32:44 Saved pets file successfully
+21:32:44 saveConfig: saving-data
+21:32:44 Saving pets file
+21:32:44 Saved pets file successfully
+21:33:27 saveConfig: auto-save-60s
+21:33:27 Saving config file
+21:33:27 Saved config file successfully
+21:33:27 saveConfig: auto-save-60s
+21:33:27 Saving config file
+21:33:27 Saved config file successfully
+21:33:50 saveConfig: saving-data
+21:33:50 Saving pets file
+21:33:50 saveConfig: Updated Items
+21:33:50 Saving storage file
+21:33:50 Saved pets file successfully
+21:33:50 saveConfig: saving-data
+21:33:50 Saving pets file
+21:33:50 Saved pets file successfully
+21:33:50 Saved storage file successfully
+21:33:50 saveConfig: Updated Items
+21:33:50 Saving storage file
+21:33:51 Saved storage file successfully
+21:33:52 saveConfig: Updated Items
+21:33:52 Saving storage file
+21:33:52 Saved storage file successfully
+21:33:52 saveConfig: Updated Items
+21:33:52 Saving storage file
+21:33:53 Saved storage file successfully
+21:33:54 saveConfig: Updated Items
+21:33:54 Saving storage file
+21:33:54 Saved storage file successfully
+21:33:54 saveConfig: Updated Items
+21:33:54 Saving storage file
+21:33:55 Saved storage file successfully
+21:33:55 saveConfig: Updated Items
+21:33:55 Saving storage file
+21:33:55 Saved storage file successfully
+21:33:55 saveConfig: Updated Items
+21:33:55 Saving storage file
+21:33:56 Saved storage file successfully
+21:34:10 saveConfig: Updated Items
+21:34:10 Saving storage file
+21:34:11 Saved storage file successfully
+21:34:11 saveConfig: Updated Items
+21:34:11 Saving storage file
+21:34:11 Saved storage file successfully
+21:34:12 saveConfig: Updated Items
+21:34:12 Saving storage file
+21:34:12 Saved storage file successfully
+21:34:12 saveConfig: Updated Items
+21:34:12 Saving storage file
+21:34:13 Saved storage file successfully
+21:34:13 saveConfig: Updated Items
+21:34:13 Saving storage file
+21:34:13 Saved storage file successfully
+21:34:13 saveConfig: Updated Items
+21:34:13 Saving storage file
+21:34:14 Saved storage file successfully
+21:34:21 saveConfig: saving-data
+21:34:21 Saving pets file
+21:34:21 Saved pets file successfully
+21:34:21 saveConfig: saving-data
+21:34:21 Saving pets file
+21:34:21 Saved pets file successfully
+21:34:27 saveConfig: auto-save-60s
+21:34:27 Saving config file
+21:34:27 Saved config file successfully
+21:34:27 saveConfig: auto-save-60s
+21:34:27 Saving config file
+21:34:27 Saved config file successfully
+21:35:27 saveConfig: auto-save-60s
+21:35:27 Saving config file
+21:35:27 Saved config file successfully
+21:35:27 saveConfig: auto-save-60s
+21:35:27 Saving config file
+21:35:27 Saved config file successfully
+21:36:27 saveConfig: auto-save-60s
+21:36:27 Saving config file
+21:36:27 Saved config file successfully
+21:36:27 saveConfig: auto-save-60s
+21:36:27 Saving config file
+21:36:27 Saved config file successfully
+21:36:43 saveConfig: shutdown-hook
+21:36:43 Saving config file

@@ -1,0 +1,17 @@
+filename = 'Krypt-1.0.2+1.21.10-fabric.jar'
+name = 'Krypt'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.10', '1.21.10' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.2'
+
+[download]
+hash = '86d7ecb51ca31aa3f36a1d87dd8ecf4c343320f69722a20165a65dc442721838764d26d2558a0ccb7852e307be7b8f27ebbdd71f65707856acc25818d70182ad'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Orh2YGoo/versions/l3S9pSCI/Krypt-1.0.2%2B1.21.10-fabric.jar'
+
+[update.modrinth]
+mod-id = 'Orh2YGoo'
+version = 'l3S9pSCI'

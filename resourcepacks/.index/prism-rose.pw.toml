@@ -1,0 +1,40 @@
+filename = '!      §fp§drism §8[§f16§dx§8] [1.21].zip'
+name = 'prism - rose'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21',
+    '1.21.1',
+    '1.21.1',
+    '1.21.10',
+    '1.21.10',
+    '1.21.2',
+    '1.21.2',
+    '1.21.3',
+    '1.21.3',
+    '1.21.4',
+    '1.21.4',
+    '1.21.5',
+    '1.21.5',
+    '1.21.6',
+    '1.21.6',
+    '1.21.7',
+    '1.21.7',
+    '1.21.8',
+    '1.21.8',
+    '1.21.9',
+    '1.21.9'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.1'
+
+[download]
+hash = 'b56ca9ad5b5caf43086da226599411b81d7e6ffe54241aa1f0bd595d02e46acb1cb95d9df5f2ac017f309ba5a0546306321d88431e51c5a1b132e5428809ba5e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YdLnIW2i/versions/HmaxwuIW/%21      §fp§drism §8%5B§f16§dx§8%5D %5B1.21%5D.zip'
+
+[update.modrinth]
+mod-id = 'YdLnIW2i'
+version = 'HmaxwuIW'

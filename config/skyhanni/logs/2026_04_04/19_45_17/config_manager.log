@@ -1,0 +1,36 @@
+19:45:17 Trying to load config from config/skyhanni/config.json
+19:45:17 load-config-now
+19:45:17 Loaded config from file
+19:45:17 Trying to load sacks from config/skyhanni/sacks.json
+19:45:17 load-sacks-now
+19:45:17 Loaded sacks from file
+19:45:17 Trying to load friends from config/skyhanni/friends.json
+19:45:17 load-friends-now
+19:45:17 Loaded friends from file
+19:45:17 Trying to load known_features from config/skyhanni/known_features.json
+19:45:17 load-known_features-now
+19:45:17 Loaded known_features from file
+19:45:17 Trying to load jacob_contests from config/skyhanni/jacob_contests.json
+19:45:17 load-jacob_contests-now
+19:45:17 Loaded jacob_contests from file
+19:45:17 Trying to load visual_words from config/skyhanni/visual_words.json
+19:45:17 Setting visual_words to be blank as it did not exist. It will be saved once something is written to it
+19:45:17 Trying to load pets from config/skyhanni/pets.json
+19:45:17 load-pets-now
+19:45:17 Loaded pets from file
+19:45:17 Trying to load storage from config/skyhanni/storage.json
+19:45:17 load-storage-now
+19:45:17 Loaded storage from file
+19:45:17 Trying to load routes from config/skyhanni/routes.json
+19:45:17 load-routes-now
+19:45:17 Loaded routes from file
+19:45:17 Trying to load custom_todos from config/skyhanni/custom_todos.json
+19:45:17 Setting custom_todos to be blank as it did not exist. It will be saved once something is written to it
+19:46:17 saveConfig: auto-save-60s
+19:46:17 Saving config file
+19:46:17 Saved config file successfully
+19:46:17 saveConfig: auto-save-60s
+19:46:17 Saving config file
+19:46:17 Saved config file successfully
+19:46:44 saveConfig: shutdown-hook
+19:46:44 Saving config file

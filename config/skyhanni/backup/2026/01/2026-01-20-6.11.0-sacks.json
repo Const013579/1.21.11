@@ -1,0 +1,147 @@
+{
+  "players": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "profiles": {
+        "coconut": {
+          "sackContents": {
+            "ENCHANTED_CACTUS": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_CACTUS_GREEN": {
+              "amount": 613,
+              "lastChange": 196,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_SUGAR": {
+              "amount": 40,
+              "lastChange": 40,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_SUGAR_CANE": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "MISSING_ITEM": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "BOX_OF_SEEDS": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_BROWN_MUSHROOM": {
+              "amount": 50,
+              "lastChange": 50,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_WHEAT": {
+              "amount": 109,
+              "lastChange": 73,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_WILD_ROSE": {
+              "amount": 1822,
+              "lastChange": 496,
+              "status": "OUTDATED"
+            },
+            "CHEESE_FUEL": {
+              "amount": 4,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_MELON": {
+              "amount": 496,
+              "lastChange": 248,
+              "status": "OUTDATED"
+            },
+            "JELLY": {
+              "amount": 5,
+              "lastChange": 3,
+              "status": "OUTDATED"
+            },
+            "COMPOST": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_COCOA": {
+              "amount": 296,
+              "lastChange": 148,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_PUMPKIN": {
+              "amount": 472,
+              "lastChange": 150,
+              "status": "OUTDATED"
+            },
+            "DEAD_PLANT": {
+              "amount": 9,
+              "lastChange": 9,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_GOLDEN_CARROT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "DUNG": {
+              "amount": 3,
+              "lastChange": 2,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_POTATO": {
+              "amount": 249,
+              "lastChange": 249,
+              "status": "OUTDATED"
+            },
+            "HONEY_JAR": {
+              "amount": 2,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "PLANT_MATTER": {
+              "amount": 3,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_BAKED_POTATO": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "BIOFUEL": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "JACK_O_LANTERN": {
+              "amount": 6080,
+              "lastChange": -512,
+              "status": "OUTDATED"
+            },
+            "GOLDEN_CARROT": {
+              "amount": 12288,
+              "lastChange": -1024,
+              "status": "OUTDATED"
+            },
+            "COMPACTED_SUNFLOWER": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_SUNFLOWER": {
+              "amount": 99,
+              "lastChange": 99,
+              "status": "OUTDATED"
+            }
+          }
+        }
+      }
+    }
+  }
+}

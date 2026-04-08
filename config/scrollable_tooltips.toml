@@ -1,0 +1,10 @@
+
+[general]
+
+	[general.general]
+		master_toggle = true
+		vertical_scrolling = false
+		start_at_the_top_of_tooltips = false
+		tooltip_zooming = false
+		horizontal_scrolling = true
+

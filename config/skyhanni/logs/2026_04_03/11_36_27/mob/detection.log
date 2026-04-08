@@ -1,0 +1,60 @@
+11:38:09 `Dinnerbone`177 missed {
+ is already Found: false).
+ Position: LorenzVec(x=197.5, y=17.623779296875, z=-487.5)
+ DistanceC: 21.707926642479833
+Relative Position: LorenzVec(x=21.707926642479833, y=-17.493738204015038, z=-16.931319348555746)
+ }
+11:38:10 `Dinnerbone`45131 missed {
+ is already Found: false).
+ Position: LorenzVec(x=176.439208984375, y=27.0, z=-473.291748046875)
+ DistanceC: 1.9571720331242375
+Relative Position: LorenzVec(x=1.9571720331242375, y=0.5784000015258783, z=1.2426968863252341)
+ }
+11:38:14 `Dinnerbone`176 missed {
+ is already Found: false).
+ Position: LorenzVec(x=175.5, y=29.0, z=-501.5)
+ DistanceC: 19.038357404137145
+Relative Position: LorenzVec(x=-19.038357404137145, y=5.146270334727685, z=-0.7891696418447509)
+ }
+11:38:15 `Dinnerbone`172 missed {
+ is already Found: false).
+ Position: LorenzVec(x=197.5, y=18.30000001192093, z=-492.5)
+ DistanceC: 8.367444220711775
+Relative Position: LorenzVec(x=0.18472671292329323, y=4.300000011920929, z=8.367444220711775)
+ }
+11:38:56 `zp09g3p3gj`90955 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-17.0, y=73.49375, z=-36.625)
+ DistanceC: 21.278684971421537
+Relative Position: LorenzVec(x=-21.12319820232736, y=1.4937500000000057, z=-21.278684971421537)
+ }
+11:47:31 `5ol3699k45`10127 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-25.5, y=71.0, z=-12.5)
+ DistanceC: 19.602291553519127
+Relative Position: LorenzVec(x=-19.602291553519127, y=-2.0, z=18.984105620864085)
+ }
+11:49:34 `yjg861a37t`10142 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-17.0, y=73.49375, z=-36.625)
+ DistanceC: 20.733746162214736
+Relative Position: LorenzVec(x=-20.733746162214736, y=1.4937500000000057, z=-19.767470942612146)
+ }
+11:51:20 `yjg861a37t`10142 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-17.0, y=73.49375, z=-36.625)
+ DistanceC: 22.979028118033423
+Relative Position: LorenzVec(x=-11.17336989827337, y=1.4937500000000057, z=-22.979028118033423)
+ }
+12:07:22 `yjg861a37t`10142 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-17.0, y=73.49375, z=-36.625)
+ DistanceC: 22.79947501678525
+Relative Position: LorenzVec(x=-22.79947501678525, y=1.4937500000000057, z=-21.732306974836842)
+ }
+12:13:14 `Butcher`14040 missed {
+ is already Found: false).
+ Position: LorenzVec(x=5.5, y=72.0, z=-16.5)
+ DistanceC: 10.918391245491893
+Relative Position: LorenzVec(x=-9.97541425654782, y=-24.0, z=10.918391245491893)
+ }

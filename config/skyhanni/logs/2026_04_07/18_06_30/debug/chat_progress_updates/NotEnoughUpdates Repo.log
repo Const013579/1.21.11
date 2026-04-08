@@ -1,0 +1,14 @@
+18:06:31 NotEnoughUpdates Repo auto loading on init
+18:06:31 fetchAndUnpackRepo
+18:06:31 reloadRepository
+18:06:31 extraReloadCoroutineWork
+18:06:31 reloadItemsFromRepo
+18:06:31 clearing caches and maps
+18:06:31 loadItemMap
+18:06:31 synchronized itemMap
+18:06:31 putAll tempItemMap
+18:06:31 posting events: NeuRepositoryReloadEvent
+18:06:32 post done
+18:06:32 transitionAfterReload
+18:06:32 transitionAfterReload done
+18:06:32 done reloading neu repo

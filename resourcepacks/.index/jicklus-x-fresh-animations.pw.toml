@@ -1,0 +1,17 @@
+filename = 'Jicklus x Fresh Animations.zip'
+name = 'Jicklus x Fresh animations'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.3', '1.21.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2'
+
+[download]
+hash = 'a27f719e056c161ecf90b60d020ae2e1a3db48b1b907e2941b4effe4b5c5bffa24de5c9542c51c627c3d5ad6c4e5816865556202ef54873de9fbedd7e5bce491'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fRQkAOEF/versions/Kjlfh3cv/Jicklus x Fresh Animations.zip'
+
+[update.modrinth]
+mod-id = 'fRQkAOEF'
+version = 'Kjlfh3cv'

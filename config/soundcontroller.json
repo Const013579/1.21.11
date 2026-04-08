@@ -1,0 +1,70 @@
+{
+  "version": 4,
+  "subtitlesEnabled": false,
+  "sounds": [
+    {
+      "soundId": "minecraft:block.slime_block.break",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:block.slime_block.fall",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:block.slime_block.hit",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:block.slime_block.place",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:block.slime_block.step",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.lightning_bolt.thunder",
+      "volume": 0.01
+    },
+    {
+      "soundId": "minecraft:entity.parrot.imitate.slime",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.attack",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.death",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.death_small",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.hurt",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.hurt_small",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.jump",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.jump_small",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.squish",
+      "volume": 0.0
+    },
+    {
+      "soundId": "minecraft:entity.slime.squish_small",
+      "volume": 0.0
+    }
+  ]
+}

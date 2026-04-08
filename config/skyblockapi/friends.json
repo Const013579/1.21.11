@@ -1,0 +1,1099 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "friends": [
+        {
+          "name": "15h",
+          "uuid": "5e22209b-e586-4a08-8761-aa6bde56a090",
+          "bestFriend": true
+        },
+        {
+          "name": "_Corvex",
+          "uuid": "b73bc205-2d56-4c37-9a07-55bb7f77179d",
+          "bestFriend": true
+        },
+        {
+          "name": "Derailious",
+          "uuid": "74f1dc53-15cd-4fd7-a77f-d0375a557cf5",
+          "bestFriend": true
+        },
+        {
+          "name": "Ealman",
+          "uuid": "04cd3f24-0c7f-4200-9b33-98fba995c3a6",
+          "bestFriend": true
+        },
+        {
+          "name": "Toadstar0",
+          "uuid": "da95fea2-b712-4a62-bd61-554f6f7a22cf",
+          "bestFriend": true
+        },
+        {
+          "name": "acegaming20",
+          "uuid": "7d8bda1e-28f1-451d-bc8f-d7f85f956379",
+          "bestFriend": false
+        },
+        {
+          "name": "AngoPat",
+          "uuid": "08d526fe-73d3-4d95-9559-fe3a275c7645",
+          "bestFriend": false
+        },
+        {
+          "name": "arithemonkey",
+          "uuid": "858ee9a1-ba6f-4ef9-a512-fd0eb63d0663",
+          "bestFriend": false
+        },
+        {
+          "name": "Ben_MC",
+          "uuid": "b2cb2dcc-507f-416a-804b-23f592d151e0",
+          "bestFriend": false
+        },
+        {
+          "name": "boofyOOF",
+          "uuid": "1cb36e3f-0b07-42ea-8abe-396a70d234a4",
+          "bestFriend": false
+        },
+        {
+          "name": "Catb0yAJ",
+          "uuid": "0adea41c-66b3-4353-a2a7-b2f6ce78c372",
+          "bestFriend": false
+        },
+        {
+          "name": "citwus",
+          "uuid": "f3477374-6fba-4449-9c63-203c2fa843fa",
+          "bestFriend": false
+        },
+        {
+          "name": "Dawjaw",
+          "uuid": "bf8da47e-9e01-4042-ac6d-5f0a4ca5cd3d",
+          "bestFriend": false
+        },
+        {
+          "name": "demonhunter990",
+          "uuid": "ae0cb3dd-55a9-429d-a65a-5ff863c42d98",
+          "bestFriend": false
+        },
+        {
+          "name": "DexterLive",
+          "uuid": "6f5d87ef-ecf2-4d68-93b9-895644ec1f4d",
+          "bestFriend": false
+        },
+        {
+          "name": "DoorPat",
+          "uuid": "30d92426-86a9-4f84-86b1-da07ccce594e",
+          "bestFriend": false
+        },
+        {
+          "name": "Japieh",
+          "uuid": "2e8569c8-363b-4ec9-bb53-d20d143b3348",
+          "bestFriend": true
+        },
+        {
+          "name": "t0m1893",
+          "uuid": "694e9c79-68d7-4c61-88d4-b490bb055092",
+          "bestFriend": true
+        },
+        {
+          "name": "AlexxOffi",
+          "uuid": "ff507b67-0e97-4b1a-b317-21a7cfbf9055",
+          "bestFriend": false
+        },
+        {
+          "name": "BOBSTEVE21",
+          "uuid": "05219f7d-b407-4358-9439-fcb871e1c7f9",
+          "bestFriend": false
+        },
+        {
+          "name": "DefconHacker",
+          "uuid": "fef9fa99-245b-488e-aa44-b039021c143b",
+          "bestFriend": false
+        },
+        {
+          "name": "DungeonHub",
+          "uuid": "6c6dcfa6-2e85-47b0-8b07-33fd436127ab",
+          "bestFriend": false
+        },
+        {
+          "name": "J3nda_",
+          "uuid": "d73ef7a2-e174-42ac-939a-a8a845646df9",
+          "bestFriend": false
+        },
+        {
+          "name": "JollyAndrew",
+          "uuid": "30255557-d21d-4a80-b3f4-cfc0e96d2b41",
+          "bestFriend": false
+        },
+        {
+          "name": "JPMB2017",
+          "uuid": "f6e69223-6cfb-4f0c-9139-7bd19e513bef",
+          "bestFriend": false
+        },
+        {
+          "name": "JstJxel",
+          "uuid": "34c4653e-b82c-4c17-8b1f-740ab0697fe5",
+          "bestFriend": false
+        },
+        {
+          "name": "Kryxcxre",
+          "uuid": "06d74e8e-8027-4d90-9ad9-b7f0f8cb2979",
+          "bestFriend": false
+        },
+        {
+          "name": "MashClash",
+          "uuid": "fa3aa10b-a2fd-461a-8c5e-64ab5340461c",
+          "bestFriend": false
+        },
+        {
+          "name": "Rumbler_",
+          "uuid": "f4cf9dd5-e740-4eb8-9faa-14b7db49876c",
+          "bestFriend": false
+        },
+        {
+          "name": "Ryflyy",
+          "uuid": "3e1d9375-e507-4969-8fb8-192f10eb07e8",
+          "bestFriend": false
+        },
+        {
+          "name": "SweetBootiee",
+          "uuid": "13e82389-1b29-408f-8b8e-a3272001a4e6",
+          "bestFriend": false
+        },
+        {
+          "name": "Teddyness",
+          "uuid": "bd71e69d-2538-48ef-bff6-4720a59b7766",
+          "bestFriend": false
+        },
+        {
+          "name": "TheCrowsmad",
+          "uuid": "5cd8a36b-63f4-49ef-ab08-a37aa0683e68",
+          "bestFriend": false
+        },
+        {
+          "name": "tiltedhoney",
+          "uuid": "debb9e1f-6dcb-4f5b-83c2-91fd5388bb56",
+          "bestFriend": false
+        },
+        {
+          "name": "Vyrkz",
+          "uuid": "9386019f-23c6-4501-a099-0338db365c07",
+          "bestFriend": false
+        },
+        {
+          "name": "Worthiy",
+          "uuid": "d0773570-9ab6-4836-93b5-bd1e5cd8a26f",
+          "bestFriend": false
+        },
+        {
+          "name": "Yesterday",
+          "uuid": "e14b92fd-e4ad-4cfd-a08a-8360ca78d4ac",
+          "bestFriend": false
+        },
+        {
+          "name": "Breefing",
+          "uuid": "6d2564e8-0798-417c-877f-799e9727e2bd",
+          "bestFriend": true
+        },
+        {
+          "name": "56ms",
+          "uuid": "1277d71f-3380-46e2-98d9-0c9fe4055f00",
+          "bestFriend": false
+        },
+        {
+          "name": "Yadi",
+          "uuid": "14eed4b9-62ef-42e0-b563-60ca5c86c7c0",
+          "bestFriend": true
+        },
+        {
+          "name": "LegendaryVirus",
+          "uuid": "8a7ce3df-6a4b-4bef-ad4e-42028efe19cc",
+          "bestFriend": false
+        },
+        {
+          "name": "HsFearless",
+          "uuid": "d5654604-9c92-4d6b-b8f8-da7c3e7d4b1a",
+          "bestFriend": true
+        },
+        {
+          "name": "im_a_squid_kid",
+          "uuid": "ee590354-ace0-46b5-acf7-b03ae69cd8e6",
+          "bestFriend": true
+        },
+        {
+          "name": "Polar87",
+          "uuid": "ad3ad00c-cdc9-4c49-bd21-fc83870fae8c",
+          "bestFriend": true
+        },
+        {
+          "name": "purplest",
+          "uuid": "3028e941-3ecc-4d2b-afed-bbdadc8aaa75",
+          "bestFriend": true
+        },
+        {
+          "name": "Refraction",
+          "uuid": "28667672-0390-4498-9b00-19b14a2c34d6",
+          "bestFriend": true
+        },
+        {
+          "name": "Remittal",
+          "uuid": "302f1186-edfd-4910-a9c9-720f0690b111",
+          "bestFriend": true
+        },
+        {
+          "name": "scotteh",
+          "uuid": "60fa1bd7-54ed-4a86-aead-7409023e805e",
+          "bestFriend": true
+        },
+        {
+          "name": "thirtyvirus",
+          "uuid": "c3b94027-47b1-433d-8b20-cd54c7da3f5d",
+          "bestFriend": true
+        },
+        {
+          "name": "V1dd",
+          "uuid": "7975915f-d0a4-4550-aea9-85b9a2f0e428",
+          "bestFriend": true
+        },
+        {
+          "name": "yarns",
+          "uuid": "1ffd9a9b-449a-44a4-9741-0bcfc0b2f11c",
+          "bestFriend": true
+        },
+        {
+          "name": "ZachPlaysAN",
+          "uuid": "27a9fd8d-cd8b-4bec-a375-3c2e318f44f1",
+          "bestFriend": true
+        },
+        {
+          "name": "Zenergy1",
+          "uuid": "e73083ed-bb0e-4c7f-83f8-74c189b1ef66",
+          "bestFriend": true
+        },
+        {
+          "name": "2Fame4Cwbw",
+          "uuid": "0f0ed19f-84e0-465c-8b80-62a381ebe9ac",
+          "bestFriend": false
+        },
+        {
+          "name": "2maz5",
+          "uuid": "f6a74ee4-58bf-4a10-a0c9-964edea4e78c",
+          "bestFriend": false
+        },
+        {
+          "name": "2nfg",
+          "uuid": "c51bb9aa-2037-40f7-b1b6-979499cdbd7e",
+          "bestFriend": false
+        },
+        {
+          "name": "50mMidas",
+          "uuid": "74748943-8f0a-4faa-b559-1405749a78f0",
+          "bestFriend": false
+        },
+        {
+          "name": "AciDicBliTzz",
+          "uuid": "df53a74e-9635-4987-98d1-24ce0a8f34a4",
+          "bestFriend": false
+        },
+        {
+          "name": "AgroMC",
+          "uuid": "afb1ed75-8b3c-4bd5-8a8d-a1c4b54a7ef7",
+          "bestFriend": false
+        },
+        {
+          "name": "Autnum",
+          "uuid": "339804fb-5008-4949-b67f-4bb3cac3e617",
+          "bestFriend": false
+        },
+        {
+          "name": "averagesweat",
+          "uuid": "c1b749d9-1757-433c-9070-6338db7172db",
+          "bestFriend": false
+        },
+        {
+          "name": "AyAyeRON",
+          "uuid": "f7b1f6af-38fd-418d-bc52-5d9e0e10c9b4",
+          "bestFriend": false
+        },
+        {
+          "name": "Bacowl",
+          "uuid": "53e997a5-0151-427b-9484-4376797e8704",
+          "bestFriend": false
+        },
+        {
+          "name": "BaldGuyAce",
+          "uuid": "9cbb73de-5486-4360-8c05-d9e1c7d49c83",
+          "bestFriend": false
+        },
+        {
+          "name": "BCrule",
+          "uuid": "629b648f-fe53-47b2-8520-faa46dda9924",
+          "bestFriend": false
+        },
+        {
+          "name": "BenMascott",
+          "uuid": "0c36fd70-1605-483e-ad75-c6bdb38de434",
+          "bestFriend": false
+        },
+        {
+          "name": "BennettArthur",
+          "uuid": "2e91a0b5-5e6c-4cc1-a764-225751a88c4e",
+          "bestFriend": false
+        },
+        {
+          "name": "Bescape",
+          "uuid": "fbc71d76-6220-43d9-ab86-203274986fa5",
+          "bestFriend": false
+        },
+        {
+          "name": "BigHero6",
+          "uuid": "b1d027c1-e8b3-4617-8b68-2b410a2a399b",
+          "bestFriend": false
+        },
+        {
+          "name": "billclinton420",
+          "uuid": "4d426074-7452-427f-b8f5-86432c2b88d6",
+          "bestFriend": false
+        },
+        {
+          "name": "Bobbyfan2",
+          "uuid": "28e28d9b-506b-4c3e-b5ab-712185acb99b",
+          "bestFriend": false
+        },
+        {
+          "name": "BOM8",
+          "uuid": "9de2d834-295a-4397-92d2-5241bd4d9744",
+          "bestFriend": false
+        },
+        {
+          "name": "bowoLitten",
+          "uuid": "b6b83380-90e8-4810-9009-6e528112fb8c",
+          "bestFriend": false
+        },
+        {
+          "name": "BrandonCrafterMC",
+          "uuid": "db03ceff-87ad-4909-baba-bc0e2622aaf8",
+          "bestFriend": false
+        },
+        {
+          "name": "cchloe",
+          "uuid": "3bf83cb1-8729-45a0-86e4-c7c2d3a448da",
+          "bestFriend": false
+        },
+        {
+          "name": "Celestial_Milk",
+          "uuid": "9ae329a1-763a-4cf3-8580-70c24ce09a72",
+          "bestFriend": false
+        },
+        {
+          "name": "CookieNoRookie",
+          "uuid": "41e97d6e-8e23-40ac-9829-00fd44977286",
+          "bestFriend": false
+        },
+        {
+          "name": "criticaa",
+          "uuid": "c766e305-adca-4a55-b3ca-4277b0e47e03",
+          "bestFriend": false
+        },
+        {
+          "name": "Crxmsxn",
+          "uuid": "d6ec5310-e2a1-4ef4-a4e1-7bebf9e7b4dd",
+          "bestFriend": false
+        },
+        {
+          "name": "Dctr",
+          "uuid": "0593eb67-57a2-41d2-afde-4517e00a35b5",
+          "bestFriend": false
+        },
+        {
+          "name": "deotime",
+          "uuid": "ce37d915-5d6a-4c64-8ad7-09644efb142c",
+          "bestFriend": false
+        },
+        {
+          "name": "diceyy_",
+          "uuid": "6b87ebb8-4508-4235-860c-3f380482d1cb",
+          "bestFriend": false
+        },
+        {
+          "name": "ducttapedigger",
+          "uuid": "9eaa3b5d-82d2-4928-9a86-7677e6b3d37c",
+          "bestFriend": false
+        },
+        {
+          "name": "Dungeon",
+          "uuid": "8ec7a409-81a2-47fe-b042-1346c1c9d344",
+          "bestFriend": false
+        },
+        {
+          "name": "egom",
+          "uuid": "e28d77c4-bfc7-45a3-aea7-41de9d56bb78",
+          "bestFriend": false
+        },
+        {
+          "name": "EH_ST",
+          "uuid": "eafb7ba4-2f5d-4764-9f04-ec0c36417e65",
+          "bestFriend": false
+        },
+        {
+          "name": "Ephemera",
+          "uuid": "15061a25-d9df-460e-99c5-911b3ceb6356",
+          "bestFriend": false
+        },
+        {
+          "name": "f1nn1893",
+          "uuid": "40c6e1b9-2329-4e7d-a28c-ef70396a1532",
+          "bestFriend": false
+        },
+        {
+          "name": "ffnn2",
+          "uuid": "975aa8db-64df-4884-8d58-1ebff8b7faed",
+          "bestFriend": false
+        },
+        {
+          "name": "FingaMan",
+          "uuid": "c558970d-ca73-43a7-9083-825bacfa65c7",
+          "bestFriend": false
+        },
+        {
+          "name": "fix_stranded",
+          "uuid": "67ea65a0-1c2f-4697-be4f-ae003fe7511a",
+          "bestFriend": false
+        },
+        {
+          "name": "FizFez",
+          "uuid": "64edd453-088d-4cc0-8ef6-143b1b41da98",
+          "bestFriend": false
+        },
+        {
+          "name": "Flar3zy",
+          "uuid": "58ad8136-af45-4443-97fc-6c8f51a17288",
+          "bestFriend": false
+        },
+        {
+          "name": "Flip_Flop_11",
+          "uuid": "531051ff-6d78-4734-bd65-a1dde4b59111",
+          "bestFriend": false
+        },
+        {
+          "name": "Furball",
+          "uuid": "c94e85ed-908c-46df-81ce-7856f159f0bc",
+          "bestFriend": false
+        },
+        {
+          "name": "Future77",
+          "uuid": "bbcbb9f6-7821-47ba-83cd-fab865df41b5",
+          "bestFriend": false
+        },
+        {
+          "name": "GalGadonut",
+          "uuid": "2c866868-f852-4e25-ae4f-bdb941642bd6",
+          "bestFriend": false
+        },
+        {
+          "name": "GayFor",
+          "uuid": "22369eb9-6fc1-4078-b229-1e46b08f917e",
+          "bestFriend": false
+        },
+        {
+          "name": "GoldGoodies",
+          "uuid": "7358be92-c777-4be8-aa2d-5f792adc94a4",
+          "bestFriend": false
+        },
+        {
+          "name": "GucciGangMans",
+          "uuid": "5bfd5729-a751-45a2-82ab-d9393b1bae3c",
+          "bestFriend": false
+        },
+        {
+          "name": "hael8",
+          "uuid": "452d1548-84a7-4241-b622-6c2532e71a3c",
+          "bestFriend": false
+        },
+        {
+          "name": "holy_frick",
+          "uuid": "29baf21e-a788-440d-a3f1-32b0a1ab01c3",
+          "bestFriend": false
+        },
+        {
+          "name": "Hyflyy",
+          "uuid": "864f1e5e-773c-4dd1-99a7-d7870744f809",
+          "bestFriend": false
+        },
+        {
+          "name": "HypixelsNon",
+          "uuid": "3b2acb89-76a0-4fdf-b929-fbcff7e1a6a3",
+          "bestFriend": false
+        },
+        {
+          "name": "Hyptonic",
+          "uuid": "cf4dba24-e47e-43ea-a4f3-890318ee1e18",
+          "bestFriend": false
+        },
+        {
+          "name": "iceblades11",
+          "uuid": "eeed626f-8e03-4496-9920-1d5fe00965f5",
+          "bestFriend": false
+        },
+        {
+          "name": "IgnyteQT",
+          "uuid": "1820d262-2eb2-4983-a316-4832d2a1a897",
+          "bestFriend": false
+        },
+        {
+          "name": "IGoByLotsOfNames",
+          "uuid": "e1e6d7cf-61d7-4093-9a89-7461699c24f7",
+          "bestFriend": false
+        },
+        {
+          "name": "ilikedungeons",
+          "uuid": "dc4de0f3-3789-43bf-9d61-5895a5730f1b",
+          "bestFriend": false
+        },
+        {
+          "name": "Infuriation",
+          "uuid": "079e3684-dd59-40d6-bfce-ce8895b1aa39",
+          "bestFriend": false
+        },
+        {
+          "name": "InHumanly",
+          "uuid": "18aa849a-57b9-4eba-a24a-28bb6242bbc1",
+          "bestFriend": false
+        },
+        {
+          "name": "InTheMeantime",
+          "uuid": "fc2adb5b-74fa-4924-89f8-93b16b723207",
+          "bestFriend": false
+        },
+        {
+          "name": "ItsFiizy",
+          "uuid": "36116a69-fed4-4593-b7f0-d0a05c67eb2f",
+          "bestFriend": false
+        },
+        {
+          "name": "IWasChosen",
+          "uuid": "6ca5c9da-fc57-4e99-884c-3f3dafbca16e",
+          "bestFriend": false
+        },
+        {
+          "name": "Jeff",
+          "uuid": "1ccef50b-f6ae-4542-b1a9-d434384a5b25",
+          "bestFriend": false
+        },
+        {
+          "name": "JoeBeppo",
+          "uuid": "23b91a9a-4f21-420b-9566-2dace2594347",
+          "bestFriend": false
+        },
+        {
+          "name": "JoeyLmao_",
+          "uuid": "e37e84d1-5497-4265-9422-49c20f601538",
+          "bestFriend": false
+        },
+        {
+          "name": "Jules",
+          "uuid": "cbfef1f1-fe9b-4b85-aef1-8fdf5f8e7f10",
+          "bestFriend": false
+        },
+        {
+          "name": "JustVurb",
+          "uuid": "03d1debb-b448-4e03-b810-587fa9a1c914",
+          "bestFriend": false
+        },
+        {
+          "name": "K_Triplet",
+          "uuid": "deb1e911-8f9d-4e9b-953d-b97aeeee5fd9",
+          "bestFriend": false
+        },
+        {
+          "name": "Kimberlyqt",
+          "uuid": "afbe233b-a6b3-4a3d-88bc-2dbf157a6cf3",
+          "bestFriend": false
+        },
+        {
+          "name": "koms",
+          "uuid": "43396a85-564e-4ced-a813-1d4718ff9a49",
+          "bestFriend": false
+        },
+        {
+          "name": "Leocthl",
+          "uuid": "7dcdc9ee-26af-4574-ad06-23e272a88515",
+          "bestFriend": false
+        },
+        {
+          "name": "looshy",
+          "uuid": "badd9afa-deda-4f21-aecb-e3cc3179b5e2",
+          "bestFriend": false
+        },
+        {
+          "name": "Loratix",
+          "uuid": "8205401d-21bb-4ed4-a890-a3f88d17cc2f",
+          "bestFriend": false
+        },
+        {
+          "name": "LoubiOP",
+          "uuid": "f6b90627-b369-4e37-a0e0-555ba9ce762f",
+          "bestFriend": false
+        },
+        {
+          "name": "MarkeyBuilder",
+          "uuid": "4436ab43-9ff4-4d98-aaba-169fc4993eea",
+          "bestFriend": false
+        },
+        {
+          "name": "Mekzz",
+          "uuid": "e764154e-002f-436b-95b7-ae328a5321e2",
+          "bestFriend": false
+        },
+        {
+          "name": "MenacingBanana",
+          "uuid": "0c0b857f-4159-4324-8f77-2164bf76795c",
+          "bestFriend": false
+        },
+        {
+          "name": "Minikloon",
+          "uuid": "20934ef9-488c-4651-80a7-8f861586b4cf",
+          "bestFriend": false
+        },
+        {
+          "name": "modcraft",
+          "uuid": "fa00a32e-a928-49ea-8b54-f6e629000f73",
+          "bestFriend": false
+        },
+        {
+          "name": "Molten66",
+          "uuid": "f0ab5dcc-df69-4cf6-a985-ac29112f6c1a",
+          "bestFriend": false
+        },
+        {
+          "name": "Mopeyy",
+          "uuid": "4570c9e8-0050-4652-95ca-2223d94cd75a",
+          "bestFriend": false
+        },
+        {
+          "name": "Mouse_Odious",
+          "uuid": "ff2fd0f3-326e-43f4-bebc-abcfc2d99317",
+          "bestFriend": false
+        },
+        {
+          "name": "MrIcyTea",
+          "uuid": "bf8e1e70-fd6b-41e1-ae2d-13162f0769e0",
+          "bestFriend": false
+        },
+        {
+          "name": "MrToxxic",
+          "uuid": "e096870e-e5a2-4486-a885-7be8a804b078",
+          "bestFriend": false
+        },
+        {
+          "name": "NirBehar",
+          "uuid": "9192d5b4-fcb6-490c-9c79-f9204fefbb56",
+          "bestFriend": false
+        },
+        {
+          "name": "noopyLea",
+          "uuid": "a7b299d6-1346-4e48-b485-8b563b1d022f",
+          "bestFriend": false
+        },
+        {
+          "name": "Nullzee",
+          "uuid": "baa6c0a7-c349-4f7d-9257-c92dd886b890",
+          "bestFriend": false
+        },
+        {
+          "name": "Oblivion239",
+          "uuid": "16d058ce-28b7-4edb-8ad4-2c7337931a26",
+          "bestFriend": false
+        },
+        {
+          "name": "OofPhillip",
+          "uuid": "5af13b03-5e0c-41c8-bf06-9cc7c95983a2",
+          "bestFriend": false
+        },
+        {
+          "name": "oomfiezerex",
+          "uuid": "7543a91c-c8e4-4a66-b40f-4c827d791e22",
+          "bestFriend": false
+        },
+        {
+          "name": "Palikka",
+          "uuid": "4ce231a7-9af8-473f-af1d-ab7ecf4de2ad",
+          "bestFriend": false
+        },
+        {
+          "name": "Pigicial",
+          "uuid": "ae6193ab-494a-4719-b6e7-d50392c8f012",
+          "bestFriend": false
+        },
+        {
+          "name": "pluhnet",
+          "uuid": "bf204d0c-7d83-48db-ad3a-5ca5baefce8f",
+          "bestFriend": false
+        },
+        {
+          "name": "Ponther",
+          "uuid": "3624ad40-a054-43f7-8df6-cfe836e57b63",
+          "bestFriend": false
+        },
+        {
+          "name": "PortalHub",
+          "uuid": "fa4b70bc-19fa-43e2-8a3c-0b1327c272fb",
+          "bestFriend": false
+        },
+        {
+          "name": "Presnt",
+          "uuid": "58d30e7c-ab46-482d-be36-e5339b6a5ad1",
+          "bestFriend": false
+        },
+        {
+          "name": "R3Xu",
+          "uuid": "10805e7c-dac6-4431-ac7f-608f302b8642",
+          "bestFriend": false
+        },
+        {
+          "name": "RageTrain",
+          "uuid": "f6ef95fa-913b-400b-bb76-71aba0fd1aed",
+          "bestFriend": false
+        },
+        {
+          "name": "Rilly",
+          "uuid": "1f682fc9-cca5-4c4c-869c-786b137380c1",
+          "bestFriend": false
+        },
+        {
+          "name": "Sarite",
+          "uuid": "c7552d9a-e983-4970-b610-988b681ce721",
+          "bestFriend": false
+        },
+        {
+          "name": "SimpleOrigin",
+          "uuid": "7750c0bf-b6e4-48ed-bc15-d0bad31a7a21",
+          "bestFriend": false
+        },
+        {
+          "name": "SirMax04",
+          "uuid": "958130c5-d712-4a3d-bf86-397c14c392a0",
+          "bestFriend": false
+        },
+        {
+          "name": "Skeppy",
+          "uuid": "8e176c5a-c26d-4c14-8efe-77b598b8b3ea",
+          "bestFriend": false
+        },
+        {
+          "name": "SnapDoomy",
+          "uuid": "6ed0cc45-8b4d-47b8-b1dc-433ebc93702b",
+          "bestFriend": false
+        },
+        {
+          "name": "SpamFam",
+          "uuid": "46e4937b-05b9-409d-9665-21a7070d97f7",
+          "bestFriend": false
+        },
+        {
+          "name": "SquidyCakes",
+          "uuid": "01d3683a-56a6-4b55-8138-5c5dc0a84be6",
+          "bestFriend": false
+        },
+        {
+          "name": "Stuffy",
+          "uuid": "2cfc8db5-71ed-4eb3-aacd-53b8abff5ee2",
+          "bestFriend": false
+        },
+        {
+          "name": "SUPERPINKCAR",
+          "uuid": "264c9fd7-aa27-4815-a76b-3f5306ff6a49",
+          "bestFriend": false
+        },
+        {
+          "name": "tayber",
+          "uuid": "446dea47-2dd0-494b-8926-0421b9981d15",
+          "bestFriend": false
+        },
+        {
+          "name": "thearmyants",
+          "uuid": "70d2d5d1-3af0-40cf-8f42-f7b579d262d1",
+          "bestFriend": false
+        },
+        {
+          "name": "TheDragonhanx",
+          "uuid": "369b6474-caa6-4f8a-a970-49771a10ddab",
+          "bestFriend": false
+        },
+        {
+          "name": "Tortilllo",
+          "uuid": "0496881a-5b33-4300-b53c-5c1b5a4f504d",
+          "bestFriend": false
+        },
+        {
+          "name": "Totoki",
+          "uuid": "291fae7c-2b3a-4a67-bfbf-1eebcf6682aa",
+          "bestFriend": false
+        },
+        {
+          "name": "Tyecar",
+          "uuid": "de756d01-e391-4ed2-88c1-9be93cd22f8f",
+          "bestFriend": false
+        },
+        {
+          "name": "Tyja",
+          "uuid": "4a8297f3-6fff-43f9-ac31-dca239003efb",
+          "bestFriend": false
+        },
+        {
+          "name": "tylerwith4rs",
+          "uuid": "669072cc-d080-4493-ac06-1bf4cf20d5a8",
+          "bestFriend": false
+        },
+        {
+          "name": "Under",
+          "uuid": "f9ffac8e-9b20-4523-93d6-77bc3dada7f0",
+          "bestFriend": false
+        },
+        {
+          "name": "VeganTrials",
+          "uuid": "aa338993-6f1c-441b-8ff8-f98aeed123c1",
+          "bestFriend": false
+        },
+        {
+          "name": "Verexemed",
+          "uuid": "240e661a-f90f-4665-a54c-f19d9d2354f9",
+          "bestFriend": false
+        },
+        {
+          "name": "Voxeeer",
+          "uuid": "12e8d4cc-1ab1-4290-938b-cf978bee1972",
+          "bestFriend": false
+        },
+        {
+          "name": "Xaw",
+          "uuid": "54342f2a-4ab9-46da-92ac-214987eb2ec5",
+          "bestFriend": false
+        },
+        {
+          "name": "xZap",
+          "uuid": "c8029a53-9b84-4e34-b669-d25646763806",
+          "bestFriend": false
+        },
+        {
+          "name": "yknuff",
+          "uuid": "8aaade85-4747-47d8-b8e4-d6781732e36c",
+          "bestFriend": false
+        },
+        {
+          "name": "YMCatlord",
+          "uuid": "7e9c74ed-0484-4abf-9db1-61095b92959a",
+          "bestFriend": false
+        },
+        {
+          "name": "Zackaria",
+          "uuid": "0dc41927-21a6-432b-b976-691563d8b5c0",
+          "bestFriend": false
+        },
+        {
+          "name": "Zamnster",
+          "uuid": "27206d7c-2711-4cd5-92c6-69d4cad01603",
+          "bestFriend": false
+        },
+        {
+          "name": "Zaneku",
+          "uuid": "dec4c623-b260-4b69-8668-c611211fe8fc",
+          "bestFriend": false
+        },
+        {
+          "name": "zaplol",
+          "uuid": "8eb6c59e-3137-44ee-8dd0-c70654fdfc77",
+          "bestFriend": false
+        },
+        {
+          "name": "Zingel",
+          "uuid": "c577a1ff-c39e-4c1e-8b59-bcc27d028030",
+          "bestFriend": false
+        },
+        {
+          "name": "zlatt",
+          "uuid": "c2c1d5d4-8c5a-4649-b831-426219b78856",
+          "bestFriend": false
+        },
+        {
+          "name": "Zylstra_",
+          "uuid": "6a882bdc-29bc-4245-a28e-d9bd506cdf78",
+          "bestFriend": false
+        }
+      ]
+    },
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "friends": [
+        {
+          "name": "VideoGuy",
+          "bestFriend": false
+        },
+        {
+          "name": "citwus",
+          "bestFriend": false
+        },
+        {
+          "name": "Zylstra_",
+          "bestFriend": false
+        },
+        {
+          "name": "Dsatrr",
+          "bestFriend": false
+        },
+        {
+          "name": "Candypat",
+          "uuid": "0220dff8-a109-4e18-bef1-699a405798f6",
+          "bestFriend": false
+        },
+        {
+          "name": "deadlyhoney",
+          "uuid": "debb9e1f-6dcb-4f5b-83c2-91fd5388bb56",
+          "bestFriend": false
+        },
+        {
+          "name": "DeathStreeks",
+          "uuid": "fb3d9649-8a5b-4d5b-91b7-63db14b195ad",
+          "bestFriend": false
+        },
+        {
+          "name": "Dulkir",
+          "uuid": "e23e44f6-05f2-4f23-b65e-51b449dd0c0d",
+          "bestFriend": false
+        },
+        {
+          "name": "6arelyalive9",
+          "uuid": "1428b8af-819d-4455-a65c-d2e2d380651c",
+          "bestFriend": false
+        },
+        {
+          "name": "acegaming20",
+          "uuid": "7d8bda1e-28f1-451d-bc8f-d7f85f956379",
+          "bestFriend": false
+        },
+        {
+          "name": "Baldivong",
+          "uuid": "96a1833a-b218-4bd7-94d6-11ea9ed39862",
+          "bestFriend": false
+        },
+        {
+          "name": "BennettArthur",
+          "uuid": "2e91a0b5-5e6c-4cc1-a764-225751a88c4e",
+          "bestFriend": false
+        },
+        {
+          "name": "CursedAtom",
+          "bestFriend": false
+        },
+        {
+          "name": "Ryflyy",
+          "bestFriend": false
+        },
+        {
+          "name": "purplest",
+          "bestFriend": false
+        },
+        {
+          "name": "OofPhillip",
+          "bestFriend": false
+        }
+      ]
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "friends": [
+        {
+          "name": "MLG_Squidy",
+          "uuid": "46adbb10-ad6b-4b22-9d0a-bb445baa458e",
+          "bestFriend": false
+        },
+        {
+          "name": "RNGRasierer",
+          "uuid": "3b1759bd-ead2-439c-8a83-772301f15d2f",
+          "bestFriend": false
+        },
+        {
+          "name": "Aisteh",
+          "uuid": "722a6d06-ea82-4557-8f50-d0f95bedcaa6",
+          "bestFriend": false
+        },
+        {
+          "name": "BlitzGitter",
+          "uuid": "32596b03-7723-4175-a8af-247c179b16e4",
+          "bestFriend": false
+        },
+        {
+          "name": "Coda1357",
+          "uuid": "7dc8974f-3e2b-46b8-827e-7a71902703d7",
+          "bestFriend": false
+        },
+        {
+          "name": "Colin250",
+          "uuid": "82cd1544-78f4-4b34-9dc6-719593a0d1ad",
+          "bestFriend": false
+        },
+        {
+          "name": "dmif",
+          "uuid": "56f54c25-766c-45f0-b437-1d70a04ba5ac",
+          "bestFriend": false
+        },
+        {
+          "name": "Dr_Bob_Dolphin",
+          "uuid": "f2576437-2474-4f64-ba2c-8f3c40a7a6d7",
+          "bestFriend": false
+        },
+        {
+          "name": "FleischKlette50",
+          "uuid": "2c323299-6943-4ef5-ac17-69f66c5134aa",
+          "bestFriend": false
+        },
+        {
+          "name": "hi1l",
+          "uuid": "6ff83bb9-3671-4157-9ff1-4ca2de08d714",
+          "bestFriend": false
+        },
+        {
+          "name": "iloveumas",
+          "uuid": "5218f193-ff88-4d32-bdc2-c7c0fa14e671",
+          "bestFriend": false
+        },
+        {
+          "name": "Kisumi_Sun",
+          "uuid": "7774c553-16a0-4460-9399-a18d267e7fc1",
+          "bestFriend": false
+        },
+        {
+          "name": "Klopsi_Nattor",
+          "uuid": "5ac2da4e-f918-41b2-a2f0-bb4cf8332ae6",
+          "bestFriend": false
+        },
+        {
+          "name": "Louis123Lou",
+          "uuid": "7d4d3af6-9b7c-4912-9c8e-e4d0d0113dca",
+          "bestFriend": false
+        },
+        {
+          "name": "Maxjalo",
+          "uuid": "17611f5c-4f05-444f-a389-ef5e3c6265cb",
+          "bestFriend": false
+        },
+        {
+          "name": "Milde_Suppe",
+          "uuid": "0d670704-c6dd-496b-a850-57b0df131def",
+          "bestFriend": false
+        },
+        {
+          "name": "MIS_Lue",
+          "uuid": "9de1445d-effd-41d9-a5f2-72155915afd5",
+          "bestFriend": false
+        },
+        {
+          "name": "Nikelbert",
+          "uuid": "20dc9802-6a36-4b70-b931-7bc92cc41c6a",
+          "bestFriend": false
+        },
+        {
+          "name": "OneToaster79382",
+          "uuid": "69b92d37-eb43-4886-99e8-954dc0e8da7d",
+          "bestFriend": false
+        }
+      ]
+    }
+  }
+}

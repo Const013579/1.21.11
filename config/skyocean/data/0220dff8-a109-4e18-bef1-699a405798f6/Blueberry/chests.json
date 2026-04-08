@@ -1,0 +1,1222 @@
+{
+  "@skyocean:version": 0,
+  "@skyocean:data": [
+    {
+      "item_stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Ghast Minion VIII",
+                "color": "blue"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Place this minion and it will start",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "generating and slaying Ghasts!",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "",
+                  "color": "gray"
+                },
+                {
+                  "text": "BEWARE OF EXPLOSIONS!",
+                  "color": "red"
+                },
+                {
+                  "text": " Minions also",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "work when you are offline!",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Time Between Actions: ",
+                  "color": "gray"
+                },
+                {
+                  "text": "41s",
+                  "color": "green"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Max Storage: ",
+                  "color": "gray"
+                },
+                {
+                  "text": "768",
+                  "color": "yellow"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Resources Generated: ",
+                  "color": "gray"
+                },
+                {
+                  "text": "7,698",
+                  "color": "aqua"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "RARE",
+                  "bold": true,
+                  "color": "blue"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:profile": {
+            "id": [
+              -173783654,
+              1854815772,
+              -1753601711,
+              -2012135478
+            ],
+            "properties": [
+              {
+                "name": "textures",
+                "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzY2MzA4MDUsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJ4RmFpaUxlUiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2YyZTUzN2NhMTJjOWQ4YmQwZWM2YmQ1NmFjOGJkYWU4NjUyMWU5NjBiNTg1MmIwYmJiMzFiMmNjODNkZmM3ZSJ9fX0=",
+                "signature": "HyTdq/2cjP/V6k2w8Q62j6Z3w+ZyG+D0XOvoD4J/Fwsk7y9smAhRUrw0LEfj8ldk9BMEdX9ju5Q0NcvR9Y5gbyxy1FlTja4dK9QRBTcXudgtOhpWxTsDcCUO22DBXEFCc9ilP96T8ZMLA/8p1S6iQeDSwwxZfaF+7Ji/kJBfBqkjido17TT/QUsHAfNOarVhk0BwUNEAehmvNMPvzyvOvvYiD/8RC9/TuNEXfiK8MaFceX6J7CvfOKBnwP9ai82tlK5kL83DVO3qjC+WbMXoEytwnP5wV4bpe5mH8Cik7T3G76OVx+FRcvFyqOzVFSG9LoH6WtPUpJHAlxeLbc0S2Vl3uG/gacCp5Q9wCxEtl+1VVyu4CFoORco7hCL4l715Urrlgd7urta0QECbxV1TfWU5XK3fX0kWZNpw4r8OgwLi5Gph0R9GdLFG2jUHNS5Lztnp77ldm48gRtlwIkOxEKnXZ+5CBD7DCQ7KyYos5tfdJ5TYLbWfJVtK9uKf8D+/kZLXow2aMw+kb/pX13jlAYCoav7mnHT2A8Q6+Dvn3Krou+3vwBCtgUnd5rR0sC5HliRJIXIh4JySykfZKhrjMIJMcrEAGdCWeWJgaJ9smzBlB7HM018SczlieLl/WfXvBVs/BJvD4ddXWINN/crgaks5glmhuRm5OFGX5+uzTmQ="
+              }
+            ]
+          },
+          "minecraft:custom_data": {
+            "free_will": 0,
+            "resources_generated": 7698,
+            "mithril_infusion": 0,
+            "id": "GHAST_GENERATOR_8",
+            "uuid": "0c1a846c-1f69-40a6-812a-e920cfd94bd6"
+          }
+        }
+      },
+      "slot": 0,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:dropper",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:enchantment_glint_override": true,
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Super Compactor 3000",
+                "color": "blue"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "This item can be used as a minion",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "upgrade. This will automatically turn",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "materials that a minion produces into",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "their enchanted form when there",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "are enough resources in the",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "minion's storage.",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "RARE",
+                  "bold": true,
+                  "color": "blue"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:custom_data": {
+            "uuid": "bf143b92-9454-4010-9ef6-d3c53d6e382e",
+            "timestamp": 1744172055491,
+            "id": "SUPER_COMPACTOR_3000"
+          }
+        }
+      },
+      "slot": 1,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:chest",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Medium Storage",
+                "color": "green"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Place this chest next to a minion and",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "the minion will store items inside once",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "its storage is full!",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Storage space: ",
+                  "color": "gray"
+                },
+                {
+                  "text": "9 ",
+                  "color": "aqua"
+                },
+                {
+                  "text": "items",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "UNCOMMON",
+                  "bold": true,
+                  "color": "green"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:custom_data": {
+            "id": "MEDIUM_ENCHANTED_CHEST"
+          }
+        }
+      },
+      "slot": 2,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {
+        "id": "minecraft:lava_bucket",
+        "count": 1,
+        "components": {
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:jukebox_playable",
+              "minecraft:painting/variant",
+              "minecraft:map_id",
+              "minecraft:fireworks",
+              "minecraft:attribute_modifiers",
+              "minecraft:unbreakable",
+              "minecraft:written_book_content",
+              "minecraft:banner_patterns",
+              "minecraft:trim",
+              "minecraft:potion_contents",
+              "minecraft:block_entity_data",
+              "minecraft:dyed_color"
+            ]
+          },
+          "minecraft:enchantment_glint_override": true,
+          "minecraft:custom_name": {
+            "text": "",
+            "extra": [
+              {
+                "text": "Enchanted Lava Bucket",
+                "color": "dark_purple"
+              }
+            ],
+            "italic": false
+          },
+          "minecraft:lore": [
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Increases the speed of your minion",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "by ",
+                  "color": "gray"
+                },
+                {
+                  "text": "25%",
+                  "color": "green"
+                },
+                {
+                  "text": ". Unlimited Duration!",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            {
+              "text": "",
+              "italic": false
+            },
+            {
+              "text": "",
+              "extra": [
+                {
+                  "text": "EPIC",
+                  "bold": true,
+                  "color": "dark_purple"
+                }
+              ],
+              "italic": false
+            }
+          ],
+          "minecraft:custom_data": {
+            "id": "ENCHANTED_LAVA_BUCKET"
+          }
+        }
+      },
+      "slot": 3,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 4,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 5,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 6,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 7,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 8,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 9,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 10,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 11,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 12,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 13,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 14,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 15,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 16,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 17,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 18,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 19,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 20,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 21,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 22,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 23,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 24,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 25,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 26,
+      "pos": [
+        -1,
+        108,
+        -46
+      ],
+      "pos2": [
+        -1,
+        108,
+        -45
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 0,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 1,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 2,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 3,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 4,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 5,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 6,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 7,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 8,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 9,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 10,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 11,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 12,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 13,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 14,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 15,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 16,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 17,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 18,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 19,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 20,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 21,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 22,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 23,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 24,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 25,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    },
+    {
+      "item_stack": {},
+      "slot": 26,
+      "pos": [
+        -1,
+        108,
+        -45
+      ],
+      "pos2": [
+        -1,
+        108,
+        -46
+      ]
+    }
+  ]
+}

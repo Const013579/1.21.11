@@ -1,0 +1,18 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "exp": {
+          "COMBAT": 3.4173546E8,
+          "ENCHANTING": 3.73947E8,
+          "HUNTING": 3022425.0,
+          "MINING": 1.7974675E8,
+          "CARPENTRY": 7.325059E7,
+          "FARMING": 1.3891642E8,
+          "FORAGING": 7.391918E7
+        }
+      }
+    }
+  }
+}

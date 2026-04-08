@@ -1,0 +1,1122 @@
+14:47:27 Trying to load config from config/skyhanni/config.json
+14:47:27 load-config-now
+14:47:27 Loaded config from file
+14:47:27 Trying to load sacks from config/skyhanni/sacks.json
+14:47:27 load-sacks-now
+14:47:27 Loaded sacks from file
+14:47:27 Trying to load friends from config/skyhanni/friends.json
+14:47:27 load-friends-now
+14:47:27 Loaded friends from file
+14:47:27 Trying to load known_features from config/skyhanni/known_features.json
+14:47:27 load-known_features-now
+14:47:27 Loaded known_features from file
+14:47:27 Trying to load jacob_contests from config/skyhanni/jacob_contests.json
+14:47:27 load-jacob_contests-now
+14:47:27 Loaded jacob_contests from file
+14:47:27 Trying to load visual_words from config/skyhanni/visual_words.json
+14:47:27 Setting visual_words to be blank as it did not exist. It will be saved once something is written to it
+14:47:27 Trying to load pets from config/skyhanni/pets.json
+14:47:27 load-pets-now
+14:47:27 Loaded pets from file
+14:47:27 Trying to load storage from config/skyhanni/storage.json
+14:47:27 load-storage-now
+14:47:27 Loaded storage from file
+14:47:27 Trying to load routes from config/skyhanni/routes.json
+14:47:27 load-routes-now
+14:47:27 Loaded routes from file
+14:47:27 Trying to load custom_todos from config/skyhanni/custom_todos.json
+14:47:27 Setting custom_todos to be blank as it did not exist. It will be saved once something is written to it
+14:47:48 saveConfig: Updated known feature flags
+14:47:48 Saving known_features file
+14:47:48 Saved known_features file successfully
+14:47:48 saveConfig: Updated known feature flags
+14:47:48 Saving known_features file
+14:47:48 Saved known_features file successfully
+14:48:27 saveConfig: auto-save-60s
+14:48:27 Saving config file
+14:48:27 Saved config file successfully
+14:48:27 saveConfig: auto-save-60s
+14:48:27 Saving config file
+14:48:27 Saved config file successfully
+14:49:27 saveConfig: auto-save-60s
+14:49:27 Saving config file
+14:49:27 Saved config file successfully
+14:49:27 saveConfig: auto-save-60s
+14:49:27 Saving config file
+14:49:27 Saved config file successfully
+14:50:27 saveConfig: auto-save-60s
+14:50:27 Saving config file
+14:50:27 Saved config file successfully
+14:50:27 saveConfig: auto-save-60s
+14:50:27 Saving config file
+14:50:27 Saved config file successfully
+14:51:27 saveConfig: auto-save-60s
+14:51:27 Saving config file
+14:51:27 Saved config file successfully
+14:51:27 saveConfig: auto-save-60s
+14:51:27 Saving config file
+14:51:27 Saved config file successfully
+14:52:27 saveConfig: auto-save-60s
+14:52:27 Saving config file
+14:52:27 Saved config file successfully
+14:52:27 saveConfig: auto-save-60s
+14:52:27 Saving config file
+14:52:27 Saved config file successfully
+14:53:27 saveConfig: auto-save-60s
+14:53:27 Saving config file
+14:53:27 Saved config file successfully
+14:53:27 saveConfig: auto-save-60s
+14:53:27 Saving config file
+14:53:27 Saved config file successfully
+14:54:27 saveConfig: auto-save-60s
+14:54:27 Saving config file
+14:54:27 Saved config file successfully
+14:54:27 saveConfig: auto-save-60s
+14:54:27 Saving config file
+14:54:27 Saved config file successfully
+14:55:27 saveConfig: auto-save-60s
+14:55:27 Saving config file
+14:55:27 Saved config file successfully
+14:55:27 saveConfig: auto-save-60s
+14:55:27 Saving config file
+14:55:27 Saved config file successfully
+14:56:27 saveConfig: auto-save-60s
+14:56:27 Saving config file
+14:56:27 Saved config file successfully
+14:56:27 saveConfig: auto-save-60s
+14:56:27 Saving config file
+14:56:27 Saved config file successfully
+14:57:27 saveConfig: auto-save-60s
+14:57:27 Saving config file
+14:57:27 Saved config file successfully
+14:57:27 saveConfig: auto-save-60s
+14:57:27 Saving config file
+14:57:27 Saved config file successfully
+14:58:27 saveConfig: auto-save-60s
+14:58:27 Saving config file
+14:58:27 Saved config file successfully
+14:58:27 saveConfig: auto-save-60s
+14:58:27 Saving config file
+14:58:27 Saved config file successfully
+14:59:27 saveConfig: auto-save-60s
+14:59:27 Saving config file
+14:59:27 Saved config file successfully
+14:59:27 saveConfig: auto-save-60s
+14:59:27 Saving config file
+14:59:27 Saved config file successfully
+15:00:27 saveConfig: auto-save-60s
+15:00:27 Saving config file
+15:00:27 Saved config file successfully
+15:00:27 saveConfig: auto-save-60s
+15:00:27 Saving config file
+15:00:27 Saved config file successfully
+15:01:27 saveConfig: auto-save-60s
+15:01:27 Saving config file
+15:01:27 Saved config file successfully
+15:01:27 saveConfig: auto-save-60s
+15:01:27 Saving config file
+15:01:27 Saved config file successfully
+15:02:27 saveConfig: auto-save-60s
+15:02:27 Saving config file
+15:02:27 Saved config file successfully
+15:02:27 saveConfig: auto-save-60s
+15:02:27 Saving config file
+15:02:27 Saved config file successfully
+15:03:27 saveConfig: auto-save-60s
+15:03:27 Saving config file
+15:03:27 Saved config file successfully
+15:03:27 saveConfig: auto-save-60s
+15:03:27 Saving config file
+15:03:27 Saved config file successfully
+15:04:27 saveConfig: auto-save-60s
+15:04:27 Saving config file
+15:04:27 Saved config file successfully
+15:04:27 saveConfig: auto-save-60s
+15:04:27 Saving config file
+15:04:27 Saved config file successfully
+15:05:27 saveConfig: auto-save-60s
+15:05:27 Saving config file
+15:05:27 Saved config file successfully
+15:05:27 saveConfig: auto-save-60s
+15:05:27 Saving config file
+15:05:27 Saved config file successfully
+15:06:27 saveConfig: auto-save-60s
+15:06:27 Saving config file
+15:06:27 Saved config file successfully
+15:06:27 saveConfig: auto-save-60s
+15:06:27 Saving config file
+15:06:27 Saved config file successfully
+15:07:27 saveConfig: auto-save-60s
+15:07:27 Saving config file
+15:07:27 Saved config file successfully
+15:07:27 saveConfig: auto-save-60s
+15:07:27 Saving config file
+15:07:27 Saved config file successfully
+15:08:27 saveConfig: auto-save-60s
+15:08:27 Saving config file
+15:08:27 Saved config file successfully
+15:08:27 saveConfig: auto-save-60s
+15:08:27 Saving config file
+15:08:27 Saved config file successfully
+15:09:27 saveConfig: auto-save-60s
+15:09:27 Saving config file
+15:09:27 Saved config file successfully
+15:09:27 saveConfig: auto-save-60s
+15:09:27 Saving config file
+15:09:27 Saved config file successfully
+15:09:37 saveConfig: saving-data
+15:09:37 Saving sacks file
+15:09:37 Saved sacks file successfully
+15:09:37 saveConfig: saving-data
+15:09:37 Saving sacks file
+15:09:37 Saved sacks file successfully
+15:10:27 saveConfig: auto-save-60s
+15:10:27 Saving config file
+15:10:27 Saved config file successfully
+15:10:27 saveConfig: auto-save-60s
+15:10:27 Saving config file
+15:10:27 Saved config file successfully
+15:11:27 saveConfig: auto-save-60s
+15:11:27 Saving config file
+15:11:27 Saved config file successfully
+15:11:27 saveConfig: auto-save-60s
+15:11:27 Saving config file
+15:11:27 Saved config file successfully
+15:12:27 saveConfig: auto-save-60s
+15:12:27 Saving config file
+15:12:27 Saved config file successfully
+15:12:27 saveConfig: auto-save-60s
+15:12:27 Saving config file
+15:12:27 Saved config file successfully
+15:13:27 saveConfig: auto-save-60s
+15:13:27 Saving config file
+15:13:27 Saved config file successfully
+15:13:27 saveConfig: auto-save-60s
+15:13:27 Saving config file
+15:13:27 Saved config file successfully
+15:14:27 saveConfig: auto-save-60s
+15:14:27 Saving config file
+15:14:27 Saved config file successfully
+15:14:27 saveConfig: auto-save-60s
+15:14:27 Saving config file
+15:14:27 Saved config file successfully
+15:15:27 saveConfig: auto-save-60s
+15:15:27 Saving config file
+15:15:27 Saved config file successfully
+15:15:27 saveConfig: auto-save-60s
+15:15:27 Saving config file
+15:15:27 Saved config file successfully
+15:16:27 saveConfig: auto-save-60s
+15:16:27 Saving config file
+15:16:27 Saved config file successfully
+15:16:27 saveConfig: auto-save-60s
+15:16:27 Saving config file
+15:16:27 Saved config file successfully
+15:17:14 saveConfig: saving-data
+15:17:14 Saving sacks file
+15:17:14 Saved sacks file successfully
+15:17:14 saveConfig: saving-data
+15:17:14 Saving sacks file
+15:17:14 Saved sacks file successfully
+15:17:27 saveConfig: auto-save-60s
+15:17:27 Saving config file
+15:17:27 Saved config file successfully
+15:17:27 saveConfig: auto-save-60s
+15:17:27 Saving config file
+15:17:27 Saved config file successfully
+15:18:27 saveConfig: auto-save-60s
+15:18:27 Saving config file
+15:18:27 Saved config file successfully
+15:18:27 saveConfig: auto-save-60s
+15:18:27 Saving config file
+15:18:27 Saved config file successfully
+15:19:27 saveConfig: auto-save-60s
+15:19:27 Saving config file
+15:19:27 Saved config file successfully
+15:19:27 saveConfig: auto-save-60s
+15:19:27 Saving config file
+15:19:27 Saved config file successfully
+15:19:37 saveConfig: saving-data
+15:19:37 Saving pets file
+15:19:37 Saved pets file successfully
+15:19:37 saveConfig: saving-data
+15:19:37 Saving pets file
+15:19:37 Saved pets file successfully
+15:20:27 saveConfig: auto-save-60s
+15:20:27 Saving config file
+15:20:27 Saved config file successfully
+15:20:27 saveConfig: auto-save-60s
+15:20:27 Saving config file
+15:20:27 Saved config file successfully
+15:21:27 saveConfig: auto-save-60s
+15:21:27 Saving config file
+15:21:27 Saved config file successfully
+15:21:27 saveConfig: auto-save-60s
+15:21:27 Saving config file
+15:21:27 Saved config file successfully
+15:22:27 saveConfig: auto-save-60s
+15:22:27 Saving config file
+15:22:27 Saved config file successfully
+15:22:27 saveConfig: auto-save-60s
+15:22:27 Saving config file
+15:22:27 Saved config file successfully
+15:23:27 saveConfig: auto-save-60s
+15:23:27 Saving config file
+15:23:27 Saved config file successfully
+15:23:27 saveConfig: auto-save-60s
+15:23:27 Saving config file
+15:23:27 Saved config file successfully
+15:24:27 saveConfig: auto-save-60s
+15:24:27 Saving config file
+15:24:27 Saved config file successfully
+15:24:27 saveConfig: auto-save-60s
+15:24:27 Saving config file
+15:24:27 Saved config file successfully
+15:25:27 saveConfig: auto-save-60s
+15:25:27 Saving config file
+15:25:27 Saved config file successfully
+15:25:27 saveConfig: auto-save-60s
+15:25:27 Saving config file
+15:25:27 Saved config file successfully
+15:26:27 saveConfig: auto-save-60s
+15:26:27 Saving config file
+15:26:27 Saved config file successfully
+15:26:27 saveConfig: auto-save-60s
+15:26:27 Saving config file
+15:26:27 Saved config file successfully
+15:27:27 saveConfig: auto-save-60s
+15:27:27 Saving config file
+15:27:27 Saved config file successfully
+15:27:27 saveConfig: auto-save-60s
+15:27:27 Saving config file
+15:27:27 Saved config file successfully
+15:28:27 saveConfig: auto-save-60s
+15:28:27 Saving config file
+15:28:27 Saved config file successfully
+15:28:27 saveConfig: auto-save-60s
+15:28:27 Saving config file
+15:28:27 Saved config file successfully
+15:29:27 saveConfig: auto-save-60s
+15:29:27 Saving config file
+15:29:27 Saved config file successfully
+15:29:27 saveConfig: auto-save-60s
+15:29:27 Saving config file
+15:29:27 Saved config file successfully
+15:30:27 saveConfig: auto-save-60s
+15:30:27 Saving config file
+15:30:27 Saved config file successfully
+15:30:27 saveConfig: auto-save-60s
+15:30:27 Saving config file
+15:30:27 Saved config file successfully
+15:31:27 saveConfig: auto-save-60s
+15:31:27 Saving config file
+15:31:27 Saved config file successfully
+15:31:27 saveConfig: auto-save-60s
+15:31:27 Saving config file
+15:31:27 Saved config file successfully
+15:32:27 saveConfig: auto-save-60s
+15:32:27 Saving config file
+15:32:27 Saved config file successfully
+15:32:27 saveConfig: auto-save-60s
+15:32:27 Saving config file
+15:32:27 Saved config file successfully
+15:33:27 saveConfig: auto-save-60s
+15:33:27 Saving config file
+15:33:27 Saved config file successfully
+15:33:27 saveConfig: auto-save-60s
+15:33:27 Saving config file
+15:33:27 Saved config file successfully
+15:34:27 saveConfig: auto-save-60s
+15:34:27 Saving config file
+15:34:27 Saved config file successfully
+15:34:27 saveConfig: auto-save-60s
+15:34:27 Saving config file
+15:34:27 Saved config file successfully
+15:35:27 saveConfig: auto-save-60s
+15:35:27 Saving config file
+15:35:27 Saved config file successfully
+15:35:27 saveConfig: auto-save-60s
+15:35:27 Saving config file
+15:35:27 Saved config file successfully
+15:36:27 saveConfig: auto-save-60s
+15:36:27 Saving config file
+15:36:27 Saved config file successfully
+15:36:27 saveConfig: auto-save-60s
+15:36:27 Saving config file
+15:36:27 Saved config file successfully
+15:37:27 saveConfig: auto-save-60s
+15:37:27 Saving config file
+15:37:27 Saved config file successfully
+15:37:27 saveConfig: auto-save-60s
+15:37:27 Saving config file
+15:37:27 Saved config file successfully
+15:38:27 saveConfig: auto-save-60s
+15:38:27 Saving config file
+15:38:27 Saved config file successfully
+15:38:27 saveConfig: auto-save-60s
+15:38:27 Saving config file
+15:38:27 Saved config file successfully
+15:39:27 saveConfig: auto-save-60s
+15:39:27 Saving config file
+15:39:27 Saved config file successfully
+15:39:27 saveConfig: auto-save-60s
+15:39:27 Saving config file
+15:39:27 Saved config file successfully
+15:40:27 saveConfig: auto-save-60s
+15:40:27 Saving config file
+15:40:27 Saved config file successfully
+15:40:27 saveConfig: auto-save-60s
+15:40:27 Saving config file
+15:40:27 Saved config file successfully
+15:41:27 saveConfig: auto-save-60s
+15:41:27 Saving config file
+15:41:27 Saved config file successfully
+15:41:27 saveConfig: auto-save-60s
+15:41:27 Saving config file
+15:41:27 Saved config file successfully
+15:42:27 saveConfig: auto-save-60s
+15:42:27 Saving config file
+15:42:27 Saved config file successfully
+15:42:27 saveConfig: auto-save-60s
+15:42:27 Saving config file
+15:42:27 Saved config file successfully
+15:43:27 saveConfig: auto-save-60s
+15:43:27 Saving config file
+15:43:27 Saved config file successfully
+15:43:27 saveConfig: auto-save-60s
+15:43:27 Saving config file
+15:43:27 Saved config file successfully
+15:44:27 saveConfig: auto-save-60s
+15:44:27 Saving config file
+15:44:27 Saved config file successfully
+15:44:27 saveConfig: auto-save-60s
+15:44:27 Saving config file
+15:44:27 Saved config file successfully
+15:45:27 saveConfig: auto-save-60s
+15:45:27 Saving config file
+15:45:27 Saved config file successfully
+15:45:27 saveConfig: auto-save-60s
+15:45:27 Saving config file
+15:45:27 Saved config file successfully
+15:46:18 saveConfig: Save file
+15:46:18 Saving friends file
+15:46:18 Saved friends file successfully
+15:46:18 saveConfig: Save file
+15:46:18 Saving friends file
+15:46:18 Saved friends file successfully
+15:46:27 saveConfig: auto-save-60s
+15:46:27 Saving config file
+15:46:27 Saved config file successfully
+15:46:27 saveConfig: auto-save-60s
+15:46:27 Saving config file
+15:46:27 Saved config file successfully
+15:46:27 saveConfig: Save file
+15:46:27 Saving friends file
+15:46:27 Saved friends file successfully
+15:46:27 saveConfig: Save file
+15:46:27 Saving friends file
+15:46:27 Saved friends file successfully
+15:46:29 saveConfig: Save file
+15:46:29 Saving friends file
+15:46:29 Saved friends file successfully
+15:46:29 saveConfig: Save file
+15:46:29 Saving friends file
+15:46:29 Saved friends file successfully
+15:46:31 saveConfig: Save file
+15:46:31 Saving friends file
+15:46:31 Saved friends file successfully
+15:46:31 saveConfig: Save file
+15:46:31 Saving friends file
+15:46:31 Saved friends file successfully
+15:46:32 saveConfig: Save file
+15:46:32 Saving friends file
+15:46:32 Saved friends file successfully
+15:46:32 saveConfig: Save file
+15:46:32 Saving friends file
+15:46:32 Saved friends file successfully
+15:47:27 saveConfig: auto-save-60s
+15:47:27 Saving config file
+15:47:27 Saved config file successfully
+15:47:27 saveConfig: auto-save-60s
+15:47:27 Saving config file
+15:47:27 Saved config file successfully
+15:48:27 saveConfig: auto-save-60s
+15:48:27 Saving config file
+15:48:27 Saved config file successfully
+15:48:27 saveConfig: auto-save-60s
+15:48:27 Saving config file
+15:48:27 Saved config file successfully
+15:49:27 saveConfig: auto-save-60s
+15:49:27 Saving config file
+15:49:27 Saved config file successfully
+15:49:27 saveConfig: auto-save-60s
+15:49:27 Saving config file
+15:49:27 Saved config file successfully
+15:50:27 saveConfig: auto-save-60s
+15:50:27 Saving config file
+15:50:27 Saved config file successfully
+15:50:27 saveConfig: auto-save-60s
+15:50:27 Saving config file
+15:50:27 Saved config file successfully
+15:51:27 saveConfig: auto-save-60s
+15:51:27 Saving config file
+15:51:27 Saved config file successfully
+15:51:27 saveConfig: auto-save-60s
+15:51:27 Saving config file
+15:51:27 Saved config file successfully
+15:52:27 saveConfig: auto-save-60s
+15:52:27 Saving config file
+15:52:27 Saved config file successfully
+15:52:27 saveConfig: auto-save-60s
+15:52:27 Saving config file
+15:52:27 Saved config file successfully
+15:53:27 saveConfig: auto-save-60s
+15:53:27 Saving config file
+15:53:27 Saved config file successfully
+15:53:27 saveConfig: auto-save-60s
+15:53:27 Saving config file
+15:53:27 Saved config file successfully
+15:54:27 saveConfig: auto-save-60s
+15:54:27 Saving config file
+15:54:27 Saved config file successfully
+15:54:27 saveConfig: auto-save-60s
+15:54:27 Saving config file
+15:54:27 Saved config file successfully
+15:55:27 saveConfig: auto-save-60s
+15:55:27 Saving config file
+15:55:27 Saved config file successfully
+15:55:27 saveConfig: auto-save-60s
+15:55:27 Saving config file
+15:55:27 Saved config file successfully
+15:56:27 saveConfig: auto-save-60s
+15:56:27 Saving config file
+15:56:27 Saved config file successfully
+15:56:27 saveConfig: auto-save-60s
+15:56:27 Saving config file
+15:56:27 Saved config file successfully
+15:57:27 saveConfig: auto-save-60s
+15:57:27 Saving config file
+15:57:27 Saved config file successfully
+15:57:27 saveConfig: auto-save-60s
+15:57:27 Saving config file
+15:57:27 Saved config file successfully
+15:58:27 saveConfig: auto-save-60s
+15:58:27 Saving config file
+15:58:27 Saved config file successfully
+15:58:27 saveConfig: auto-save-60s
+15:58:27 Saving config file
+15:58:27 Saved config file successfully
+15:59:27 saveConfig: auto-save-60s
+15:59:27 Saving config file
+15:59:27 Saved config file successfully
+15:59:27 saveConfig: auto-save-60s
+15:59:27 Saving config file
+15:59:27 Saved config file successfully
+16:00:27 saveConfig: auto-save-60s
+16:00:27 Saving config file
+16:00:27 Saved config file successfully
+16:00:27 saveConfig: auto-save-60s
+16:00:27 Saving config file
+16:00:27 Saved config file successfully
+16:01:27 saveConfig: auto-save-60s
+16:01:27 Saving config file
+16:01:27 Saved config file successfully
+16:01:27 saveConfig: auto-save-60s
+16:01:27 Saving config file
+16:01:27 Saved config file successfully
+16:02:27 saveConfig: auto-save-60s
+16:02:27 Saving config file
+16:02:27 Saved config file successfully
+16:02:27 saveConfig: auto-save-60s
+16:02:27 Saving config file
+16:02:27 Saved config file successfully
+16:03:27 saveConfig: auto-save-60s
+16:03:27 Saving config file
+16:03:27 Saved config file successfully
+16:03:27 saveConfig: auto-save-60s
+16:03:27 Saving config file
+16:03:27 Saved config file successfully
+16:04:27 saveConfig: auto-save-60s
+16:04:27 Saving config file
+16:04:27 Saved config file successfully
+16:04:27 saveConfig: auto-save-60s
+16:04:27 Saving config file
+16:04:27 Saved config file successfully
+16:05:27 saveConfig: auto-save-60s
+16:05:27 Saving config file
+16:05:27 Saved config file successfully
+16:05:27 saveConfig: auto-save-60s
+16:05:27 Saving config file
+16:05:27 Saved config file successfully
+16:06:27 saveConfig: auto-save-60s
+16:06:27 Saving config file
+16:06:27 Saved config file successfully
+16:06:27 saveConfig: auto-save-60s
+16:06:27 Saving config file
+16:06:27 Saved config file successfully
+16:07:27 saveConfig: auto-save-60s
+16:07:27 Saving config file
+16:07:27 Saved config file successfully
+16:07:27 saveConfig: auto-save-60s
+16:07:27 Saving config file
+16:07:27 Saved config file successfully
+16:08:27 saveConfig: auto-save-60s
+16:08:27 Saving config file
+16:08:27 Saved config file successfully
+16:08:27 saveConfig: auto-save-60s
+16:08:27 Saving config file
+16:08:27 Saved config file successfully
+16:09:27 saveConfig: auto-save-60s
+16:09:27 Saving config file
+16:09:27 Saved config file successfully
+16:09:27 saveConfig: auto-save-60s
+16:09:27 Saving config file
+16:09:27 Saved config file successfully
+16:10:27 saveConfig: auto-save-60s
+16:10:27 Saving config file
+16:10:27 Saved config file successfully
+16:10:27 saveConfig: auto-save-60s
+16:10:27 Saving config file
+16:10:27 Saved config file successfully
+16:11:27 saveConfig: auto-save-60s
+16:11:27 Saving config file
+16:11:27 Saved config file successfully
+16:11:27 saveConfig: auto-save-60s
+16:11:27 Saving config file
+16:11:27 Saved config file successfully
+16:12:27 saveConfig: auto-save-60s
+16:12:27 Saving config file
+16:12:27 Saved config file successfully
+16:12:27 saveConfig: auto-save-60s
+16:12:27 Saving config file
+16:12:27 Saved config file successfully
+16:13:27 saveConfig: auto-save-60s
+16:13:27 Saving config file
+16:13:27 Saved config file successfully
+16:13:27 saveConfig: auto-save-60s
+16:13:27 Saving config file
+16:13:27 Saved config file successfully
+16:14:27 saveConfig: auto-save-60s
+16:14:27 Saving config file
+16:14:27 Saved config file successfully
+16:14:27 saveConfig: auto-save-60s
+16:14:27 Saving config file
+16:14:27 Saved config file successfully
+16:15:27 saveConfig: auto-save-60s
+16:15:27 Saving config file
+16:15:27 Saved config file successfully
+16:15:27 saveConfig: auto-save-60s
+16:15:27 Saving config file
+16:15:27 Saved config file successfully
+16:16:27 saveConfig: auto-save-60s
+16:16:27 Saving config file
+16:16:27 Saved config file successfully
+16:16:27 saveConfig: auto-save-60s
+16:16:27 Saving config file
+16:16:27 Saved config file successfully
+16:17:27 saveConfig: auto-save-60s
+16:17:27 Saving config file
+16:17:27 Saved config file successfully
+16:17:27 saveConfig: auto-save-60s
+16:17:27 Saving config file
+16:17:27 Saved config file successfully
+16:18:27 saveConfig: auto-save-60s
+16:18:27 Saving config file
+16:18:27 Saved config file successfully
+16:18:27 saveConfig: auto-save-60s
+16:18:27 Saving config file
+16:18:27 Saved config file successfully
+16:19:27 saveConfig: auto-save-60s
+16:19:27 Saving config file
+16:19:27 Saved config file successfully
+16:19:27 saveConfig: auto-save-60s
+16:19:27 Saving config file
+16:19:27 Saved config file successfully
+16:20:27 saveConfig: auto-save-60s
+16:20:27 Saving config file
+16:20:27 Saved config file successfully
+16:20:27 saveConfig: auto-save-60s
+16:20:27 Saving config file
+16:20:27 Saved config file successfully
+16:21:27 saveConfig: auto-save-60s
+16:21:27 Saving config file
+16:21:27 Saved config file successfully
+16:21:27 saveConfig: auto-save-60s
+16:21:27 Saving config file
+16:21:27 Saved config file successfully
+16:22:27 saveConfig: auto-save-60s
+16:22:27 Saving config file
+16:22:27 Saved config file successfully
+16:22:27 saveConfig: auto-save-60s
+16:22:27 Saving config file
+16:22:27 Saved config file successfully
+16:23:27 saveConfig: auto-save-60s
+16:23:27 Saving config file
+16:23:27 Saved config file successfully
+16:23:27 saveConfig: auto-save-60s
+16:23:27 Saving config file
+16:23:27 Saved config file successfully
+16:24:27 saveConfig: auto-save-60s
+16:24:27 Saving config file
+16:24:27 Saved config file successfully
+16:24:27 saveConfig: auto-save-60s
+16:24:27 Saving config file
+16:24:27 Saved config file successfully
+16:25:27 saveConfig: auto-save-60s
+16:25:27 Saving config file
+16:25:27 Saved config file successfully
+16:25:27 saveConfig: auto-save-60s
+16:25:27 Saving config file
+16:25:27 Saved config file successfully
+16:26:27 saveConfig: auto-save-60s
+16:26:27 Saving config file
+16:26:27 Saved config file successfully
+16:26:27 saveConfig: auto-save-60s
+16:26:27 Saving config file
+16:26:27 Saved config file successfully
+16:27:27 saveConfig: auto-save-60s
+16:27:27 Saving config file
+16:27:27 Saved config file successfully
+16:27:27 saveConfig: auto-save-60s
+16:27:27 Saving config file
+16:27:27 Saved config file successfully
+16:28:27 saveConfig: auto-save-60s
+16:28:27 Saving config file
+16:28:27 Saved config file successfully
+16:28:27 saveConfig: auto-save-60s
+16:28:27 Saving config file
+16:28:27 Saved config file successfully
+16:29:27 saveConfig: auto-save-60s
+16:29:27 Saving config file
+16:29:27 Saved config file successfully
+16:29:27 saveConfig: auto-save-60s
+16:29:27 Saving config file
+16:29:27 Saved config file successfully
+16:30:27 saveConfig: auto-save-60s
+16:30:27 Saving config file
+16:30:27 Saved config file successfully
+16:30:27 saveConfig: auto-save-60s
+16:30:27 Saving config file
+16:30:27 Saved config file successfully
+16:31:27 saveConfig: auto-save-60s
+16:31:27 Saving config file
+16:31:27 Saved config file successfully
+16:31:27 saveConfig: auto-save-60s
+16:31:27 Saving config file
+16:31:27 Saved config file successfully
+16:32:27 saveConfig: auto-save-60s
+16:32:27 Saving config file
+16:32:27 Saved config file successfully
+16:32:27 saveConfig: auto-save-60s
+16:32:27 Saving config file
+16:32:27 Saved config file successfully
+16:33:27 saveConfig: auto-save-60s
+16:33:27 Saving config file
+16:33:27 Saved config file successfully
+16:33:27 saveConfig: auto-save-60s
+16:33:27 Saving config file
+16:33:27 Saved config file successfully
+16:34:27 saveConfig: auto-save-60s
+16:34:27 Saving config file
+16:34:27 Saved config file successfully
+16:34:27 saveConfig: auto-save-60s
+16:34:27 Saving config file
+16:34:27 Saved config file successfully
+16:35:27 saveConfig: auto-save-60s
+16:35:27 Saving config file
+16:35:27 Saved config file successfully
+16:35:27 saveConfig: auto-save-60s
+16:35:27 Saving config file
+16:35:27 Saved config file successfully
+16:36:27 saveConfig: auto-save-60s
+16:36:27 Saving config file
+16:36:27 Saved config file successfully
+16:36:27 saveConfig: auto-save-60s
+16:36:27 Saving config file
+16:36:27 Saved config file successfully
+16:37:27 saveConfig: auto-save-60s
+16:37:27 Saving config file
+16:37:27 Saved config file successfully
+16:37:27 saveConfig: auto-save-60s
+16:37:27 Saving config file
+16:37:27 Saved config file successfully
+16:38:27 saveConfig: auto-save-60s
+16:38:27 Saving config file
+16:38:27 Saved config file successfully
+16:38:27 saveConfig: auto-save-60s
+16:38:27 Saving config file
+16:38:27 Saved config file successfully
+16:39:27 saveConfig: auto-save-60s
+16:39:27 Saving config file
+16:39:27 Saved config file successfully
+16:39:27 saveConfig: auto-save-60s
+16:39:27 Saving config file
+16:39:27 Saved config file successfully
+16:40:27 saveConfig: auto-save-60s
+16:40:27 Saving config file
+16:40:27 Saved config file successfully
+16:40:27 saveConfig: auto-save-60s
+16:40:27 Saving config file
+16:40:27 Saved config file successfully
+16:41:27 saveConfig: auto-save-60s
+16:41:27 Saving config file
+16:41:27 Saved config file successfully
+16:41:27 saveConfig: auto-save-60s
+16:41:27 Saving config file
+16:41:27 Saved config file successfully
+16:42:27 saveConfig: auto-save-60s
+16:42:27 Saving config file
+16:42:27 Saved config file successfully
+16:42:27 saveConfig: auto-save-60s
+16:42:27 Saving config file
+16:42:27 Saved config file successfully
+16:43:27 saveConfig: auto-save-60s
+16:43:27 Saving config file
+16:43:27 Saved config file successfully
+16:43:27 saveConfig: auto-save-60s
+16:43:27 Saving config file
+16:43:27 Saved config file successfully
+16:44:27 saveConfig: auto-save-60s
+16:44:27 Saving config file
+16:44:27 Saved config file successfully
+16:44:27 saveConfig: auto-save-60s
+16:44:27 Saving config file
+16:44:27 Saved config file successfully
+16:45:27 saveConfig: auto-save-60s
+16:45:27 Saving config file
+16:45:27 Saved config file successfully
+16:45:27 saveConfig: auto-save-60s
+16:45:27 Saving config file
+16:45:27 Saved config file successfully
+16:46:27 saveConfig: auto-save-60s
+16:46:27 Saving config file
+16:46:27 Saved config file successfully
+16:46:27 saveConfig: auto-save-60s
+16:46:27 Saving config file
+16:46:27 Saved config file successfully
+16:47:27 saveConfig: auto-save-60s
+16:47:27 Saving config file
+16:47:27 Saved config file successfully
+16:47:27 saveConfig: auto-save-60s
+16:47:27 Saving config file
+16:47:27 Saved config file successfully
+16:48:27 saveConfig: auto-save-60s
+16:48:27 Saving config file
+16:48:27 Saved config file successfully
+16:48:27 saveConfig: auto-save-60s
+16:48:27 Saving config file
+16:48:27 Saved config file successfully
+16:49:27 saveConfig: auto-save-60s
+16:49:27 Saving config file
+16:49:27 Saved config file successfully
+16:49:27 saveConfig: auto-save-60s
+16:49:27 Saving config file
+16:49:27 Saved config file successfully
+16:50:27 saveConfig: auto-save-60s
+16:50:27 Saving config file
+16:50:27 Saved config file successfully
+16:50:27 saveConfig: auto-save-60s
+16:50:27 Saving config file
+16:50:27 Saved config file successfully
+16:51:27 saveConfig: auto-save-60s
+16:51:27 Saving config file
+16:51:27 Saved config file successfully
+16:51:27 saveConfig: auto-save-60s
+16:51:27 Saving config file
+16:51:27 Saved config file successfully
+16:52:27 saveConfig: auto-save-60s
+16:52:27 Saving config file
+16:52:27 Saved config file successfully
+16:52:27 saveConfig: auto-save-60s
+16:52:27 Saving config file
+16:52:27 Saved config file successfully
+16:53:27 saveConfig: auto-save-60s
+16:53:27 Saving config file
+16:53:27 Saved config file successfully
+16:53:27 saveConfig: auto-save-60s
+16:53:27 Saving config file
+16:53:27 Saved config file successfully
+16:54:27 saveConfig: auto-save-60s
+16:54:27 Saving config file
+16:54:27 Saved config file successfully
+16:54:27 saveConfig: auto-save-60s
+16:54:27 Saving config file
+16:54:27 Saved config file successfully
+16:55:27 saveConfig: auto-save-60s
+16:55:27 Saving config file
+16:55:27 Saved config file successfully
+16:55:27 saveConfig: auto-save-60s
+16:55:27 Saving config file
+16:55:27 Saved config file successfully
+16:56:27 saveConfig: auto-save-60s
+16:56:27 Saving config file
+16:56:27 Saved config file successfully
+16:56:27 saveConfig: auto-save-60s
+16:56:27 Saving config file
+16:56:27 Saved config file successfully
+16:57:27 saveConfig: auto-save-60s
+16:57:27 Saving config file
+16:57:27 Saved config file successfully
+16:57:27 saveConfig: auto-save-60s
+16:57:27 Saving config file
+16:57:27 Saved config file successfully
+16:58:27 saveConfig: auto-save-60s
+16:58:27 Saving config file
+16:58:27 Saved config file successfully
+16:58:27 saveConfig: auto-save-60s
+16:58:27 Saving config file
+16:58:27 Saved config file successfully
+16:59:27 saveConfig: auto-save-60s
+16:59:27 Saving config file
+16:59:27 Saved config file successfully
+16:59:27 saveConfig: auto-save-60s
+16:59:27 Saving config file
+16:59:27 Saved config file successfully
+17:00:27 saveConfig: auto-save-60s
+17:00:27 Saving config file
+17:00:27 Saved config file successfully
+17:00:27 saveConfig: auto-save-60s
+17:00:27 Saving config file
+17:00:27 Saved config file successfully
+17:01:27 saveConfig: auto-save-60s
+17:01:27 Saving config file
+17:01:27 Saved config file successfully
+17:01:27 saveConfig: auto-save-60s
+17:01:27 Saving config file
+17:01:27 Saved config file successfully
+17:02:27 saveConfig: auto-save-60s
+17:02:27 Saving config file
+17:02:27 Saved config file successfully
+17:02:27 saveConfig: auto-save-60s
+17:02:27 Saving config file
+17:02:27 Saved config file successfully
+17:03:27 saveConfig: auto-save-60s
+17:03:27 Saving config file
+17:03:27 Saved config file successfully
+17:03:27 saveConfig: auto-save-60s
+17:03:27 Saving config file
+17:03:27 Saved config file successfully
+17:04:26 saveConfig: saving-data
+17:04:26 Saving sacks file
+17:04:26 Saved sacks file successfully
+17:04:26 saveConfig: saving-data
+17:04:26 Saving sacks file
+17:04:26 Saved sacks file successfully
+17:04:27 saveConfig: auto-save-60s
+17:04:27 Saving config file
+17:04:27 Saved config file successfully
+17:04:27 saveConfig: auto-save-60s
+17:04:27 Saving config file
+17:04:27 Saved config file successfully
+17:04:29 saveConfig: saving-data
+17:04:29 Saving sacks file
+17:04:29 Saved sacks file successfully
+17:04:29 saveConfig: saving-data
+17:04:29 Saving sacks file
+17:04:29 Saved sacks file successfully
+17:05:27 saveConfig: auto-save-60s
+17:05:27 Saving config file
+17:05:27 Saved config file successfully
+17:05:27 saveConfig: auto-save-60s
+17:05:27 Saving config file
+17:05:27 Saved config file successfully
+17:06:27 saveConfig: auto-save-60s
+17:06:27 Saving config file
+17:06:27 Saved config file successfully
+17:06:27 saveConfig: auto-save-60s
+17:06:27 Saving config file
+17:06:27 Saved config file successfully
+17:07:27 saveConfig: auto-save-60s
+17:07:27 Saving config file
+17:07:27 Saved config file successfully
+17:07:27 saveConfig: auto-save-60s
+17:07:27 Saving config file
+17:07:27 Saved config file successfully
+17:08:27 saveConfig: auto-save-60s
+17:08:27 Saving config file
+17:08:27 Saved config file successfully
+17:08:27 saveConfig: auto-save-60s
+17:08:27 Saving config file
+17:08:27 Saved config file successfully
+17:09:27 saveConfig: auto-save-60s
+17:09:27 Saving config file
+17:09:27 Saved config file successfully
+17:09:27 saveConfig: auto-save-60s
+17:09:27 Saving config file
+17:09:27 Saved config file successfully
+17:10:27 saveConfig: auto-save-60s
+17:10:27 Saving config file
+17:10:27 Saved config file successfully
+17:10:27 saveConfig: auto-save-60s
+17:10:27 Saving config file
+17:10:27 Saved config file successfully
+17:11:27 saveConfig: auto-save-60s
+17:11:27 Saving config file
+17:11:27 Saved config file successfully
+17:11:27 saveConfig: auto-save-60s
+17:11:27 Saving config file
+17:11:27 Saved config file successfully
+17:12:27 saveConfig: auto-save-60s
+17:12:27 Saving config file
+17:12:27 Saved config file successfully
+17:12:27 saveConfig: auto-save-60s
+17:12:27 Saving config file
+17:12:27 Saved config file successfully
+17:13:27 saveConfig: auto-save-60s
+17:13:27 Saving config file
+17:13:27 Saved config file successfully
+17:13:27 saveConfig: auto-save-60s
+17:13:27 Saving config file
+17:13:27 Saved config file successfully
+17:14:27 saveConfig: auto-save-60s
+17:14:27 Saving config file
+17:14:27 Saved config file successfully
+17:14:27 saveConfig: auto-save-60s
+17:14:27 Saving config file
+17:14:27 Saved config file successfully
+17:15:27 saveConfig: auto-save-60s
+17:15:27 Saving config file
+17:15:27 Saved config file successfully
+17:15:27 saveConfig: auto-save-60s
+17:15:27 Saving config file
+17:15:27 Saved config file successfully
+17:16:27 saveConfig: auto-save-60s
+17:16:27 Saving config file
+17:16:27 Saved config file successfully
+17:16:27 saveConfig: auto-save-60s
+17:16:27 Saving config file
+17:16:27 Saved config file successfully
+17:17:27 saveConfig: auto-save-60s
+17:17:27 Saving config file
+17:17:27 Saved config file successfully
+17:17:27 saveConfig: auto-save-60s
+17:17:27 Saving config file
+17:17:27 Saved config file successfully
+17:18:27 saveConfig: auto-save-60s
+17:18:27 Saving config file
+17:18:27 Saved config file successfully
+17:18:27 saveConfig: auto-save-60s
+17:18:27 Saving config file
+17:18:27 Saved config file successfully
+17:19:27 saveConfig: auto-save-60s
+17:19:27 Saving config file
+17:19:27 Saved config file successfully
+17:19:27 saveConfig: auto-save-60s
+17:19:27 Saving config file
+17:19:27 Saved config file successfully
+17:20:27 saveConfig: auto-save-60s
+17:20:27 Saving config file
+17:20:27 Saved config file successfully
+17:20:27 saveConfig: auto-save-60s
+17:20:27 Saving config file
+17:20:27 Saved config file successfully
+17:21:27 saveConfig: auto-save-60s
+17:21:27 Saving config file
+17:21:27 Saved config file successfully
+17:21:27 saveConfig: auto-save-60s
+17:21:27 Saving config file
+17:21:27 Saved config file successfully
+17:22:27 saveConfig: auto-save-60s
+17:22:27 Saving config file
+17:22:27 Saved config file successfully
+17:22:27 saveConfig: auto-save-60s
+17:22:27 Saving config file
+17:22:27 Saved config file successfully
+17:23:27 saveConfig: auto-save-60s
+17:23:27 Saving config file
+17:23:27 Saved config file successfully
+17:23:27 saveConfig: auto-save-60s
+17:23:27 Saving config file
+17:23:27 Saved config file successfully
+17:24:27 saveConfig: auto-save-60s
+17:24:27 Saving config file
+17:24:27 Saved config file successfully
+17:24:27 saveConfig: auto-save-60s
+17:24:27 Saving config file
+17:24:27 Saved config file successfully
+17:25:27 saveConfig: auto-save-60s
+17:25:27 Saving config file
+17:25:27 Saved config file successfully
+17:25:27 saveConfig: auto-save-60s
+17:25:27 Saving config file
+17:25:27 Saved config file successfully
+17:26:27 saveConfig: auto-save-60s
+17:26:27 Saving config file
+17:26:27 Saved config file successfully
+17:26:27 saveConfig: auto-save-60s
+17:26:27 Saving config file
+17:26:27 Saved config file successfully
+17:27:27 saveConfig: auto-save-60s
+17:27:27 Saving config file
+17:27:27 Saved config file successfully
+17:27:27 saveConfig: auto-save-60s
+17:27:27 Saving config file
+17:27:27 Saved config file successfully
+17:28:27 saveConfig: auto-save-60s
+17:28:27 Saving config file
+17:28:27 Saved config file successfully
+17:28:27 saveConfig: auto-save-60s
+17:28:27 Saving config file
+17:28:27 Saved config file successfully
+17:29:27 saveConfig: auto-save-60s
+17:29:27 Saving config file
+17:29:27 Saved config file successfully
+17:29:27 saveConfig: auto-save-60s
+17:29:27 Saving config file
+17:29:27 Saved config file successfully
+17:30:27 saveConfig: auto-save-60s
+17:30:27 Saving config file
+17:30:27 Saved config file successfully
+17:30:27 saveConfig: auto-save-60s
+17:30:27 Saving config file
+17:30:27 Saved config file successfully
+17:31:27 saveConfig: auto-save-60s
+17:31:27 Saving config file
+17:31:27 Saved config file successfully
+17:31:27 saveConfig: auto-save-60s
+17:31:27 Saving config file
+17:31:27 Saved config file successfully
+17:32:27 saveConfig: auto-save-60s
+17:32:27 Saving config file
+17:32:27 Saved config file successfully
+17:32:27 saveConfig: auto-save-60s
+17:32:27 Saving config file
+17:32:27 Saved config file successfully
+17:33:27 saveConfig: auto-save-60s
+17:33:27 Saving config file
+17:33:27 Saved config file successfully
+17:33:27 saveConfig: auto-save-60s
+17:33:27 Saving config file
+17:33:27 Saved config file successfully
+17:34:27 saveConfig: auto-save-60s
+17:34:27 Saving config file
+17:34:27 Saved config file successfully
+17:34:27 saveConfig: auto-save-60s
+17:34:27 Saving config file
+17:34:27 Saved config file successfully
+17:35:27 saveConfig: auto-save-60s
+17:35:27 Saving config file
+17:35:27 Saved config file successfully
+17:35:27 saveConfig: auto-save-60s
+17:35:27 Saving config file
+17:35:27 Saved config file successfully
+17:36:27 saveConfig: auto-save-60s
+17:36:27 Saving config file
+17:36:27 Saved config file successfully
+17:36:27 saveConfig: auto-save-60s
+17:36:27 Saving config file
+17:36:27 Saved config file successfully
+17:37:27 saveConfig: auto-save-60s
+17:37:27 Saving config file
+17:37:27 Saved config file successfully
+17:37:27 saveConfig: auto-save-60s
+17:37:27 Saving config file
+17:37:27 Saved config file successfully
+17:38:27 saveConfig: auto-save-60s
+17:38:27 Saving config file
+17:38:27 Saved config file successfully
+17:38:27 saveConfig: auto-save-60s
+17:38:27 Saving config file
+17:38:27 Saved config file successfully
+17:38:37 saveConfig: shutdown-hook
+17:38:37 Saving config file

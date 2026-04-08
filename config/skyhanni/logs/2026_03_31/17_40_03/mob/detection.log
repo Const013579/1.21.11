@@ -1,0 +1,18 @@
+17:44:49 `n182c8dr7l`113 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-6.5, y=145.0, z=-18.5)
+ DistanceC: 13.037269441144137
+Relative Position: LorenzVec(x=-6.024370517849095, y=-7.501533662024883, z=13.037269441144137)
+ }
+17:45:09 `n182c8dr7l`113 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-6.5, y=145.0, z=-18.5)
+ DistanceC: 17.400668723802617
+Relative Position: LorenzVec(x=-3.6426690065535094, y=-2.0, z=17.400668723802617)
+ }
+18:06:23 `Zombie`12424 missed {
+ is already Found: false).
+ Position: LorenzVec(x=232.90372721354166, y=94.0, z=684.152099609375)
+ DistanceC: 12.013797938263338
+Relative Position: LorenzVec(x=-2.1780289960313723, y=-77.0, z=-12.013797938263338)
+ }

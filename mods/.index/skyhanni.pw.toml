@@ -1,0 +1,17 @@
+filename = 'SkyHanni-7.14.0-mc1.21.11.jar'
+name = 'SkyHanni'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11', '1.21.11' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '7.14.0'
+
+[download]
+hash = 'b74f28d19bd162e1c08024b40e3ba31b16da5b39db45925969728508ecd9df8bb32bf0e3cc3930ed1df9aa415a31103f8b94b5f31dcb0b640d0ec24f7e54c4d8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/byNkmv5G/versions/7BuK5mAi/SkyHanni-7.14.0-mc1.21.11.jar'
+
+[update.modrinth]
+mod-id = 'byNkmv5G'
+version = '7BuK5mAi'

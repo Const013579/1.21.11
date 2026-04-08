@@ -1,0 +1,1728 @@
+21:39:18 `2e5bqul58k`44 missed {
+ is already Found: false).
+ Position: LorenzVec(x=475.5, y=106.0, z=513.5)
+ DistanceC: 18.90740788836996
+Relative Position: LorenzVec(x=-14.786390667644241, y=-3.0, z=18.90740788836996)
+ }
+21:40:32 `Magma Cube`203933 missed {
+ is already Found: false).
+ Position: LorenzVec(x=345.71875, y=39.004638671875, z=389.46875)
+ DistanceC: 21.01674949867055
+Relative Position: LorenzVec(x=21.01674949867055, y=-33.995361328125, z=-17.370813338834296)
+ }
+21:41:33 `2e5bqul58k`44 missed {
+ is already Found: false).
+ Position: LorenzVec(x=475.5, y=106.0, z=513.5)
+ DistanceC: 14.90470320116151
+Relative Position: LorenzVec(x=-12.66914038565642, y=-3.0, z=-14.90470320116151)
+ }
+21:42:42 `f2azan09rz`42 missed {
+ is already Found: false).
+ Position: LorenzVec(x=530.5, y=106.0, z=556.5)
+ DistanceC: 23.57732015187412
+Relative Position: LorenzVec(x=7.392417546264255, y=-3.0, z=23.57732015187412)
+ }
+21:45:21 `Bat`617890 missed {
+ is already Found: false).
+ Position: LorenzVec(x=485.07421875, y=62.52888997395833, z=371.960205078125)
+ DistanceC: 9.433891165872069
+Relative Position: LorenzVec(x=9.433891165872069, y=-14.006950651086228, z=7.64400383331548)
+ }
+21:46:26 `Bat`617890 missed {
+ is already Found: false).
+ Position: LorenzVec(x=467.4698079427083, y=70.57096354166667, z=378.674072265625)
+ DistanceC: 17.77157726530362
+Relative Position: LorenzVec(x=-7.230192045370757, y=11.25935233449406, z=17.77157726530362)
+ }
+21:46:57 `Bat`627601 missed {
+ is already Found: true).
+ Position: LorenzVec(x=475.3594835069444, y=57.024983723958336, z=377.5019259982639)
+ DistanceC: 15.928033638543354
+Relative Position: LorenzVec(x=-5.89718918765567, y=-10.975016276041664, z=15.928033638543354)
+ }
+21:46:57 `Bat`627603 missed {
+ is already Found: true).
+ Position: LorenzVec(x=482.9636501736111, y=56.072021484375, z=370.9394259982639)
+ DistanceC: 9.365533638543354
+Relative Position: LorenzVec(x=1.706977479011016, y=-11.927978515625, z=9.365533638543354)
+ }
+21:46:57 `Bat`627605 missed {
+ is already Found: true).
+ Position: LorenzVec(x=478.5157335069444, y=56.592854817708336, z=376.1303982204861)
+ DistanceC: 14.556505860765526
+Relative Position: LorenzVec(x=-2.7409391876556697, y=-11.407145182291664, z=14.556505860765526)
+ }
+21:46:57 `Bat`627607 missed {
+ is already Found: true).
+ Position: LorenzVec(x=486.0442165798611, y=58.22645399305555, z=370.8250596788194)
+ DistanceC: 9.25116731909884
+Relative Position: LorenzVec(x=4.787543885261016, y=-9.77354600694445, z=9.25116731909884)
+ }
+21:46:57 `Bat`627609 missed {
+ is already Found: false).
+ Position: LorenzVec(x=478.78271484375, y=54.56201171875, z=377.26220703125)
+ DistanceC: 15.68831467152944
+Relative Position: LorenzVec(x=-2.47395785085007, y=-13.43798828125, z=15.68831467152944)
+ }
+21:47:23 `Bat`629882 missed {
+ is already Found: false).
+ Position: LorenzVec(x=499.8483072916667, y=60.42919921875, z=380.4208984375)
+ DistanceC: 18.84700607777944
+Relative Position: LorenzVec(x=18.591634597066616, y=-7.57080078125, z=18.84700607777944)
+ }
+21:48:14 `Bat`627611 missed {
+ is already Found: false).
+ Position: LorenzVec(x=482.40771484375, y=56.509521484375, z=391.91845703125)
+ DistanceC: 20.454281107533063
+Relative Position: LorenzVec(x=-20.454281107533063, y=-1.4316784957885744, z=-8.118231370842466)
+ }
+21:48:16 `Bat`633525 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.9248046875, y=58.191975911458336, z=394.6855197482639)
+ DistanceC: 10.398696363147337
+Relative Position: LorenzVec(x=10.398696363147337, y=-1.0635667832916127, z=-4.903057663721654)
+ }
+21:48:16 `Bat`637638 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.244140625, y=58.733642578125, z=392.48583984375)
+ DistanceC: 8.718032300647337
+Relative Position: LorenzVec(x=8.718032300647337, y=-0.5219001166249484, z=-7.102737568235568)
+ }
+21:48:16 `Bat`629878 missed {
+ is already Found: false).
+ Position: LorenzVec(x=500.949951171875, y=62.789306640625, z=399.7646484375)
+ DistanceC: 7.669568862111873
+Relative Position: LorenzVec(x=7.669568862111873, y=6.151084466932211, z=0.1570942764258234)
+ }
+21:48:16 `Bat`629884 missed {
+ is already Found: false).
+ Position: LorenzVec(x=508.95597330729163, y=62.476318359375, z=402.021728515625)
+ DistanceC: 15.675590997528502
+Relative Position: LorenzVec(x=15.675590997528502, y=5.838096185682211, z=2.4141743545508234)
+ }
+21:48:16 `Bat`632650 missed {
+ is already Found: false).
+ Position: LorenzVec(x=511.622802734375, y=61.636962890625, z=402.2314453125)
+ DistanceC: 18.342420424611873
+Relative Position: LorenzVec(x=18.342420424611873, y=4.998740716932211, z=2.6238911514258234)
+ }
+21:48:16 `Bat`632654 missed {
+ is already Found: false).
+ Position: LorenzVec(x=505.2275390625, y=58.18310546875, z=399.47021484375)
+ DistanceC: 11.947156752736873
+Relative Position: LorenzVec(x=11.947156752736873, y=1.5448832950572111, z=-0.1373393173241766)
+ }
+21:48:16 `Bat`633517 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.2998046875, y=58.4453125, z=397.327880859375)
+ DistanceC: 10.019422377736873
+Relative Position: LorenzVec(x=10.019422377736873, y=1.8070903263072111, z=-2.2796733016991766)
+ }
+21:48:16 `Bat`633521 missed {
+ is already Found: false).
+ Position: LorenzVec(x=511.1748046875, y=60.202392578125, z=386.819580078125)
+ DistanceC: 17.894422377736873
+Relative Position: LorenzVec(x=17.894422377736873, y=3.564170404432211, z=-12.787974082949177)
+ }
+21:48:16 `Bat`633523 missed {
+ is already Found: false).
+ Position: LorenzVec(x=495.9560546875, y=56.1328125, z=397.515380859375)
+ DistanceC: 2.6756723777368734
+Relative Position: LorenzVec(x=2.6756723777368734, y=-0.5054096736927889, z=-2.0921733016991766)
+ }
+21:48:16 `Bat`633527 missed {
+ is already Found: false).
+ Position: LorenzVec(x=500.692626953125, y=56.647705078125, z=396.785400390625)
+ DistanceC: 7.412244643361873
+Relative Position: LorenzVec(x=7.412244643361873, y=0.009482904432211114, z=-2.8221537704491766)
+ }
+21:48:16 `Bat`634575 missed {
+ is already Found: false).
+ Position: LorenzVec(x=510.017578125, y=60.796142578125, z=403.71435546875)
+ DistanceC: 16.737195815236873
+Relative Position: LorenzVec(x=16.737195815236873, y=4.157920404432211, z=4.106801307675823)
+ }
+21:48:16 `Bat`634577 missed {
+ is already Found: false).
+ Position: LorenzVec(x=505.81884765625, y=59.014892578125, z=403.54638671875)
+ DistanceC: 12.538465346486873
+Relative Position: LorenzVec(x=12.538465346486873, y=2.376670404432211, z=3.9388325576758234)
+ }
+21:48:16 `Bat`634579 missed {
+ is already Found: false).
+ Position: LorenzVec(x=506.35009765625, y=59.733642578125, z=401.881591796875)
+ DistanceC: 13.069715346486873
+Relative Position: LorenzVec(x=13.069715346486873, y=3.095420404432211, z=2.2740376358008234)
+ }
+21:48:16 `Bat`634581 missed {
+ is already Found: false).
+ Position: LorenzVec(x=505.341552734375, y=59.5703125, z=400.631591796875)
+ DistanceC: 12.061170424611873
+Relative Position: LorenzVec(x=12.061170424611873, y=2.932090326307211, z=1.0240376358008234)
+ }
+21:48:16 `Bat`634583 missed {
+ is already Found: false).
+ Position: LorenzVec(x=506.78946940104163, y=60.68155924479167, z=399.42325846354163)
+ DistanceC: 13.509087091278502
+Relative Position: LorenzVec(x=13.509087091278502, y=4.0433370710988825, z=-0.18429569753254782)
+ }
+21:48:16 `Bat`634585 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.91259765625, y=61.014892578125, z=395.787841796875)
+ DistanceC: 9.632215346486873
+Relative Position: LorenzVec(x=9.632215346486873, y=4.376670404432211, z=-3.8197123641991766)
+ }
+21:48:16 `Bat`637517 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.2400002479553, y=57.84391276041667, z=399.4900002479553)
+ DistanceC: 8.959617938192196
+Relative Position: LorenzVec(x=8.959617938192196, y=1.2056905867238825, z=-0.11755391311885433)
+ }
+21:48:16 `Bat`637519 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.2400002479553, y=57.84391276041667, z=399.4900002479553)
+ DistanceC: 8.959617938192196
+Relative Position: LorenzVec(x=8.959617938192196, y=1.2056905867238825, z=-0.11755391311885433)
+ }
+21:48:16 `Bat`637521 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.2400002479553, y=57.84391276041667, z=399.4900002479553)
+ DistanceC: 8.959617938192196
+Relative Position: LorenzVec(x=8.959617938192196, y=1.2056905867238825, z=-0.11755391311885433)
+ }
+21:48:16 `Bat`637523 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.2400002479553, y=57.84391276041667, z=399.4900002479553)
+ DistanceC: 8.959617938192196
+Relative Position: LorenzVec(x=8.959617938192196, y=1.2056905867238825, z=-0.11755391311885433)
+ }
+21:48:16 `Bat`637525 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.2400002479553, y=57.84391276041667, z=399.4900002479553)
+ DistanceC: 8.959617938192196
+Relative Position: LorenzVec(x=8.959617938192196, y=1.2056905867238825, z=-0.11755391311885433)
+ }
+21:48:16 `Bat`637527 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.71435546875, y=57.83935546875, z=396.05810546875)
+ DistanceC: 9.433973158986873
+Relative Position: LorenzVec(x=9.433973158986873, y=1.2011332950572111, z=-3.5494486923241766)
+ }
+21:48:16 `Bat`637636 missed {
+ is already Found: false).
+ Position: LorenzVec(x=501.074462890625, y=58.585205078125, z=398.45166015625)
+ DistanceC: 7.794080580861873
+Relative Position: LorenzVec(x=7.794080580861873, y=1.9469829044322111, z=-1.1558940048241766)
+ }
+21:48:16 `Bat`637640 missed {
+ is already Found: false).
+ Position: LorenzVec(x=501.900390625, y=56.6640625, z=395.98583984375)
+ DistanceC: 8.620008315236873
+Relative Position: LorenzVec(x=8.620008315236873, y=0.025840326307211114, z=-3.6217143173241766)
+ }
+21:48:16 `Bat`637642 missed {
+ is already Found: false).
+ Position: LorenzVec(x=502.587890625, y=56.98697916666667, z=397.26497395833337)
+ DistanceC: 9.307508315236873
+Relative Position: LorenzVec(x=9.307508315236873, y=0.3487569929738825, z=-2.3425802027408054)
+ }
+21:48:16 `Bat`637644 missed {
+ is already Found: false).
+ Position: LorenzVec(x=501.712890625, y=58.483642578125, z=396.744140625)
+ DistanceC: 8.432508315236873
+Relative Position: LorenzVec(x=8.432508315236873, y=1.8454204044322111, z=-2.8634135360741766)
+ }
+21:48:16 `Bat`637646 missed {
+ is already Found: false).
+ Position: LorenzVec(x=504.23583984375, y=58.4765625, z=399.400390625)
+ DistanceC: 10.955457533986873
+Relative Position: LorenzVec(x=10.955457533986873, y=1.8383403263072111, z=-0.2071635360741766)
+ }
+21:48:16 `Bat`639052 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.9995659722222, y=58.03531901041667, z=402.64217122395837)
+ DistanceC: 10.719183662459045
+Relative Position: LorenzVec(x=10.719183662459045, y=1.3970968367238825, z=3.0346170628841946)
+ }
+21:48:16 `Bat`639054 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.9995659722222, y=58.03531901041667, z=402.64217122395837)
+ DistanceC: 10.719183662459045
+Relative Position: LorenzVec(x=10.719183662459045, y=1.3970968367238825, z=3.0346170628841946)
+ }
+21:48:16 `Bat`639056 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.9995659722222, y=58.03531901041667, z=402.64217122395837)
+ DistanceC: 10.719183662459045
+Relative Position: LorenzVec(x=10.719183662459045, y=1.3970968367238825, z=3.0346170628841946)
+ }
+21:48:16 `Bat`639058 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.9995659722222, y=58.03531901041667, z=402.64217122395837)
+ DistanceC: 10.719183662459045
+Relative Position: LorenzVec(x=10.719183662459045, y=1.3970968367238825, z=3.0346170628841946)
+ }
+21:48:16 `Bat`639060 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.9995659722222, y=58.03531901041667, z=402.64217122395837)
+ DistanceC: 10.719183662459045
+Relative Position: LorenzVec(x=10.719183662459045, y=1.3970968367238825, z=3.0346170628841946)
+ }
+21:48:16 `Bat`639062 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.9995659722222, y=58.03531901041667, z=402.64217122395837)
+ DistanceC: 10.719183662459045
+Relative Position: LorenzVec(x=10.719183662459045, y=1.3970968367238825, z=3.0346170628841946)
+ }
+21:48:16 `Bat`640568 missed {
+ is already Found: false).
+ Position: LorenzVec(x=503.390625, y=60.445068359375, z=404.015625)
+ DistanceC: 10.110242690236873
+Relative Position: LorenzVec(x=10.110242690236873, y=3.806846185682211, z=4.408070838925823)
+ }
+21:48:16 `Bat`640570 missed {
+ is already Found: false).
+ Position: LorenzVec(x=509.3767361111111, y=61.86173502604167, z=398.3315972222222)
+ DistanceC: 16.09635380134796
+Relative Position: LorenzVec(x=16.09635380134796, y=5.2235128523488825, z=-1.275956938852005)
+ }
+21:48:16 `Bat`640574 missed {
+ is already Found: true).
+ Position: LorenzVec(x=494.18310546875, y=58.554931640625, z=402.515625)
+ DistanceC: 2.9080708389258234
+Relative Position: LorenzVec(x=0.9027231589868734, y=1.9167094669322111, z=2.9080708389258234)
+ }
+21:53:03 `jj7o2u3d60`42 missed {
+ is already Found: false).
+ Position: LorenzVec(x=530.5, y=106.0, z=556.5)
+ DistanceC: 21.060415569979682
+Relative Position: LorenzVec(x=21.060415569979682, y=0.0, z=11.012939108256319)
+ }
+21:57:49 `86rb3s50te`51 missed {
+ is already Found: false).
+ Position: LorenzVec(x=599.5, y=89.0, z=355.5)
+ DistanceC: 18.598768516488235
+Relative Position: LorenzVec(x=-18.598768516488235, y=20.0, z=-6.794600227909882)
+ }
+22:01:26 `Bat`467858 missed {
+ is already Found: false).
+ Position: LorenzVec(x=342.072998046875, y=50.54833984375, z=772.80419921875)
+ DistanceC: 9.90850617714375
+Relative Position: LorenzVec(x=9.90850617714375, y=0.54833984375, z=-2.7931861906839686)
+ }
+22:01:27 `Bat`468010 missed {
+ is already Found: false).
+ Position: LorenzVec(x=344.187744140625, y=50.170166015625, z=770.374755859375)
+ DistanceC: 12.02325227089375
+Relative Position: LorenzVec(x=12.02325227089375, y=0.170166015625, z=-5.222629550058969)
+ }
+22:01:27 `Bat`468501 missed {
+ is already Found: false).
+ Position: LorenzVec(x=345.87158203125, y=51.8583984375, z=770.5791015625)
+ DistanceC: 13.70709016151875
+Relative Position: LorenzVec(x=13.70709016151875, y=1.8583984375, z=-5.018283846933969)
+ }
+22:01:27 `Bat`467860 missed {
+ is already Found: false).
+ Position: LorenzVec(x=346.541748046875, y=50.13232421875, z=764.99169921875)
+ DistanceC: 14.37725617714375
+Relative Position: LorenzVec(x=14.37725617714375, y=0.13232421875, z=-10.605686190683969)
+ }
+22:01:27 `Bat`468006 missed {
+ is already Found: false).
+ Position: LorenzVec(x=346.354736328125, y=51.451416015625, z=765.562255859375)
+ DistanceC: 14.19024445839375
+Relative Position: LorenzVec(x=14.19024445839375, y=1.451416015625, z=-10.035129550058969)
+ }
+22:01:27 `Bat`468012 missed {
+ is already Found: false).
+ Position: LorenzVec(x=346.635986328125, y=50.263916015625, z=772.718505859375)
+ DistanceC: 14.47149445839375
+Relative Position: LorenzVec(x=14.47149445839375, y=0.263916015625, z=-2.8788795500589686)
+ }
+22:01:27 `Bat`467852 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.18780921232155, y=50.216796875, z=767.6894105677261)
+ DistanceC: 15.023317342590303
+Relative Position: LorenzVec(x=15.023317342590303, y=0.216796875, z=-7.907974841707869)
+ }
+22:01:27 `Bat`467854 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.18780921232155, y=50.216796875, z=767.6894105677261)
+ DistanceC: 15.023317342590303
+Relative Position: LorenzVec(x=15.023317342590303, y=0.216796875, z=-7.907974841707869)
+ }
+22:01:27 `Bat`468002 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.3233235677083, y=49.536783854166664, z=766.541259765625)
+ DistanceC: 15.158831697977064
+Relative Position: LorenzVec(x=15.158831697977064, y=-0.4632161458333357, z=-9.056125643808969)
+ }
+22:01:27 `Bat`468004 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.3233235677083, y=49.536783854166664, z=766.541259765625)
+ DistanceC: 15.158831697977064
+Relative Position: LorenzVec(x=15.158831697977064, y=-0.4632161458333357, z=-9.056125643808969)
+ }
+22:01:27 `Bat`468497 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.68408203125, y=51.5771484375, z=771.90966796875)
+ DistanceC: 15.51959016151875
+Relative Position: LorenzVec(x=15.51959016151875, y=1.5771484375, z=-3.6877174406839686)
+ }
+22:01:27 `Bat`467862 missed {
+ is already Found: false).
+ Position: LorenzVec(x=348.985595703125, y=49.627197265625, z=765.8916015625)
+ DistanceC: 16.82110383339375
+Relative Position: LorenzVec(x=16.82110383339375, y=-0.372802734375, z=-9.705783846933969)
+ }
+22:01:27 `Bat`468493 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.2400002479553, y=52.00146484375, z=767.3224997520447)
+ DistanceC: 17.07550837822407
+Relative Position: LorenzVec(x=17.07550837822407, y=2.00146484375, z=-8.27488565738929)
+ }
+22:01:27 `Bat`468495 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.2400002479553, y=52.00146484375, z=767.3224997520447)
+ DistanceC: 17.07550837822407
+Relative Position: LorenzVec(x=17.07550837822407, y=2.00146484375, z=-8.27488565738929)
+ }
+22:01:27 `Bat`468499 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.24658203125, y=55.467529296875, z=766.7353515625)
+ DistanceC: 15.08209016151875
+Relative Position: LorenzVec(x=15.08209016151875, y=5.467529296875, z=-8.862033846933969)
+ }
+22:01:28 `Bat`468730 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.4900002479553, y=52.62451171875, z=767.3224997520447)
+ DistanceC: 17.32550837822407
+Relative Position: LorenzVec(x=17.32550837822407, y=2.62451171875, z=-8.27488565738929)
+ }
+22:01:28 `Bat`468732 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.4900002479553, y=52.62451171875, z=767.3224997520447)
+ DistanceC: 17.32550837822407
+Relative Position: LorenzVec(x=17.32550837822407, y=2.62451171875, z=-8.27488565738929)
+ }
+22:01:28 `Bat`468734 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.205322265625, y=53.7998046875, z=767.319580078125)
+ DistanceC: 15.04083039589375
+Relative Position: LorenzVec(x=15.04083039589375, y=3.7998046875, z=-8.277805331308969)
+ }
+22:01:28 `Bat`468740 missed {
+ is already Found: false).
+ Position: LorenzVec(x=337.205322265625, y=53.7998046875, z=769.481689453125)
+ DistanceC: 6.115695956308969
+Relative Position: LorenzVec(x=5.0408303958937495, y=3.7998046875, z=-6.115695956308969)
+ }
+22:01:29 `Bat`468503 missed {
+ is already Found: true).
+ Position: LorenzVec(x=343.26806640625, y=49.561279296875, z=780.7685546875)
+ DistanceC: 11.10357453651875
+Relative Position: LorenzVec(x=11.10357453651875, y=-0.438720703125, z=5.171169278066031)
+ }
+22:01:29 `Bat`467856 missed {
+ is already Found: false).
+ Position: LorenzVec(x=350.63582356770837, y=49.56982421875, z=764.2413736979167)
+ DistanceC: 18.47133169797712
+Relative Position: LorenzVec(x=18.47133169797712, y=-0.43017578125, z=-11.356011711517226)
+ }
+22:01:30 `Bat`468736 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.1880696614583, y=51.5400390625, z=767.5410970052084)
+ DistanceC: 15.023577791727064
+Relative Position: LorenzVec(x=15.023577791727064, y=1.5400390625, z=-8.056288404225597)
+ }
+22:01:30 `Bat`468738 missed {
+ is already Found: true).
+ Position: LorenzVec(x=340.229736328125, y=58.5185546875, z=778.281005859375)
+ DistanceC: 8.06524445839375
+Relative Position: LorenzVec(x=8.06524445839375, y=8.5185546875, z=2.6836204499410314)
+ }
+22:01:30 `Bat`468008 missed {
+ is already Found: false).
+ Position: LorenzVec(x=352.975341796875, y=50.36279296875, z=773.432861328125)
+ DistanceC: 20.81084992714375
+Relative Position: LorenzVec(x=20.81084992714375, y=0.36279296875, z=-2.1645240813089686)
+ }
+22:01:34 `Bat`469287 missed {
+ is already Found: true).
+ Position: LorenzVec(x=350.6220974392361, y=53.84906684027778, z=773.4476725260416)
+ DistanceC: 18.457605569504835
+Relative Position: LorenzVec(x=18.457605569504835, y=3.8490668402777786, z=-2.14971288339234)
+ }
+22:01:34 `Bat`469289 missed {
+ is already Found: true).
+ Position: LorenzVec(x=348.63251410590277, y=52.7587890625, z=771.5414225260416)
+ DistanceC: 16.46802223617152
+Relative Position: LorenzVec(x=16.46802223617152, y=2.7587890625, z=-4.05596288339234)
+ }
+22:01:34 `Bat`469291 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.75056966145837, y=52.0712890625, z=765.3539225260417)
+ DistanceC: 17.58607779172712
+Relative Position: LorenzVec(x=17.58607779172712, y=2.0712890625, z=-10.243462883392226)
+ }
+22:01:34 `Bat`469293 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.52107747395837, y=53.1123046875, z=767.8643391927083)
+ DistanceC: 17.35658560422712
+Relative Position: LorenzVec(x=17.35658560422712, y=3.1123046875, z=-7.733046216725711)
+ }
+22:01:34 `Bat`469295 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.323486328125, y=50.4775390625, z=765.187255859375)
+ DistanceC: 17.15899445839375
+Relative Position: LorenzVec(x=17.15899445839375, y=0.4775390625, z=-10.410129550058969)
+ }
+22:01:36 `Bat`469553 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.4900002479553, y=53.020751953125, z=767.3224997520447)
+ DistanceC: 17.32550837822407
+Relative Position: LorenzVec(x=17.32550837822407, y=3.020751953125, z=-8.27488565738929)
+ }
+22:01:36 `Bat`469555 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.4900002479553, y=53.020751953125, z=767.3224997520447)
+ DistanceC: 17.32550837822407
+Relative Position: LorenzVec(x=17.32550837822407, y=3.020751953125, z=-8.27488565738929)
+ }
+22:01:36 `Bat`469557 missed {
+ is already Found: false).
+ Position: LorenzVec(x=350.410400390625, y=51.97021484375, z=767.997802734375)
+ DistanceC: 18.24590852089375
+Relative Position: LorenzVec(x=18.24590852089375, y=1.97021484375, z=-7.599582675058969)
+ }
+22:01:36 `Bat`469561 missed {
+ is already Found: false).
+ Position: LorenzVec(x=346.604736328125, y=53.123779296875, z=765.093505859375)
+ DistanceC: 14.44024445839375
+Relative Position: LorenzVec(x=14.44024445839375, y=3.123779296875, z=-10.503879550058969)
+ }
+22:01:36 `Bat`469563 missed {
+ is already Found: true).
+ Position: LorenzVec(x=353.437744140625, y=55.508544921875, z=763.218505859375)
+ DistanceC: 21.27325227089375
+Relative Position: LorenzVec(x=21.27325227089375, y=5.508544921875, z=-12.378879550058969)
+ }
+22:01:43 `Bat`470443 missed {
+ is already Found: false).
+ Position: LorenzVec(x=348.5166015625, y=52.639892578125, z=768.2958984375)
+ DistanceC: 16.35210969276875
+Relative Position: LorenzVec(x=16.35210969276875, y=2.639892578125, z=-7.301486971933969)
+ }
+22:01:43 `Bat`470445 missed {
+ is already Found: false).
+ Position: LorenzVec(x=348.49576822916663, y=52.21256510416667, z=768.3167317708333)
+ DistanceC: 16.33127635943538
+Relative Position: LorenzVec(x=16.33127635943538, y=2.2125651041666714, z=-7.280653638600711)
+ }
+22:01:43 `Bat`470447 missed {
+ is already Found: false).
+ Position: LorenzVec(x=350.15869140625, y=50.5126953125, z=769.06005859375)
+ DistanceC: 17.99419953651875
+Relative Position: LorenzVec(x=17.99419953651875, y=0.5126953125, z=-6.537326815683969)
+ }
+22:01:43 `Bat`470449 missed {
+ is already Found: false).
+ Position: LorenzVec(x=353.198486328125, y=53.3349609375, z=760.531005859375)
+ DistanceC: 21.03399445839375
+Relative Position: LorenzVec(x=21.03399445839375, y=3.3349609375, z=-15.066379550058969)
+ }
+22:01:43 `Bat`470451 missed {
+ is already Found: false).
+ Position: LorenzVec(x=354.0712890625, y=52.632568359375, z=767.1162109375)
+ DistanceC: 21.90679719276875
+Relative Position: LorenzVec(x=21.90679719276875, y=2.632568359375, z=-8.481174471933969)
+ }
+22:01:43 `Bat`470453 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.167236328125, y=52.163818359375, z=770.468505859375)
+ DistanceC: 15.00274445839375
+Relative Position: LorenzVec(x=15.00274445839375, y=2.163818359375, z=-5.128879550058969)
+ }
+22:01:54 `Bat`471843 missed {
+ is already Found: true).
+ Position: LorenzVec(x=351.667236328125, y=56.23583984375, z=767.4785970052084)
+ DistanceC: 19.50274445839375
+Relative Position: LorenzVec(x=19.50274445839375, y=6.23583984375, z=-8.118788404225597)
+ }
+22:01:54 `Bat`471845 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.70549105420525, y=52.21309859664352, z=769.4804657359182)
+ DistanceC: 17.540999184474003
+Relative Position: LorenzVec(x=17.540999184474003, y=2.213098596643519, z=-6.116919673515781)
+ }
+22:01:54 `Bat`471847 missed {
+ is already Found: true).
+ Position: LorenzVec(x=341.017822265625, y=56.132080078125, z=772.444580078125)
+ DistanceC: 8.85333039589375
+Relative Position: LorenzVec(x=8.85333039589375, y=6.132080078125, z=-3.1528053313089686)
+ }
+22:01:54 `Bat`471849 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.343994140625, y=51.61124674479167, z=771.489013671875)
+ DistanceC: 15.17950227089375
+Relative Position: LorenzVec(x=15.17950227089375, y=1.6112467447916714, z=-4.108371737558969)
+ }
+22:01:54 `Bat`471851 missed {
+ is already Found: true).
+ Position: LorenzVec(x=337.5630696614583, y=55.475423177083336, z=784.3851725260416)
+ DistanceC: 8.78778711660766
+Relative Position: LorenzVec(x=5.398577791727064, y=5.475423177083336, z=8.78778711660766)
+ }
+22:01:54 `Bat`471853 missed {
+ is already Found: false).
+ Position: LorenzVec(x=351.20857747395837, y=52.569580078125, z=769.957763671875)
+ DistanceC: 19.04408560422712
+Relative Position: LorenzVec(x=19.04408560422712, y=2.569580078125, z=-5.639621737558969)
+ }
+22:01:55 `Bat`471915 missed {
+ is already Found: false).
+ Position: LorenzVec(x=344.861572265625, y=52.75439453125, z=774.069580078125)
+ DistanceC: 12.69708039589375
+Relative Position: LorenzVec(x=12.69708039589375, y=2.75439453125, z=-1.5278053313089686)
+ }
+22:01:55 `Bat`471917 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.987060546875, y=54.59814453125, z=765.044677734375)
+ DistanceC: 15.82256867714375
+Relative Position: LorenzVec(x=15.82256867714375, y=4.59814453125, z=-10.552707675058969)
+ }
+22:01:55 `Bat`471921 missed {
+ is already Found: false).
+ Position: LorenzVec(x=344.83357747395837, y=51.95231119791667, z=767.8643391927083)
+ DistanceC: 12.66908560422712
+Relative Position: LorenzVec(x=12.66908560422712, y=1.9523111979166714, z=-7.733046216725711)
+ }
+22:01:55 `Bat`471923 missed {
+ is already Found: true).
+ Position: LorenzVec(x=350.794677734375, y=52.499267578125, z=768.434814453125)
+ DistanceC: 18.63018586464375
+Relative Position: LorenzVec(x=18.63018586464375, y=2.499267578125, z=-7.162570956308969)
+ }
+22:01:55 `Bat`471925 missed {
+ is already Found: false).
+ Position: LorenzVec(x=344.95857747395837, y=51.95231119791667, z=770.906005859375)
+ DistanceC: 12.79408560422712
+Relative Position: LorenzVec(x=12.79408560422712, y=1.9523111979166714, z=-4.691379550058969)
+ }
+22:02:01 `Bat`472859 missed {
+ is already Found: false).
+ Position: LorenzVec(x=351.841552734375, y=49.89306640625, z=775.870849609375)
+ DistanceC: 19.67706086464375
+Relative Position: LorenzVec(x=19.67706086464375, y=-0.10693359375, z=0.27346419994103144)
+ }
+22:02:01 `Bat`472863 missed {
+ is already Found: false).
+ Position: LorenzVec(x=351.573486328125, y=50.14306640625, z=774.337158203125)
+ DistanceC: 19.40899445839375
+Relative Position: LorenzVec(x=19.40899445839375, y=0.14306640625, z=-1.2602272063089686)
+ }
+22:02:01 `Bat`472865 missed {
+ is already Found: true).
+ Position: LorenzVec(x=353.750244140625, y=48.36140950520833, z=776.4937337239583)
+ DistanceC: 21.58575227089375
+Relative Position: LorenzVec(x=21.58575227089375, y=-1.6385904947916714, z=0.896348314524289)
+ }
+22:02:01 `Bat`472867 missed {
+ is already Found: false).
+ Position: LorenzVec(x=347.875244140625, y=50.809326171875, z=773.837158203125)
+ DistanceC: 15.71075227089375
+Relative Position: LorenzVec(x=15.71075227089375, y=0.809326171875, z=-1.7602272063089686)
+ }
+22:02:01 `Bat`472869 missed {
+ is already Found: false).
+ Position: LorenzVec(x=346.125244140625, y=50.01806640625, z=775.212158203125)
+ DistanceC: 13.96075227089375
+Relative Position: LorenzVec(x=13.96075227089375, y=0.01806640625, z=-0.38522720630896856)
+ }
+22:02:03 `Bat`469559 missed {
+ is already Found: false).
+ Position: LorenzVec(x=348.906494140625, y=56.467529296875, z=751.457763671875)
+ DistanceC: 15.970961907962419
+Relative Position: LorenzVec(x=14.386066484586138, y=-7.454070701599122, z=-15.970961907962419)
+ }
+22:02:06 `Bat`473445 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.24576822916663, y=51.285400390625, z=775.4099934895833)
+ DistanceC: 19.909993489583258
+Relative Position: LorenzVec(x=16.74576822916663, y=-11.714599609375, z=19.909993489583258)
+ }
+22:02:06 `Bat`473449 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.24576822916663, y=51.285400390625, z=775.4099934895833)
+ DistanceC: 19.909993489583258
+Relative Position: LorenzVec(x=16.74576822916663, y=-11.714599609375, z=19.909993489583258)
+ }
+22:03:49 `Bat`472861 missed {
+ is already Found: false).
+ Position: LorenzVec(x=355.260986328125, y=48.45556640625, z=773.274658203125)
+ DistanceC: 21.693739435810244
+Relative Position: LorenzVec(x=21.693739435810244, y=-14.54443359375, z=15.174783251750341)
+ }
+22:03:49 `Bat`469285 missed {
+ is already Found: false).
+ Position: LorenzVec(x=355.343994140625, y=54.0712890625, z=769.520263671875)
+ DistanceC: 21.74312995381655
+Relative Position: LorenzVec(x=21.74312995381655, y=-8.9287109375, z=11.377478012044776)
+ }
+22:03:50 `Bat`473443 missed {
+ is already Found: false).
+ Position: LorenzVec(x=355.979736328125, y=51.88134765625, z=769.9677734375)
+ DistanceC: 21.397980672532015
+Relative Position: LorenzVec(x=21.397980672532015, y=-11.11865234375, z=11.310204389725868)
+ }
+22:03:52 `Bat`473447 missed {
+ is already Found: false).
+ Position: LorenzVec(x=350.667236328125, y=50.35546875, z=781.23828125)
+ DistanceC: 21.38722550373643
+Relative Position: LorenzVec(x=12.068631552484419, y=-12.64453125, z=21.38722550373643)
+ }
+22:03:57 `Bat`473441 missed {
+ is already Found: false).
+ Position: LorenzVec(x=360.448486328125, y=56.44921875, z=774.2490234375)
+ DistanceC: 21.153135324344532
+Relative Position: LorenzVec(x=21.153135324344532, y=-6.55078125, z=11.95464407327404)
+ }
+22:03:58 `Bat`473439 missed {
+ is already Found: false).
+ Position: LorenzVec(x=356.417236328125, y=53.01171875, z=783.3115234375)
+ DistanceC: 21.01314216436913
+Relative Position: LorenzVec(x=17.119053248841396, y=-9.98828125, z=21.01314216436913)
+ }
+22:04:32 `Bat`478139 missed {
+ is already Found: false).
+ Position: LorenzVec(x=334.5743815104167, y=52.0947265625, z=780.65771484375)
+ DistanceC: 18.35933357061913
+Relative Position: LorenzVec(x=-4.723801568866918, y=-10.9052734375, z=18.35933357061913)
+ }
+22:04:32 `Bat`478143 missed {
+ is already Found: true).
+ Position: LorenzVec(x=324.245361328125, y=52.2509765625, z=771.50146484375)
+ DistanceC: 15.052821751158604
+Relative Position: LorenzVec(x=-15.052821751158604, y=-10.7490234375, z=9.203083570619128)
+ }
+22:04:32 `Bat`478145 missed {
+ is already Found: true).
+ Position: LorenzVec(x=339.75390625, y=57.042236328125, z=776.4306640625)
+ DistanceC: 14.132282789369128
+Relative Position: LorenzVec(x=0.45572317071639645, y=-5.957763671875, z=14.132282789369128)
+ }
+22:04:32 `Bat`478149 missed {
+ is already Found: true).
+ Position: LorenzVec(x=335.3994140625, y=51.568115234375, z=771.78515625)
+ DistanceC: 9.486774976869128
+Relative Position: LorenzVec(x=-3.8987690167836035, y=-11.431884765625, z=9.486774976869128)
+ }
+22:04:38 `Bat`478678 missed {
+ is already Found: true).
+ Position: LorenzVec(x=320.4267578125, y=51.6123046875, z=782.062744140625)
+ DistanceC: 19.76436286749413
+Relative Position: LorenzVec(x=-18.871425266783604, y=-11.3876953125, z=19.76436286749413)
+ }
+22:04:40 `Bat`478676 missed {
+ is already Found: true).
+ Position: LorenzVec(x=336.59375, y=53.60188802083333, z=781.1356608072917)
+ DistanceC: 18.83727953416087
+Relative Position: LorenzVec(x=-2.7044330792836035, y=-9.398111979166671, z=18.83727953416087)
+ }
+22:04:42 `Bat`478680 missed {
+ is already Found: true).
+ Position: LorenzVec(x=335.17985026041663, y=50.35346137152777, z=782.7574055989583)
+ DistanceC: 20.459024325827386
+Relative Position: LorenzVec(x=-4.118332818866975, y=-12.646538628472229, z=20.459024325827386)
+ }
+22:04:43 `Bat`478682 missed {
+ is already Found: true).
+ Position: LorenzVec(x=323.76124855324076, y=50.188693576388886, z=776.042236328125)
+ DistanceC: 15.536934526042842
+Relative Position: LorenzVec(x=-15.536934526042842, y=-12.811306423611114, z=13.743855054994128)
+ }
+22:04:44 `Bat`479585 missed {
+ is already Found: true).
+ Position: LorenzVec(x=335.53173828125, y=53.6123046875, z=774.406494140625)
+ DistanceC: 12.108112867494128
+Relative Position: LorenzVec(x=-3.7664447980336035, y=-9.3876953125, z=12.108112867494128)
+ }
+22:04:55 `Bat`481260 missed {
+ is already Found: false).
+ Position: LorenzVec(x=322.206298828125, y=50.1982421875, z=781.055908203125)
+ DistanceC: 18.75752692999413
+Relative Position: LorenzVec(x=-17.091884251158604, y=-12.8017578125, z=18.75752692999413)
+ }
+22:04:55 `Bat`481264 missed {
+ is already Found: false).
+ Position: LorenzVec(x=324.893798828125, y=50.020751953125, z=782.930908203125)
+ DistanceC: 20.63252692999413
+Relative Position: LorenzVec(x=-14.404384251158604, y=-12.979248046875, z=20.63252692999413)
+ }
+22:05:13 `Bat`483758 missed {
+ is already Found: true).
+ Position: LorenzVec(x=332.895263671875, y=53.43212890625, z=773.468994140625)
+ DistanceC: 11.170612867494128
+Relative Position: LorenzVec(x=-6.4029194074086035, y=-9.56787109375, z=11.170612867494128)
+ }
+22:05:31 `Bat`486125 missed {
+ is already Found: true).
+ Position: LorenzVec(x=328.8916015625, y=52.67333984375, z=769.27783203125)
+ DistanceC: 8.873362619623776
+Relative Position: LorenzVec(x=-8.873362619623776, y=-12.267860136413574, z=8.317232934756476)
+ }
+22:05:33 `Bat`486119 missed {
+ is already Found: true).
+ Position: LorenzVec(x=328.2353515625, y=51.7822265625, z=778.34033203125)
+ DistanceC: 17.379732934756476
+Relative Position: LorenzVec(x=-9.529612619623776, y=-13.158973417663574, z=17.379732934756476)
+ }
+22:08:18 `86rb3s50te`51 missed {
+ is already Found: false).
+ Position: LorenzVec(x=599.5, y=89.0, z=355.5)
+ DistanceC: 17.85153508805422
+Relative Position: LorenzVec(x=-17.85153508805422, y=20.0, z=-7.8723381638993715)
+ }
+22:09:21 `493sf72so5`44 missed {
+ is already Found: false).
+ Position: LorenzVec(x=475.5, y=106.0, z=513.5)
+ DistanceC: 17.224947863836064
+Relative Position: LorenzVec(x=-11.160748582125791, y=-4.019999980926514, z=17.224947863836064)
+ }
+22:09:33 `61l3mfo88k`42 missed {
+ is already Found: false).
+ Position: LorenzVec(x=530.5, y=106.0, z=556.5)
+ DistanceC: 22.926387672182727
+Relative Position: LorenzVec(x=22.926387672182727, y=0.0, z=12.042567355364213)
+ }
+22:10:39 `Zombie`329192 missed {
+ is already Found: false).
+ Position: LorenzVec(x=413.24104817708337, y=185.0, z=746.0760091145833)
+ DistanceC: 11.565459052178198
+Relative Position: LorenzVec(x=9.717581595186573, y=119.0, z=11.565459052178198)
+ }
+22:10:51 `Bat`486117 missed {
+ is already Found: false).
+ Position: LorenzVec(x=310.2353515625, y=54.2197265625, z=768.3896484375)
+ DistanceC: 20.14853206145574
+Relative Position: LorenzVec(x=-18.714324364893116, y=-13.935795190443116, z=20.14853206145574)
+ }
+22:10:54 `Bat`495402 missed {
+ is already Found: false).
+ Position: LorenzVec(x=349.6185709635417, y=50.052978515625, z=772.4490017361112)
+ DistanceC: 17.30751554989604
+Relative Position: LorenzVec(x=17.30751554989604, y=-12.947021484375, z=12.551039799611317)
+ }
+22:10:56 `Bat`479589 missed {
+ is already Found: false).
+ Position: LorenzVec(x=310.51123046875, y=51.560791015625, z=781.500244140625)
+ DistanceC: 21.719905155359868
+Relative Position: LorenzVec(x=-21.719905155359868, y=-11.439208984375, z=19.44304070649821)
+ }
+22:10:57 `Bat`486123 missed {
+ is already Found: false).
+ Position: LorenzVec(x=338.2353515625, y=53.6884765625, z=778.09033203125)
+ DistanceC: 16.04561868835026
+Relative Position: LorenzVec(x=6.004248270226924, y=-9.3115234375, z=16.04561868835026)
+ }
+22:13:35 `Bat`471919 missed {
+ is already Found: false).
+ Position: LorenzVec(x=360.13240559895837, y=57.139404296875, z=786.1587727864583)
+ DistanceC: 19.499817427459902
+Relative Position: LorenzVec(x=19.499817427459902, y=3.806471541450911, z=4.0806514754455065)
+ }
+22:13:35 `Bat`479853 missed {
+ is already Found: false).
+ Position: LorenzVec(x=331.73958333333337, y=51.717041015625, z=789.346435546875)
+ DistanceC: 8.553949410592736
+Relative Position: LorenzVec(x=-8.553949410592736, y=4.954350009907785, z=8.199757555369047)
+ }
+22:13:36 `Bat`479591 missed {
+ is already Found: false).
+ Position: LorenzVec(x=321.03173828125, y=56.26318359375, z=787.917236328125)
+ DistanceC: 19.417236328125
+Relative Position: LorenzVec(x=-9.46826171875, y=-11.73681640625, z=19.417236328125)
+ }
+22:13:44 `Bat`496563 missed {
+ is already Found: false).
+ Position: LorenzVec(x=346.470947265625, y=80.040771484375, z=763.7900390625)
+ DistanceC: 18.768961127760974
+Relative Position: LorenzVec(x=18.768961127760974, y=17.040771484375, z=8.272584746777966)
+ }
+22:13:45 `Bat`494331 missed {
+ is already Found: false).
+ Position: LorenzVec(x=348.70882161458337, y=72.96866861979166, z=759.562744140625)
+ DistanceC: 21.006835476719345
+Relative Position: LorenzVec(x=21.006835476719345, y=9.968668619791657, z=4.045289824902966)
+ }
+22:14:06 `Bat`508605 missed {
+ is already Found: false).
+ Position: LorenzVec(x=312.8115234375, y=52.601318359375, z=761.072265625)
+ DistanceC: 14.890462700364026
+Relative Position: LorenzVec(x=-14.890462700364026, y=-10.398681640625, z=5.554811309277966)
+ }
+22:14:06 `Bat`508607 missed {
+ is already Found: false).
+ Position: LorenzVec(x=308.28662109375, y=50.0302734375, z=748.06591796875)
+ DistanceC: 19.415365044114026
+Relative Position: LorenzVec(x=-19.415365044114026, y=-12.9697265625, z=-7.451536346972034)
+ }
+22:14:06 `Bat`508609 missed {
+ is already Found: false).
+ Position: LorenzVec(x=315.447265625, y=53.9912109375, z=755.978515625)
+ DistanceC: 12.254720512864026
+Relative Position: LorenzVec(x=-12.254720512864026, y=-9.0087890625, z=0.46106130927796585)
+ }
+22:14:06 `Bat`508611 missed {
+ is already Found: false).
+ Position: LorenzVec(x=315.5927734375, y=50.132568359375, z=756.947265625)
+ DistanceC: 12.109212700364026
+Relative Position: LorenzVec(x=-12.109212700364026, y=-12.867431640625, z=1.4298113092779658)
+ }
+22:14:06 `Bat`508613 missed {
+ is already Found: false).
+ Position: LorenzVec(x=311.134765625, y=52.2001953125, z=752.2490234375)
+ DistanceC: 16.567220512864026
+Relative Position: LorenzVec(x=-16.567220512864026, y=-10.7998046875, z=-3.268430878222034)
+ }
+22:14:06 `Bat`508615 missed {
+ is already Found: false).
+ Position: LorenzVec(x=314.259765625, y=51.9599609375, z=761.353515625)
+ DistanceC: 13.442220512864026
+Relative Position: LorenzVec(x=-13.442220512864026, y=-11.0400390625, z=5.836061309277966)
+ }
+22:16:09 `61l3mfo88k`42 missed {
+ is already Found: false).
+ Position: LorenzVec(x=530.5, y=106.0, z=556.5)
+ DistanceC: 11.800478966512856
+Relative Position: LorenzVec(x=10.782204662732738, y=0.0, z=11.800478966512856)
+ }
+22:17:07 `Zombie`502467 missed {
+ is already Found: false).
+ Position: LorenzVec(x=258.3974609375, y=96.008544921875, z=691.660888671875)
+ DistanceC: 10.119165879192337
+Relative Position: LorenzVec(x=-10.119165879192337, y=-44.991455078125, z=-8.819122612813317)
+ }
+22:17:37 `Bat`479861 missed {
+ is already Found: false).
+ Position: LorenzVec(x=332.17822265625, y=52.560791015625, z=784.7373046875)
+ DistanceC: 11.582283370397704
+Relative Position: LorenzVec(x=-3.6902629690478648, y=-9.744647436126215, z=11.582283370397704)
+ }
+22:17:37 `Bat`478147 missed {
+ is already Found: false).
+ Position: LorenzVec(x=345.7744140625, y=47.542236328125, z=786.59765625)
+ DistanceC: 13.082665022879041
+Relative Position: LorenzVec(x=10.514717999556012, y=-9.89821880234696, z=13.082665022879041)
+ }
+22:17:37 `Bat`481270 missed {
+ is already Found: false).
+ Position: LorenzVec(x=321.7372233072917, y=52.083251953125, z=784.8163248697916)
+ DistanceC: 13.413736682791125
+Relative Position: LorenzVec(x=-13.413736682791125, y=-4.332393907662464, z=11.307066606212516)
+ }
+22:17:38 `Bat`479851 missed {
+ is already Found: false).
+ Position: LorenzVec(x=329.70345052083337, y=51.873291015625, z=786.8317057291667)
+ DistanceC: 13.908670486401661
+Relative Position: LorenzVec(x=-5.34294222344198, y=1.873291015625, z=13.908670486401661)
+ }
+22:17:38 `Bat`482685 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.0966525607639, y=51.30436197916667, z=783.3162163628472)
+ DistanceC: 17.949740183511437
+Relative Position: LorenzVec(x=-17.949740183511437, y=1.3043619791666714, z=10.39318112008209)
+ }
+22:17:38 `Bat`487032 missed {
+ is already Found: false).
+ Position: LorenzVec(x=323.426513671875, y=52.24462890625, z=787.010986328125)
+ DistanceC: 13.285421045043222
+Relative Position: LorenzVec(x=-10.868360327315656, y=2.24462890625, z=13.285421045043222)
+ }
+22:17:38 `Bat`487200 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.364013671875, y=53.2080078125, z=783.562744140625)
+ DistanceC: 17.91768830231507
+Relative Position: LorenzVec(x=-17.91768830231507, y=3.2080078125, z=9.823145929725797)
+ }
+22:17:39 `Bat`481262 missed {
+ is already Found: false).
+ Position: LorenzVec(x=322.758056640625, y=51.989501953125, z=788.441650390625)
+ DistanceC: 14.702052179725797
+Relative Position: LorenzVec(x=-11.52364533356507, y=1.989501953125, z=14.702052179725797)
+ }
+22:17:39 `Bat`486121 missed {
+ is already Found: false).
+ Position: LorenzVec(x=321.974365234375, y=51.469482421875, z=785.485595703125)
+ DistanceC: 12.30733673981507
+Relative Position: LorenzVec(x=-12.30733673981507, y=1.469482421875, z=11.745997492225797)
+ }
+22:17:39 `Bat`479857 missed {
+ is already Found: false).
+ Position: LorenzVec(x=330.66455078125, y=53.26904296875, z=785.59423828125)
+ DistanceC: 11.854640070350797
+Relative Position: LorenzVec(x=-3.617151192940071, y=3.26904296875, z=11.854640070350797)
+ }
+22:17:39 `Bat`481266 missed {
+ is already Found: false).
+ Position: LorenzVec(x=323.487548828125, y=52.520751953125, z=787.410400390625)
+ DistanceC: 13.670802179725797
+Relative Position: LorenzVec(x=-10.79415314606507, y=2.520751953125, z=13.670802179725797)
+ }
+22:17:39 `Bat`482689 missed {
+ is already Found: false).
+ Position: LorenzVec(x=319.437255859375, y=50.8251953125, z=784.906494140625)
+ DistanceC: 14.84444611481507
+Relative Position: LorenzVec(x=-14.84444611481507, y=0.8251953125, z=11.166895929725797)
+ }
+22:17:39 `Bat`478684 missed {
+ is already Found: false).
+ Position: LorenzVec(x=323.84375, y=55.3623046875, z=789.698486328125)
+ DistanceC: 15.958888117225797
+Relative Position: LorenzVec(x=-10.43795197419007, y=5.3623046875, z=15.958888117225797)
+ }
+22:17:39 `Bat`479855 missed {
+ is already Found: false).
+ Position: LorenzVec(x=330.60205078125, y=50.498291015625, z=785.38623046875)
+ DistanceC: 11.646632257850797
+Relative Position: LorenzVec(x=-3.679651192940071, y=0.498291015625, z=11.646632257850797)
+ }
+22:17:39 `Bat`479859 missed {
+ is already Found: false).
+ Position: LorenzVec(x=328.92496744791663, y=50.52945963541667, z=785.4591471354167)
+ DistanceC: 11.71954892451754
+Relative Position: LorenzVec(x=-5.356734526273442, y=0.5294596354166714, z=11.71954892451754)
+ }
+22:17:39 `Bat`482687 missed {
+ is already Found: false).
+ Position: LorenzVec(x=320.531005859375, y=52.0849609375, z=787.198486328125)
+ DistanceC: 13.75069611481507
+Relative Position: LorenzVec(x=-13.75069611481507, y=2.0849609375, z=13.458888117225797)
+ }
+22:17:39 `Bat`486961 missed {
+ is already Found: false).
+ Position: LorenzVec(x=321.10359700520837, y=50.820068359375, z=787.3339029947917)
+ DistanceC: 13.59430478389254
+Relative Position: LorenzVec(x=-13.1781049689817, y=0.820068359375, z=13.59430478389254)
+ }
+22:17:39 `Bat`487204 missed {
+ is already Found: false).
+ Position: LorenzVec(x=322.999755859375, y=53.5205078125, z=787.375244140625)
+ DistanceC: 13.635645929725797
+Relative Position: LorenzVec(x=-11.28194611481507, y=3.5205078125, z=13.635645929725797)
+ }
+22:17:39 `Bat`479593 missed {
+ is already Found: false).
+ Position: LorenzVec(x=326.17757161458337, y=51.1435546875, z=791.760986328125)
+ DistanceC: 18.021388117225797
+Relative Position: LorenzVec(x=-8.1041303596067, y=1.1435546875, z=18.021388117225797)
+ }
+22:17:39 `Bat`482683 missed {
+ is already Found: false).
+ Position: LorenzVec(x=325.281005859375, y=50.6064453125, z=792.573486328125)
+ DistanceC: 18.833888117225797
+Relative Position: LorenzVec(x=-9.00069611481507, y=0.6064453125, z=18.833888117225797)
+ }
+22:17:39 `Bat`486963 missed {
+ is already Found: false).
+ Position: LorenzVec(x=321.482177734375, y=52.07958984375, z=792.018310546875)
+ DistanceC: 18.278712335975797
+Relative Position: LorenzVec(x=-12.79952423981507, y=2.07958984375, z=18.278712335975797)
+ }
+22:17:39 `Bat`481268 missed {
+ is already Found: false).
+ Position: LorenzVec(x=319.539306640625, y=51.4794921875, z=787.441650390625)
+ DistanceC: 14.74239533356507
+Relative Position: LorenzVec(x=-14.74239533356507, y=1.4794921875, z=13.702052179725797)
+ }
+22:17:39 `Bat`483760 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.176513671875, y=51.61962890625, z=786.843994140625)
+ DistanceC: 17.10518830231507
+Relative Position: LorenzVec(x=-17.10518830231507, y=1.61962890625, z=13.104395929725797)
+ }
+22:17:39 `Bat`486967 missed {
+ is already Found: false).
+ Position: LorenzVec(x=320.093505859375, y=52.6162109375, z=785.6981608072916)
+ DistanceC: 14.18819611481507
+Relative Position: LorenzVec(x=-14.18819611481507, y=2.6162109375, z=11.958562596392426)
+ }
+22:17:40 `Bat`483756 missed {
+ is already Found: false).
+ Position: LorenzVec(x=330.906005859375, y=50.015869140625, z=794.760986328125)
+ DistanceC: 21.021388117225797
+Relative Position: LorenzVec(x=-3.375696114815071, y=0.015869140625, z=21.021388117225797)
+ }
+22:17:40 `Bat`487194 missed {
+ is already Found: false).
+ Position: LorenzVec(x=319.062255859375, y=50.979248046875, z=789.542236328125)
+ DistanceC: 15.802638117225797
+Relative Position: LorenzVec(x=-15.21944611481507, y=0.979248046875, z=15.802638117225797)
+ }
+22:17:40 `Bat`487026 missed {
+ is already Found: false).
+ Position: LorenzVec(x=319.0306803385417, y=52.1455078125, z=785.2089029947916)
+ DistanceC: 15.251021635648385
+Relative Position: LorenzVec(x=-15.251021635648385, y=2.1455078125, z=11.469304783892426)
+ }
+22:17:40 `Bat`487024 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.917236328125, y=52.416748046875, z=787.13525390625)
+ DistanceC: 15.36446564606507
+Relative Position: LorenzVec(x=-15.36446564606507, y=2.416748046875, z=13.395655695350797)
+ }
+22:17:40 `Bat`487028 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.8462727864583, y=52.447998046875, z=789.0936686197916)
+ DistanceC: 15.435429187731756
+Relative Position: LorenzVec(x=-15.435429187731756, y=2.447998046875, z=15.354070408892426)
+ }
+22:17:40 `Bat`487034 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.8462727864583, y=52.447998046875, z=789.0936686197916)
+ DistanceC: 15.435429187731756
+Relative Position: LorenzVec(x=-15.435429187731756, y=2.447998046875, z=15.354070408892426)
+ }
+22:17:40 `Bat`483754 missed {
+ is already Found: false).
+ Position: LorenzVec(x=315.531005859375, y=57.547119140625, z=789.354736328125)
+ DistanceC: 18.75069611481507
+Relative Position: LorenzVec(x=-18.75069611481507, y=7.547119140625, z=15.615138117225797)
+ }
+22:17:40 `Bat`487202 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.707763671875, y=52.4892578125, z=791.8651529947917)
+ DistanceC: 18.12555478389254
+Relative Position: LorenzVec(x=-15.57393830231507, y=2.4892578125, z=18.12555478389254)
+ }
+22:17:40 `Bat`479587 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.19514973958337, y=52.17985026041667, z=790.330810546875)
+ DistanceC: 16.591212335975797
+Relative Position: LorenzVec(x=-16.0865522346067, y=2.1798502604166714, z=16.591212335975797)
+ }
+22:17:40 `Bat`486965 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.24943033854163, y=52.6787109375, z=785.2398274739583)
+ DistanceC: 16.032271635648442
+Relative Position: LorenzVec(x=-16.032271635648442, y=2.6787109375, z=11.500229263059055)
+ }
+22:17:41 `Bat`482679 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.020263671875, y=50.7314453125, z=786.698486328125)
+ DistanceC: 17.26143830231507
+Relative Position: LorenzVec(x=-17.26143830231507, y=0.7314453125, z=12.958888117225797)
+ }
+22:17:41 `Bat`482681 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.220947265625, y=49.9501953125, z=785.846435546875)
+ DistanceC: 17.06075470856507
+Relative Position: LorenzVec(x=-17.06075470856507, y=-0.0498046875, z=12.106837335975797)
+ }
+22:17:41 `Bat`486957 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.801513671875, y=51.851318359375, z=784.948486328125)
+ DistanceC: 17.48018830231507
+Relative Position: LorenzVec(x=-17.48018830231507, y=1.851318359375, z=11.208888117225797)
+ }
+22:17:41 `Bat`486959 missed {
+ is already Found: false).
+ Position: LorenzVec(x=314.957763671875, y=52.7724609375, z=785.093994140625)
+ DistanceC: 19.32393830231507
+Relative Position: LorenzVec(x=-19.32393830231507, y=2.7724609375, z=11.354395929725797)
+ }
+22:17:41 `Bat`487196 missed {
+ is already Found: false).
+ Position: LorenzVec(x=315.87443033854163, y=51.34383138020833, z=785.8648274739583)
+ DistanceC: 18.407271635648442
+Relative Position: LorenzVec(x=-18.407271635648442, y=1.3438313802083286, z=12.125229263059055)
+ }
+22:17:41 `Bat`487198 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.082763671875, y=53.4892578125, z=788.667236328125)
+ DistanceC: 18.19893830231507
+Relative Position: LorenzVec(x=-18.19893830231507, y=3.4892578125, z=14.927638117225797)
+ }
+22:17:41 `Bat`486115 missed {
+ is already Found: false).
+ Position: LorenzVec(x=314.09716796875, y=51.14208984375, z=788.5771484375)
+ DistanceC: 20.18453400544007
+Relative Position: LorenzVec(x=-20.18453400544007, y=1.14208984375, z=14.837550226600797)
+ }
+22:17:42 `Bat`483762 missed {
+ is already Found: false).
+ Position: LorenzVec(x=312.406005859375, y=56.265869140625, z=789.292236328125)
+ DistanceC: 21.87569611481507
+Relative Position: LorenzVec(x=-21.87569611481507, y=6.265869140625, z=15.552638117225797)
+ }
+22:17:51 `Bat`524761 missed {
+ is already Found: true).
+ Position: LorenzVec(x=329.8431803385417, y=50.158528645833336, z=780.8856608072916)
+ DistanceC: 7.146062596392426
+Relative Position: LorenzVec(x=-4.438521635648385, y=0.1585286458333357, z=7.146062596392426)
+ }
+22:17:51 `Bat`524763 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.756591796875, y=49.51708984375, z=787.768310546875)
+ DistanceC: 16.52511017731507
+Relative Position: LorenzVec(x=-16.52511017731507, y=-0.48291015625, z=14.028712335975797)
+ }
+22:17:51 `Bat`524765 missed {
+ is already Found: true).
+ Position: LorenzVec(x=313.4789225260417, y=51.033528645833336, z=767.7919108072916)
+ DistanceC: 20.802779448148385
+Relative Position: LorenzVec(x=-20.802779448148385, y=1.0335286458333357, z=-5.947687403607574)
+ }
+22:17:51 `Bat`524767 missed {
+ is already Found: false).
+ Position: LorenzVec(x=319.63517252604163, y=52.4287109375, z=779.5835774739583)
+ DistanceC: 14.646529448148442
+Relative Position: LorenzVec(x=-14.646529448148442, y=2.4287109375, z=5.843979263059055)
+ }
+22:17:51 `Bat`524769 missed {
+ is already Found: true).
+ Position: LorenzVec(x=319.6039225260417, y=56.7314453125, z=788.5005696614584)
+ DistanceC: 14.760971450559168
+Relative Position: LorenzVec(x=-14.677779448148385, y=6.7314453125, z=14.760971450559168)
+ }
+22:17:51 `Bat`524771 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.66642252604163, y=51.2314453125, z=786.823486328125)
+ DistanceC: 15.615279448148442
+Relative Position: LorenzVec(x=-15.615279448148442, y=1.2314453125, z=13.083888117225797)
+ }
+22:17:53 `Bat`478141 missed {
+ is already Found: false).
+ Position: LorenzVec(x=325.311767578125, y=54.504638671875, z=795.94140625)
+ DistanceC: 20.474928845118825
+Relative Position: LorenzVec(x=-7.959452300232954, y=4.504638671875, z=20.474928845118825)
+ }
+22:17:54 `Bat`479595 missed {
+ is already Found: false).
+ Position: LorenzVec(x=331.01806640625, y=50.685791015625, z=795.768310546875)
+ DistanceC: 20.68491280570163
+Relative Position: LorenzVec(x=-6.475585565351594, y=-4.816172770232754, z=20.68491280570163)
+ }
+22:17:57 `Bat`525933 missed {
+ is already Found: false).
+ Position: LorenzVec(x=320.350341796875, y=51.354736328125, z=784.678955078125)
+ DistanceC: 14.029122872186008
+Relative Position: LorenzVec(x=-14.029122872186008, y=1.354736328125, z=11.266599333568138)
+ }
+22:17:57 `Bat`525935 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.73421223958337, y=52.13232421875, z=788.19921875)
+ DistanceC: 16.645252429477637
+Relative Position: LorenzVec(x=-16.645252429477637, y=2.13232421875, z=14.786863005443138)
+ }
+22:17:57 `Bat`525937 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.73421223958337, y=52.13232421875, z=788.19921875)
+ DistanceC: 16.645252429477637
+Relative Position: LorenzVec(x=-16.645252429477637, y=2.13232421875, z=14.786863005443138)
+ }
+22:17:57 `Bat`525939 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.821044921875, y=52.28857421875, z=787.350830078125)
+ DistanceC: 17.558419747186008
+Relative Position: LorenzVec(x=-17.558419747186008, y=2.28857421875, z=13.938474333568138)
+ }
+22:17:57 `Bat`525941 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.73421223958337, y=52.13232421875, z=788.19921875)
+ DistanceC: 16.645252429477637
+Relative Position: LorenzVec(x=-16.645252429477637, y=2.13232421875, z=14.786863005443138)
+ }
+22:17:57 `Bat`525943 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.09798177083337, y=51.80696614583333, z=788.1803385416667)
+ DistanceC: 17.281482898227637
+Relative Position: LorenzVec(x=-17.281482898227637, y=1.8069661458333286, z=14.76798279710988)
+ }
+22:17:57 `Bat`526002 missed {
+ is already Found: false).
+ Position: LorenzVec(x=321.031005859375, y=53.83642578125, z=785.354736328125)
+ DistanceC: 13.348458809686008
+Relative Position: LorenzVec(x=-13.348458809686008, y=3.83642578125, z=11.942380583568138)
+ }
+22:17:57 `Bat`526006 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.770263671875, y=53.6533203125, z=788.187744140625)
+ DistanceC: 15.609200997186008
+Relative Position: LorenzVec(x=-15.609200997186008, y=3.6533203125, z=14.775388396068138)
+ }
+22:17:57 `Bat`526008 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.88484700520837, y=52.08642578125, z=787.885986328125)
+ DistanceC: 15.494617663852637
+Relative Position: LorenzVec(x=-15.494617663852637, y=2.08642578125, z=14.473630583568138)
+ }
+22:17:57 `Bat`526010 missed {
+ is already Found: false).
+ Position: LorenzVec(x=320.2393391927083, y=52.044759114583336, z=783.292236328125)
+ DistanceC: 14.140125476352694
+Relative Position: LorenzVec(x=-14.140125476352694, y=2.0447591145833357, z=9.879880583568138)
+ }
+22:17:57 `Bat`526012 missed {
+ is already Found: false).
+ Position: LorenzVec(x=321.031005859375, y=52.48160807291667, z=789.7505696614583)
+ DistanceC: 16.338213916901395
+Relative Position: LorenzVec(x=-13.348458809686008, y=2.4816080729166714, z=16.338213916901395)
+ }
+22:18:00 `Bat`526626 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.707763671875, y=51.76708984375, z=783.093994140625)
+ DistanceC: 15.74349133761433
+Relative Position: LorenzVec(x=-15.74349133761433, y=1.76708984375, z=9.623258445741612)
+ }
+22:18:00 `Bat`526628 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.256591796875, y=51.6552734375, z=791.305419921875)
+ DistanceC: 17.834684226991612
+Relative Position: LorenzVec(x=-16.19466321261433, y=1.6552734375, z=17.834684226991612)
+ }
+22:18:00 `Bat`526630 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.957763671875, y=52.1162109375, z=788.042236328125)
+ DistanceC: 15.49349133761433
+Relative Position: LorenzVec(x=-15.49349133761433, y=2.1162109375, z=14.571500633241612)
+ }
+22:18:00 `Bat`526632 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.614013671875, y=50.5439453125, z=783.531494140625)
+ DistanceC: 15.83724133761433
+Relative Position: LorenzVec(x=-15.83724133761433, y=0.5439453125, z=10.060758445741612)
+ }
+22:18:01 `Bat`526807 missed {
+ is already Found: true).
+ Position: LorenzVec(x=326.239501953125, y=50.74641927083333, z=791.75927734375)
+ DistanceC: 16.55223742227463
+Relative Position: LorenzVec(x=-7.694669590595197, y=0.7464192708333286, z=16.55223742227463)
+ }
+22:18:01 `Bat`526809 missed {
+ is already Found: false).
+ Position: LorenzVec(x=317.60693359375, y=51.5029296875, z=789.748779296875)
+ DistanceC: 16.327237949970197
+Relative Position: LorenzVec(x=-16.327237949970197, y=1.5029296875, z=14.54173937539963)
+ }
+22:18:01 `Bat`526811 missed {
+ is already Found: false).
+ Position: LorenzVec(x=314.50341796875, y=52.17431640625, z=783.2229817708333)
+ DistanceC: 19.430753574970197
+Relative Position: LorenzVec(x=-19.430753574970197, y=2.17431640625, z=8.015941849357887)
+ }
+22:18:01 `Bat`526813 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.0478515625, y=52.76806640625, z=785.4208984375)
+ DistanceC: 15.886319981220197
+Relative Position: LorenzVec(x=-15.886319981220197, y=2.76806640625, z=10.21385851602463)
+ }
+22:18:01 `Bat`526815 missed {
+ is already Found: true).
+ Position: LorenzVec(x=321.25774016203707, y=54.97607421875, z=787.0340169270833)
+ DistanceC: 12.67643138168313
+Relative Position: LorenzVec(x=-12.67643138168313, y=4.97607421875, z=11.826977005607887)
+ }
+22:18:01 `Bat`526817 missed {
+ is already Found: false).
+ Position: LorenzVec(x=314.469970703125, y=51.76806640625, z=783.1537272135417)
+ DistanceC: 19.464200840595197
+Relative Position: LorenzVec(x=-19.464200840595197, y=1.76806640625, z=7.946687292066372)
+ }
+22:18:01 `Bat`526896 missed {
+ is already Found: false).
+ Position: LorenzVec(x=321.279541015625, y=51.078369140625, z=780.5335286458333)
+ DistanceC: 8.600727289403494
+Relative Position: LorenzVec(x=-8.600727289403494, y=1.078369140625, z=2.430216736433522)
+ }
+22:18:01 `Bat`526898 missed {
+ is already Found: false).
+ Position: LorenzVec(x=318.62361653645837, y=51.672119140625, z=785.5022786458333)
+ DistanceC: 11.256651768570123
+Relative Position: LorenzVec(x=-11.256651768570123, y=1.672119140625, z=7.398966736433522)
+ }
+22:18:01 `Bat`526900 missed {
+ is already Found: true).
+ Position: LorenzVec(x=314.935791015625, y=52.328369140625, z=785.5546875)
+ DistanceC: 14.944477289403494
+Relative Position: LorenzVec(x=-14.944477289403494, y=2.328369140625, z=7.451375590600264)
+ }
+22:18:01 `Bat`526902 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.76912434895837, y=52.71378580729167, z=789.0856119791667)
+ DistanceC: 13.111143956070123
+Relative Position: LorenzVec(x=-13.111143956070123, y=2.7137858072916714, z=10.982300069767007)
+ }
+22:18:01 `Bat`526904 missed {
+ is already Found: false).
+ Position: LorenzVec(x=324.45939127604163, y=52.047119140625, z=788.0963541666667)
+ DistanceC: 9.993042257267007
+Relative Position: LorenzVec(x=-5.420877028986865, y=2.047119140625, z=9.993042257267007)
+ }
+22:18:01 `Bat`526906 missed {
+ is already Found: false).
+ Position: LorenzVec(x=316.967041015625, y=52.609619140625, z=787.5859375)
+ DistanceC: 12.913227289403494
+Relative Position: LorenzVec(x=-12.913227289403494, y=2.609619140625, z=9.482625590600264)
+ }
+22:18:01 `Bat`526624 missed {
+ is already Found: false).
+ Position: LorenzVec(x=312.051513671875, y=53.0537109375, z=785.343994140625)
+ DistanceC: 16.41460673499023
+Relative Position: LorenzVec(x=-16.41460673499023, y=3.0537109375, z=6.327462579373673)
+ }
+22:18:02 `Bat`526634 missed {
+ is already Found: true).
+ Position: LorenzVec(x=307.499755859375, y=55.0751953125, z=783.3339029947917)
+ DistanceC: 16.59248722285463
+Relative Position: LorenzVec(x=-16.59248722285463, y=5.0751953125, z=1.7956341026660994)
+ }
+22:18:03 `Bat`478686 missed {
+ is already Found: false).
+ Position: LorenzVec(x=333.563232421875, y=56.59993489583333, z=803.1934407552083)
+ DistanceC: 16.666927276701585
+Relative Position: LorenzVec(x=13.648004417972231, y=0.6169178171243459, z=16.666927276701585)
+ }
+22:18:04 `Bat`526004 missed {
+ is already Found: false).
+ Position: LorenzVec(x=310.270263671875, y=51.77392578125, z=786.9589029947916)
+ DistanceC: 10.429736316204071
+Relative Position: LorenzVec(x=-10.429736316204071, y=2.77392578125, z=1.6589029828706998)
+ }
+22:18:06 `Bat`487030 missed {
+ is already Found: false).
+ Position: LorenzVec(x=305.637939453125, y=56.0810546875, z=773.767822265625)
+ DistanceC: 15.858427518391295
+Relative Position: LorenzVec(x=-15.858427518391295, y=6.0810546875, z=-10.790501822912915)
+ }
+22:18:06 `Bat`483752 missed {
+ is already Found: false).
+ Position: LorenzVec(x=308.37443033854163, y=51.11962890625, z=783.8339029947917)
+ DistanceC: 17.563973533989326
+Relative Position: LorenzVec(x=-17.563973533989326, y=1.11962890625, z=4.174153550808228)
+ }
+22:18:12 `Bat`528829 missed {
+ is already Found: false).
+ Position: LorenzVec(x=335.38208425040926, y=50.06059330601731, z=771.5478587399235)
+ DistanceC: 9.047858739923527
+Relative Position: LorenzVec(x=3.882084250409264, y=-8.244845145733905, z=9.047858739923527)
+ }
+22:18:12 `Bat`528831 missed {
+ is already Found: false).
+ Position: LorenzVec(x=335.38208425040926, y=50.06059330601731, z=771.5478587399235)
+ DistanceC: 9.047858739923527
+Relative Position: LorenzVec(x=3.882084250409264, y=-8.244845145733905, z=9.047858739923527)
+ }
+22:18:12 `Bat`528833 missed {
+ is already Found: true).
+ Position: LorenzVec(x=333.535400390625, y=54.98583984375, z=764.77001953125)
+ DistanceC: 2.27001953125
+Relative Position: LorenzVec(x=2.035400390625, y=-3.3195986080012148, z=2.27001953125)
+ }
+22:18:12 `Bat`528835 missed {
+ is already Found: true).
+ Position: LorenzVec(x=324.999267578125, y=51.75, z=761.56884765625)
+ DistanceC: 6.500732421875
+Relative Position: LorenzVec(x=-6.500732421875, y=-6.555438451751215, z=-0.93115234375)
+ }
+22:18:12 `Bat`528837 missed {
+ is already Found: true).
+ Position: LorenzVec(x=335.604248046875, y=50.04296875, z=778.36328125)
+ DistanceC: 15.86328125
+Relative Position: LorenzVec(x=4.104248046875, y=-8.262469701751215, z=15.86328125)
+ }
+22:21:00 `61l3mfo88k`42 missed {
+ is already Found: false).
+ Position: LorenzVec(x=530.5, y=106.0, z=556.5)
+ DistanceC: 18.06903373319585
+Relative Position: LorenzVec(x=18.06903373319585, y=0.0, z=0.15277129901380704)
+ }
+22:23:18 `Farmer`9597323 missed {
+ is already Found: false).
+ Position: LorenzVec(x=5.5, y=63.5, z=9.5)
+ DistanceC: 1.6690742259628433
+Relative Position: LorenzVec(x=-1.43427293585545, y=-97.32225770729687, z=-1.6690742259628433)
+ }
+22:24:09 `bp9712xba5`42 missed {
+ is already Found: false).
+ Position: LorenzVec(x=530.5, y=106.0, z=556.5)
+ DistanceC: 23.245973859768355
+Relative Position: LorenzVec(x=15.792515558052742, y=0.0, z=23.245973859768355)
+ }
+22:24:10 `770ng8662w`43 missed {
+ is already Found: false).
+ Position: LorenzVec(x=495.5, y=106.0, z=556.5)
+ DistanceC: 23.245973859768355
+Relative Position: LorenzVec(x=-19.20748444194726, y=0.0, z=23.245973859768355)
+ }
+22:25:27 `qbi4q1yg9m`44 missed {
+ is already Found: false).
+ Position: LorenzVec(x=475.5, y=106.0, z=513.5)
+ DistanceC: 23.254040553737468
+Relative Position: LorenzVec(x=-23.254040553737468, y=-3.0, z=-13.086345875885172)
+ }
+22:25:51 `8r7n2w34ie`57 missed {
+ is already Found: false).
+ Position: LorenzVec(x=446.0, y=129.0, z=548.0)
+ DistanceC: 23.775042620646616
+Relative Position: LorenzVec(x=-23.775042620646616, y=12.5, z=-8.86653829603597)
+ }
+23:07:01 `Zombie`429441 missed {
+ is already Found: false).
+ Position: LorenzVec(x=209.639892578125, y=154.0, z=510.403564453125)
+ DistanceC: 18.74746994297027
+Relative Position: LorenzVec(x=-10.836240685451287, y=-23.0, z=-18.74746994297027)
+ }
+23:19:01 `Farmer`3367338 missed {
+ is already Found: false).
+ Position: LorenzVec(x=5.5, y=63.5, z=9.5)
+ DistanceC: 1.196153480126405
+Relative Position: LorenzVec(x=0.7208665679848023, y=-96.5, z=-1.196153480126405)
+ }
+23:21:04 `Magma Cube`3376092 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=136.0, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-24.0, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3379461 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=136.0, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-24.0, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3389757 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=136.0, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-24.0, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3391631 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=137.875, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-22.125, z=17.07279528892396)
+ }
+23:21:04 `Scion `3399041 missed {
+ is already Found: false).
+ Position: LorenzVec(x=12.5, y=161.0, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=6.871366982190465, y=1.0, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3403364 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=137.875, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-22.125, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3403513 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=137.875, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-22.125, z=17.07279528892396)
+ }
+23:21:04 `Scion `3404432 missed {
+ is already Found: false).
+ Position: LorenzVec(x=12.5, y=161.0, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=6.871366982190465, y=1.0, z=17.07279528892396)
+ }
+23:21:04 `Scion `3406440 missed {
+ is already Found: false).
+ Position: LorenzVec(x=12.5, y=161.0, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=6.871366982190465, y=1.0, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3411995 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=136.0126953125, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-23.9873046875, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3412827 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=137.875, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-22.125, z=17.07279528892396)
+ }
+23:21:04 `Scion `3418036 missed {
+ is already Found: false).
+ Position: LorenzVec(x=12.5, y=161.0, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=6.871366982190465, y=1.0, z=17.07279528892396)
+ }
+23:21:04 `Scion `3424428 missed {
+ is already Found: false).
+ Position: LorenzVec(x=12.5, y=161.0, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=6.871366982190465, y=1.0, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3425090 missed {
+ is already Found: false).
+ Position: LorenzVec(x=7.5, y=136.016357421875, z=45.5)
+ DistanceC: 17.07279528892396
+Relative Position: LorenzVec(x=1.871366982190465, y=-23.983642578125, z=17.07279528892396)
+ }
+23:21:04 `Magma Cube`3378419 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3379237 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3379467 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3385910 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3389670 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3391256 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3399971 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3401469 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3402471 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3409627 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3409896 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3413205 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+23:21:04 `Magma Cube`3423239 missed {
+ is already Found: false).
+ Position: LorenzVec(x=8.5, y=137.875, z=46.5)
+ DistanceC: 18.07279528892396
+Relative Position: LorenzVec(x=2.871366982190465, y=-22.125, z=18.07279528892396)
+ }
+00:02:42 `Glow Squid`578861 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-627.8115234375, y=33.40869140625, z=8.41845703125)
+ DistanceC: 20.86071699842239
+Relative Position: LorenzVec(x=20.86071699842239, y=-55.59130859375, z=10.898020402505075)
+ }
+00:03:03 `Farmer`1211866 missed {
+ is already Found: false).
+ Position: LorenzVec(x=5.5, y=63.5, z=9.5)
+ DistanceC: 1.9901562526055647
+Relative Position: LorenzVec(x=-1.9901562526055647, y=-97.5, z=0.800000011920929)
+ }
+01:59:12 `i7heh0k7hn`8 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-625.5, y=116.0, z=-36.5)
+ DistanceC: 23.841654106172086
+Relative Position: LorenzVec(x=-23.841654106172086, y=1.0, z=-22.19131707607543)
+ }
+01:59:46 `Glow Squid`716353 missed {
+ is already Found: false).
+ Position: LorenzVec(x=-592.718505859375, y=36.568359375, z=-8.504638671875)
+ DistanceC: 8.939840034452914
+Relative Position: LorenzVec(x=8.939840034452914, y=-78.431640625, z=5.804044252049573)
+ }
+02:00:49 `Farmer`5107202 missed {
+ is already Found: false).
+ Position: LorenzVec(x=5.5, y=63.5, z=9.5)
+ DistanceC: 8.331457917994815
+Relative Position: LorenzVec(x=-2.5629405081247043, y=-105.38816235748621, z=-8.331457917994815)
+ }
+02:25:05 `3y6gvu4767`81 missed {
+ is already Found: false).
+ Position: LorenzVec(x=390.5, y=166.0, z=772.5)
+ DistanceC: 21.379535741804034
+Relative Position: LorenzVec(x=21.379535741804034, y=-19.0, z=20.29354296282486)
+ }
+02:25:39 `445b3hzl72`85 missed {
+ is already Found: false).
+ Position: LorenzVec(x=393.5, y=166.0, z=776.5)
+ DistanceC: 21.54344297855596
+Relative Position: LorenzVec(x=21.54344297855596, y=-19.0, z=-18.59808973377517)
+ }
+02:25:41 `3y6gvu4767`81 missed {
+ is already Found: false).
+ Position: LorenzVec(x=390.5, y=166.0, z=772.5)
+ DistanceC: 16.74520056040035
+Relative Position: LorenzVec(x=16.74520056040035, y=-19.0, z=-16.345319757400716)
+ }
+02:25:42 `47lwk7gxaa`83 missed {
+ is already Found: false).
+ Position: LorenzVec(x=396.5, y=166.0, z=772.5)
+ DistanceC: 23.642140359945415
+Relative Position: LorenzVec(x=23.642140359945415, y=-19.0, z=-13.918162685563175)
+ }
+02:26:17 `445b3hzl72`85 missed {
+ is already Found: false).
+ Position: LorenzVec(x=393.5, y=166.0, z=776.5)
+ DistanceC: 15.954534472059208
+Relative Position: LorenzVec(x=15.954534472059208, y=-19.0, z=-12.670865731048707)
+ }
+02:26:18 `3y6gvu4767`81 missed {
+ is already Found: false).
+ Position: LorenzVec(x=390.5, y=166.0, z=772.5)
+ DistanceC: 14.677214571652371
+Relative Position: LorenzVec(x=14.677214571652371, y=-19.0, z=-6.254479727875832)
+ }
+02:26:19 `47lwk7gxaa`83 missed {
+ is already Found: false).
+ Position: LorenzVec(x=396.5, y=166.0, z=772.5)
+ DistanceC: 20.986756215736932
+Relative Position: LorenzVec(x=20.986756215736932, y=-19.0, z=-5.6115749130345876)
+ }
+02:30:27 `3y6gvu4767`81 missed {
+ is already Found: false).
+ Position: LorenzVec(x=390.5, y=166.0, z=772.5)
+ DistanceC: 18.80000001192093
+Relative Position: LorenzVec(x=-18.80000001192093, y=-19.0, z=-6.362500011920929)
+ }
+02:31:06 `3y6gvu4767`81 missed {
+ is already Found: false).
+ Position: LorenzVec(x=390.5, y=166.0, z=772.5)
+ DistanceC: 22.085519250431048
+Relative Position: LorenzVec(x=-17.805088868802784, y=-19.0, z=-22.085519250431048)
+ }

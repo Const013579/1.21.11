@@ -1,0 +1,9 @@
+20:43:56 SkyHanni Repo auto loading on init
+20:43:56 fetchAndUnpackRepo
+20:43:57 reloadRepository
+20:43:57 extraReloadCoroutineWork
+20:43:57 posting events: RepositoryReloadEvent
+20:43:57 post done
+20:43:57 transitionAfterReload
+20:43:57 transitionAfterReload done
+20:43:57 done reloading sh repo

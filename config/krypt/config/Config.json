@@ -1,0 +1,737 @@
+{
+  "categories": {
+    "General": {
+      "Architect draft message": {
+        "architectDraft": true,
+        "architectDraft.onlySelf": false
+      },
+      "Better party finder": {
+        "betterPartyFinder": false,
+        "betterPartyFinder.showCataLevel": true,
+        "betterPartyFinder.showSecrets": true,
+        "betterPartyFinder.showSecretAverage": true,
+        "betterPartyFinder.showPB": true,
+        "betterPartyFinder.showMissingClasses": true,
+        "betterPartyFinder.autoKick": false,
+        "betterPartyFinder.shitterList": false,
+        "betterPartyFinder.selectedFloor": 0,
+        "betterPartyFinder.requiredPB": "",
+        "betterPartyFinder.requiredSecrets": "",
+        "betterPartyFinder.kickMessage": true
+      },
+      "Blood room helper": {
+        "bloodRoom": false,
+        "bloodRoom.mageOnly": false,
+        "bloodRoom.showTimerDisplay": true,
+        "bloodRoom.showBox": true,
+        "bloodRoom.showLine": false,
+        "bloodRoom.boxColor": {
+          "r": 0,
+          "g": 255,
+          "b": 255,
+          "a": 127
+        },
+        "bloodRoom.lineColor": {
+          "r": 0,
+          "g": 255,
+          "b": 255,
+          "a": 127
+        },
+        "bloodRoom.boxSize": 1,
+        "bloodRoom.tickValue": 38,
+        "bloodRoom.offset": 40,
+        "bloodRoom.showChatTimers": true
+      },
+      "Breaker charge display": {
+        "breakerChargeDisplay": false,
+        "breakerChargeDisplay.renderText": false,
+        "breakerChargeDisplay.compact": true,
+        "breakerChargeDisplay.outlineBlocks": true,
+        "breakerChargeDisplay.noChargesColor": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "breakerChargeDisplay.allChargesColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Clicked secret boxes": {
+        "secretBox": false,
+        "secretBox.color": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Crypt reminder": {
+        "cryptReminder": false,
+        "cryptReminder.delay": 1.9818182,
+        "cryptReminder.sendToParty": true
+      },
+      "Death messages": {
+        "deathMessages": false,
+        "deathMessages.message": "{name} died! {count} deaths yet."
+      },
+      "Hide non-starred nametags": {
+        "hideNonStarredTags": true
+      },
+      "Mage beam": {
+        "mageBeam": false,
+        "mageBeam.customBeamEnabled": true,
+        "mageBeam.duration": 40,
+        "mageBeam.color": {
+          "r": 255,
+          "g": 100,
+          "b": 100,
+          "a": 255
+        },
+        "mageBeam.hideParticles": true,
+        "mageBeam.minPoints": 8
+      },
+      "Mask timers": {
+        "maskTimers": true,
+        "maskTimers.message": false,
+        "maskTimers.alwaysDisplay": true
+      },
+      "Positional message": {
+        "positionalMsg": false
+      },
+      "Room name HUD": {
+        "roomName": false,
+        "roomName.color": "§9"
+      },
+      "Room secrets HUD": {
+        "roomSecrets": true
+      },
+      "Scarf spawn timers": {
+        "scarfSpawnTimers": false
+      },
+      "Secret sound": {
+        "secretSound": false,
+        "secretSound.volume": 100,
+        "secretSound.pitch": 100,
+        "secretSound.soundIndex": 0
+      },
+      "Server freeze indicator": {
+        "freezeIndicator": false,
+        "freezeIndicator.threshold": 150
+      },
+      "Split timers": {
+        "splitTimers": false,
+        "splitTimers.timerStyle": 0
+      },
+      "Spring boots overlay": {
+        "springBootsOverlay": false,
+        "springBootsOverlay.color": {
+          "r": 0,
+          "g": 255,
+          "b": 255,
+          "a": 127
+        },
+        "springBootsOverlay.render3d": true,
+        "springBootsOverlay.expansion": 0
+      },
+      "Phase tick timers": {
+        "tickTimers": false,
+        "tickTimers.secretTicks": false,
+        "tickTimers.stormTicks": false,
+        "tickTimers.goldorTicks": false,
+        "tickTimers.purplePadTimer": false
+      },
+      "Dungeon breakdown": {
+        "dungeonBreakdown": false
+      }
+    },
+    "Alerts": {
+      "Bat death alert": {
+        "batDeathAlert": false
+      },
+      "Dungeon not full alert": {
+        "dungeonNotFullAlert": false
+      },
+      "Fire freeze alert": {
+        "fireFreezeAlert": false,
+        "fireFreezeAlert.timer": false
+      },
+      "Key alerts": {
+        "keyAlerts": false,
+        "keyAlerts.spawnAlert": true,
+        "keyAlerts.pickUpAlert": false
+      },
+      "Leap alert": {
+        "leapAlert": false,
+        "leapAlert.message": "Leaping to {name}"
+      },
+      "Melody alert": {
+        "melodyAlert": true,
+        "melodyAlert.message": "Melody"
+      },
+      "Mimic alert": {
+        "mimicAlert": true,
+        "mimicAlert.showTitle": true,
+        "mimicAlert.sendMessage": true,
+        "mimicAlert.message": "Mimic Killed!"
+      },
+      "Prince alert": {
+        "princeAlert": true,
+        "princeAlert.message": "Prince Killed!",
+        "princeAlert.sendMessage": true,
+        "princeAlert.showTitle": true
+      },
+      "Score alert": {
+        "scoreAlert": false,
+        "scoreAlert.showTitle": true,
+        "scoreAlert.twoSeventyMessage": "",
+        "scoreAlert.threeHundredMessage": ""
+      },
+      "Shadow assassin alert": {
+        "shadowAssassinAlert": false
+      },
+      "Ultimate alerts": {
+        "ultimateAlert": false,
+        "ultimateAlert.checkClass": true,
+        "ultimateAlert.wishNotify": true,
+        "ultimateAlert.wishNotifyText": "Ultimate [Wish]",
+        "ultimateAlert.ultimateNotify": true,
+        "ultimateAlert.ultimateNotifyText": "Ultimate [Tank/Arch]",
+        "ultimateAlert.castleNotify": true,
+        "ultimateAlert.castleNotifyText": "Castle Used",
+        "ultimateAlert.wishedNotify": true,
+        "ultimateAlert.wishedNotifyText": "Wish Used",
+        "ultimateAlert.stormEnrage": true,
+        "ultimateAlert.stormEnrageText": "Storm Enraged!",
+        "ultimateAlert.stormEnrageTankOnly": false
+      }
+    },
+    "Floor 7": {
+      "Necron health display": {
+        "necronHealthDisplay": false,
+        "necronHealthDisplay.displayMode": 0
+      },
+      "Terminal tracker": {
+        "terminalTracker": false
+      },
+      "Terminal waypoints": {
+        "terminalWaypoints": false,
+        "terminalWaypoints.checkClass": false,
+        "terminalWaypoints.showText": true,
+        "terminalWaypoints.highlightStyle": 0,
+        "terminalWaypoints.terminalColor": {
+          "r": 0,
+          "g": 255,
+          "b": 255,
+          "a": 200
+        },
+        "terminalWaypoints.leverColor": {
+          "r": 255,
+          "g": 255,
+          "b": 0,
+          "a": 200
+        },
+        "terminalWaypoints.terminal1Class": 4,
+        "terminalWaypoints.terminal2Class": 4,
+        "terminalWaypoints.terminal3Class": 1,
+        "terminalWaypoints.terminal4Class": 1,
+        "terminalWaypoints.terminal5Class": 3,
+        "terminalWaypoints.terminal6Class": 3,
+        "terminalWaypoints.terminal7Class": 4,
+        "terminalWaypoints.terminal8Class": 1,
+        "terminalWaypoints.terminal9Class": 2,
+        "terminalWaypoints.terminal10Class": 3,
+        "terminalWaypoints.terminal11Class": 2,
+        "terminalWaypoints.terminal12Class": 3,
+        "terminalWaypoints.terminal13Class": 0,
+        "terminalWaypoints.terminal14Class": 4,
+        "terminalWaypoints.terminal15Class": 0,
+        "terminalWaypoints.terminal16Class": 2,
+        "terminalWaypoints.terminal17Class": 3,
+        "terminalWaypoints.terminal18Class": 3,
+        "terminalWaypoints.terminal19Class": 3,
+        "terminalWaypoints.terminal20Class": 4,
+        "terminalWaypoints.terminal21Class": 3,
+        "terminalWaypoints.terminal22Class": 2,
+        "terminalWaypoints.terminal23Class": 0,
+        "terminalWaypoints.terminal24Class": 0,
+        "terminalWaypoints.terminal25Class": 0
+      },
+      "Arrow-Align solver": {
+        "arrowAlignSolver": false,
+        "arrowAlignSolver.blockWrong": false,
+        "arrowAlignSolver.blockWrongType": 0
+      },
+      "I4 helper": {
+        "i4Helper": true,
+        "i4Helper.completedColor": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 127
+        },
+        "i4Helper.activeColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        },
+        "i4Helper.renderThroughWalls": true
+      },
+      "Lights solver": {
+        "lightsSolver": false,
+        "lightsSolver.color": {
+          "r": 0,
+          "g": 255,
+          "b": 255,
+          "a": 127
+        }
+      },
+      "Simons-Says solver": {
+        "simonSaysSolver": true,
+        "simonSaysSolver.blockWrong": false,
+        "simonSaysSolver.blockWrongType": 0,
+        "simonSaysSolver.firstColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        },
+        "simonSaysSolver.secondColor": {
+          "r": 255,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        },
+        "simonSaysSolver.thirdColor": {
+          "r": 255,
+          "g": 165,
+          "b": 0,
+          "a": 127
+        }
+      }
+    },
+    "Highlights": {
+      "Door highlight": {
+        "doorHighlight": true,
+        "doorHighlight.filled": false,
+        "doorHighlight.outlined": true,
+        "doorHighlight.witherWithKey": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 255
+        },
+        "doorHighlight.witherNoKey": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 255
+        },
+        "doorHighlight.bloodWithKey": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 255
+        },
+        "doorHighlight.bloodNoKey": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Key highlight": {
+        "keyHighlight": true,
+        "keyHighlight.filled": false,
+        "keyHighlight.outlined": true,
+        "keyHighlight.highlightWither": true,
+        "keyHighlight.highlightBlood": true,
+        "keyHighlight.witherColor": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "keyHighlight.bloodColor": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Star mob highlight": {
+        "starMobHighlight": true,
+        "starMobHighlight.starMobsColor": {
+          "r": 0,
+          "g": 255,
+          "b": 255,
+          "a": 127
+        }
+      },
+      "Teammate highlight": {
+        "teammateHighlight": false,
+        "teammateHighlight.mageColor": {
+          "r": 85,
+          "g": 255,
+          "b": 255,
+          "a": 255
+        },
+        "teammateHighlight.archerColor": {
+          "r": 255,
+          "g": 170,
+          "b": 0,
+          "a": 255
+        },
+        "teammateHighlight.healerColor": {
+          "r": 255,
+          "g": 85,
+          "b": 255,
+          "a": 255
+        },
+        "teammateHighlight.tankColor": {
+          "r": 0,
+          "g": 170,
+          "b": 0,
+          "a": 255
+        },
+        "teammateHighlight.bersColor": {
+          "r": 170,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Wither highlight": {
+        "witherHighlight": false,
+        "witherHighlight.color": {
+          "r": 0,
+          "g": 255,
+          "b": 255,
+          "a": 127
+        }
+      }
+    },
+    "Map": {
+      "Toggle map": {
+        "dungeonMap": true,
+        "dungeonMap.forcePaul": false
+      },
+      "Player icons": {
+        "playerIcons": true,
+        "playerIcons.showPlayerHead": true,
+        "playerIcons.showOnlyOwnHeadAsArrow": true,
+        "playerIcons.showOwnPlayer": true,
+        "playerIcons.showPlayerNametags": true,
+        "playerIcons.playerHeadsUnder": true,
+        "playerIcons.iconClassColors": true,
+        "playerIcons.playerIconSize": 1,
+        "playerIcons.playerIconBorderSize": 0.2,
+        "playerIcons.playerIconBorderColor": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Class colors": {
+        "classColors": true,
+        "classColors.healerColor": {
+          "r": 240,
+          "g": 70,
+          "b": 240,
+          "a": 255
+        },
+        "classColors.mageColor": {
+          "r": 70,
+          "g": 210,
+          "b": 210,
+          "a": 255
+        },
+        "classColors.berserkColor": {
+          "r": 70,
+          "g": 210,
+          "b": 210,
+          "a": 255
+        },
+        "classColors.archerColor": {
+          "r": 254,
+          "g": 223,
+          "b": 0,
+          "a": 255
+        },
+        "classColors.tankColor": {
+          "r": 30,
+          "g": 170,
+          "b": 50,
+          "a": 255
+        }
+      },
+      "Room labels": {
+        "roomLabels": true,
+        "roomLabels.puzzleCheckmarkMode": 0,
+        "roomLabels.normalCheckmarkMode": 2,
+        "roomLabels.roomLabelScale": 1,
+        "roomLabels.scaleTextToFitRoom": true,
+        "roomLabels.textShadow": false,
+        "roomLabels.showClearedRoomCheckmarks": false,
+        "roomLabels.clearedRoomCheckmarkScale": 0.6500000134110451,
+        "roomLabels.checkmarkScale": 1
+      },
+      "Room text colors": {
+        "roomTextColors": true,
+        "roomTextColors.roomTextNotClearedColor": "§7",
+        "roomTextColors.roomTextClearedColor": "§f",
+        "roomTextColors.roomTextSecretsColor": "§a",
+        "roomTextColors.roomTextFailedColor": "§c"
+      },
+      "Secrets text colors": {
+        "secretsTextColors": true,
+        "secretsTextColors.secretsTextNotClearedColor": "§7",
+        "secretsTextColors.secretsTextClearedColor": "§f",
+        "secretsTextColors.secretsTextSecretsColor": "§a"
+      },
+      "Puzzle icons": {
+        "puzzleIcons": true,
+        "puzzleIcons.renderPuzzleIcons": true,
+        "puzzleIcons.tintPuzzleIcons": true,
+        "puzzleIcons.puzzleIconScale": 1
+      },
+      "Room colors": {
+        "roomColors": true,
+        "roomColors.normalRoomColor": {
+          "r": 107,
+          "g": 58,
+          "b": 17,
+          "a": 255
+        },
+        "roomColors.puzzleRoomColor": {
+          "r": 117,
+          "g": 0,
+          "b": 133,
+          "a": 255
+        },
+        "roomColors.trapRoomColor": {
+          "r": 216,
+          "g": 127,
+          "b": 51,
+          "a": 255
+        },
+        "roomColors.yellowRoomColor": {
+          "r": 254,
+          "g": 223,
+          "b": 0,
+          "a": 255
+        },
+        "roomColors.bloodRoomColor": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "roomColors.fairyRoomColor": {
+          "r": 224,
+          "g": 0,
+          "b": 255,
+          "a": 255
+        },
+        "roomColors.entranceRoomColor": {
+          "r": 20,
+          "g": 133,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Door colors": {
+        "doorColors": true,
+        "doorColors.changeDoorColorOnOpen": false,
+        "doorColors.normalDoorColor": {
+          "r": 80,
+          "g": 40,
+          "b": 10,
+          "a": 255
+        },
+        "doorColors.witherDoorColor": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "doorColors.bloodDoorColor": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "doorColors.entranceDoorColor": {
+          "r": 20,
+          "g": 133,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Map display": {
+        "mapDisplay": true,
+        "mapDisplay.bossMap": true,
+        "mapDisplay.scoreMap": true,
+        "mapDisplay.mapBorder": true,
+        "mapDisplay.mapBorderWidth": 2,
+        "mapDisplay.mapBorderColor": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "mapDisplay.mapBackgroundColor": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 100
+        }
+      },
+      "Map info display": {
+        "mapInfo": true,
+        "mapInfo.mapInfoUnder": true,
+        "mapInfo.infoTextShadow": false,
+        "mapInfo.mapInfoScale": 0.6
+      }
+    },
+    "Solvers": {
+      "Blaze solver": {
+        "blazeSolver": false,
+        "blazeSolver.blazeCount": 2.472727209329605,
+        "blazeSolver.lineColor": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 255
+        },
+        "blazeSolver.firstColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        },
+        "blazeSolver.secondColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        },
+        "blazeSolver.thirdColor": {
+          "r": 255,
+          "g": 165,
+          "b": 0,
+          "a": 127
+        }
+      },
+      "Boulder solver": {
+        "boulderSolver": false,
+        "boulderSolver.boxColor": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 127
+        },
+        "boulderSolver.clickColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 255
+        },
+        "boulderSolver.showAll": false
+      },
+      "Creeper beam solver": {
+        "creeperBeamSolver": false,
+        "creeperBeamSolver.showLines": true,
+        "creeperBeamSolver.phase": true,
+        "creeperBeamSolver.removeOnClick": true
+      },
+      "Livid solver": {
+        "lividSolver": false,
+        "lividSolver.color": {
+          "r": 0,
+          "g": 255,
+          "b": 255,
+          "a": 127
+        },
+        "lividSolver.line": false,
+        "lividSolver.iceSprayTimer": false,
+        "lividSolver.ticksInsteadOfTime": true
+      },
+      "Quiz solver": {
+        "quizSolver": false,
+        "quizSolver.boxColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        },
+        "quizSolver.beam": true,
+        "quizSolver.timer": false
+      },
+      "Teleport maze solver": {
+        "tpMazeSolver": false,
+        "tpMazeSolver.correctColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        },
+        "tpMazeSolver.wrongColor": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 127
+        }
+      },
+      "Three weirdos solver": {
+        "weirdosSolver": false,
+        "weirdosSolver.correctColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        },
+        "weirdosSolver.wrongColor": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 127
+        },
+        "weirdosSolver.highlightWrongChests": true
+      },
+      "Tic-Tac-Toe solver": {
+        "ticTacToeSolver": false,
+        "ticTacToeSolver.boxColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 127
+        }
+      },
+      "Water board solver": {
+        "waterBoardSolver": false,
+        "waterBoardSolver.firstColor": {
+          "r": 0,
+          "g": 255,
+          "b": 0,
+          "a": 255
+        },
+        "waterBoardSolver.secondTracerColor": {
+          "r": 255,
+          "g": 255,
+          "b": 0,
+          "a": 255
+        }
+      },
+      "Puzzle timer": {
+        "puzzleTimer": false,
+        "puzzleTimer.useTrueTime": false
+      }
+    }
+  }
+}

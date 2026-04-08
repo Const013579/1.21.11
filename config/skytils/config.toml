@@ -1,0 +1,14 @@
+
+[general]
+
+	[general.other]
+		last_launched_skytils_version = "2.0.0-alpha.6"
+
+[miscellaneous]
+
+	[miscellaneous.quality_of_life]
+		hide_potion_effects_in_inventory = true
+		dropped_item_scale = 1.0
+		press_enter_to_confirm_sign_popups = false
+		prevent_cursor_reset = false
+

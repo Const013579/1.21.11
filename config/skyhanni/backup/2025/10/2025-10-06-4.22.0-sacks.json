@@ -1,0 +1,117 @@
+{
+  "players": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "profiles": {
+        "coconut": {
+          "sackContents": {
+            "SEEDS": {
+              "amount": 126,
+              "lastChange": 126,
+              "status": "OUTDATED"
+            },
+            "WHEAT": {
+              "amount": 79,
+              "lastChange": 79,
+              "status": "OUTDATED"
+            },
+            "BOX_OF_SEEDS": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "OIL_BARREL": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "ENDER_PEARL": {
+              "amount": 2,
+              "lastChange": 2,
+              "status": "OUTDATED"
+            },
+            "HEAVY_PEARL": {
+              "amount": 4,
+              "lastChange": 4,
+              "status": "OUTDATED"
+            },
+            "BIOFUEL": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "COMPOST": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "GOLDEN_CARROT": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_CARROT": {
+              "amount": 1445,
+              "lastChange": 144,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_SUGAR": {
+              "amount": 113,
+              "lastChange": 86,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_POTATO": {
+              "amount": 284,
+              "lastChange": 142,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_COCOA": {
+              "amount": 256,
+              "lastChange": 128,
+              "status": "OUTDATED"
+            },
+            "DUNG": {
+              "amount": 2,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_CACTUS_GREEN": {
+              "amount": 343,
+              "lastChange": 257,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_PUMPKIN": {
+              "amount": 43,
+              "lastChange": 43,
+              "status": "OUTDATED"
+            },
+            "ENCHANTED_BROWN_MUSHROOM": {
+              "amount": 66,
+              "lastChange": 66,
+              "status": "OUTDATED"
+            },
+            "HONEY_JAR": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "PLANT_MATTER": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "CHEESE_FUEL": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            },
+            "SAND": {
+              "amount": 1,
+              "lastChange": 1,
+              "status": "OUTDATED"
+            }
+          }
+        }
+      }
+    }
+  }
+}

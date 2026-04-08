@@ -1,0 +1,115 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "Coconut": {
+        "purse": 5.7262994E8,
+        "purseType": "NORMAL",
+        "personalBank": 0,
+        "coopBank": 1000000000,
+        "motes": 0,
+        "bits": 11610,
+        "gems": 0,
+        "copper": 0,
+        "sowdust": 0,
+        "northStars": 0,
+        "soulflow": 0
+      }
+    },
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "Coconut": {
+        "purse": 1.9048898745E10,
+        "purseType": "NORMAL",
+        "personalBank": 2100000000,
+        "coopBank": 19000000000,
+        "motes": 12854436,
+        "bits": 5150687,
+        "gems": 0,
+        "copper": 477900,
+        "sowdust": 392201843,
+        "northStars": 973,
+        "soulflow": 145833
+      },
+      "Lemon": {
+        "purse": 2787871.0,
+        "purseType": "PIGGY",
+        "personalBank": 0,
+        "coopBank": 1,
+        "motes": 0,
+        "bits": 0,
+        "gems": 0,
+        "copper": 0,
+        "sowdust": 0,
+        "northStars": 0,
+        "soulflow": 0
+      },
+      "Cucumber": {
+        "purse": 100.0,
+        "purseType": "NORMAL",
+        "personalBank": 0,
+        "coopBank": 0,
+        "motes": 0,
+        "bits": 0,
+        "gems": 0,
+        "copper": 0,
+        "sowdust": 0,
+        "northStars": 0,
+        "soulflow": 0
+      },
+      "Pear": {
+        "purse": 7548256.0,
+        "purseType": "NORMAL",
+        "personalBank": 1,
+        "coopBank": 0,
+        "motes": 0,
+        "bits": 0,
+        "gems": 0,
+        "copper": 0,
+        "sowdust": 0,
+        "northStars": 0,
+        "soulflow": 0
+      },
+      "Blueberry": {
+        "purse": 3.6820644E7,
+        "purseType": "PIGGY",
+        "personalBank": 0,
+        "coopBank": 0,
+        "motes": 0,
+        "bits": 24889,
+        "gems": 0,
+        "copper": 0,
+        "sowdust": 0,
+        "northStars": 0,
+        "soulflow": 0
+      },
+      "Kiwi": {
+        "purse": 15277.0,
+        "purseType": "NORMAL",
+        "personalBank": 0,
+        "coopBank": 0,
+        "motes": 0,
+        "bits": 0,
+        "gems": 0,
+        "copper": 0,
+        "sowdust": 0,
+        "northStars": 0,
+        "soulflow": 0
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "purse": 2.4311308E7,
+        "purseType": "NORMAL",
+        "personalBank": 0,
+        "coopBank": 431500000,
+        "motes": 0,
+        "bits": 764,
+        "gems": 0,
+        "copper": 12969,
+        "sowdust": 803625,
+        "northStars": 0,
+        "soulflow": 0
+      }
+    }
+  }
+}

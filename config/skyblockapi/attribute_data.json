@@ -1,0 +1,852 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "Coconut": {
+        "attribute:l27": {
+          "owned": 197,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "item:skyblock_pest": {
+          "owned": 4,
+          "syphoned": 0
+        },
+        "attribute:c11": {
+          "owned": 31,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c29": {
+          "owned": 10,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:e26": {
+          "owned": 15,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:c17": {
+          "owned": 104,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c1": {
+          "owned": 2,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c2": {
+          "owned": 135,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c3": {
+          "owned": 6,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c4": {
+          "owned": 37,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c5": {
+          "owned": 28,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c7": {
+          "owned": 135,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c8": {
+          "owned": 26,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c9": {
+          "owned": 5,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c12": {
+          "owned": 43,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c14": {
+          "owned": 150,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c15": {
+          "owned": 98,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c16": {
+          "owned": 2,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c18": {
+          "owned": 261,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c20": {
+          "owned": 41,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c21": {
+          "owned": 246,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c23": {
+          "owned": 2,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c24": {
+          "owned": 180,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c25": {
+          "owned": 31,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c27": {
+          "owned": 1108,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c30": {
+          "owned": 50,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c34": {
+          "owned": 1,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c35": {
+          "owned": 1,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c36": {
+          "owned": 6,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:u2": {
+          "owned": 166,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u4": {
+          "owned": 1,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u7": {
+          "owned": 1,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u11": {
+          "owned": 1,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u12": {
+          "owned": 5,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u15": {
+          "owned": 120,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u16": {
+          "owned": 1,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u18": {
+          "owned": 149,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u20": {
+          "owned": 34,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u24": {
+          "owned": 517,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u25": {
+          "owned": 18,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u27": {
+          "owned": 812,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u28": {
+          "owned": 1,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u29": {
+          "owned": 18,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u30": {
+          "owned": 19,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u31": {
+          "owned": 8,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u32": {
+          "owned": 228,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u33": {
+          "owned": 1150,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u36": {
+          "owned": 7,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u38": {
+          "owned": 16,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:r2": {
+          "owned": 122,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r3": {
+          "owned": 2,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r4": {
+          "owned": 3,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r6": {
+          "owned": 75,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r7": {
+          "owned": 6,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r11": {
+          "owned": 9,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r13": {
+          "owned": 1,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r16": {
+          "owned": 1,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r18": {
+          "owned": 26,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r21": {
+          "owned": 7,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r22": {
+          "owned": 3,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r30": {
+          "owned": 12,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r36": {
+          "owned": 164,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r39": {
+          "owned": 441,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r42": {
+          "owned": 195,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r44": {
+          "owned": 11,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r45": {
+          "owned": 6,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r46": {
+          "owned": 1,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r49": {
+          "owned": 161,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r50": {
+          "owned": 25,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r53": {
+          "owned": 2,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r56": {
+          "owned": 130,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r60": {
+          "owned": 5,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:e2": {
+          "owned": 82,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e7": {
+          "owned": 1,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e11": {
+          "owned": 2,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e14": {
+          "owned": 284,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e17": {
+          "owned": 165,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e18": {
+          "owned": 17,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e20": {
+          "owned": 69,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e21": {
+          "owned": 2,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e27": {
+          "owned": 138,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e29": {
+          "owned": 4,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e33": {
+          "owned": 10,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e34": {
+          "owned": 573,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:l2": {
+          "owned": 41,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l4": {
+          "owned": 6,
+          "syphoned": 0,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l9": {
+          "owned": 233,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l17": {
+          "owned": 6,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l20": {
+          "owned": 3,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l26": {
+          "owned": 228,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l28": {
+          "owned": 535,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l30": {
+          "owned": 5,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l33": {
+          "owned": 4,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l48": {
+          "owned": 741,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:c39": {
+          "owned": 155,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:u10": {
+          "owned": 619,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:r63": {
+          "owned": 73,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:e24": {
+          "owned": 2,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e39": {
+          "owned": 24,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e42": {
+          "owned": 26,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:l15": {
+          "owned": 49,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        }
+      },
+      "Watermelon": {
+        "attribute:c11": {
+          "owned": 24,
+          "syphoned": 0,
+          "rarity": "COMMON"
+        },
+        "attribute:c4": {
+          "owned": 0,
+          "syphoned": 2,
+          "rarity": "COMMON"
+        },
+        "attribute:c12": {
+          "owned": 1,
+          "syphoned": 0,
+          "rarity": "COMMON"
+        },
+        "attribute:r49": {
+          "owned": 1,
+          "syphoned": 0,
+          "rarity": "RARE"
+        },
+        "attribute:c29": {
+          "owned": 11,
+          "syphoned": 0,
+          "rarity": "COMMON"
+        }
+      },
+      "Lemon": {
+        "attribute:c11": {
+          "owned": 32,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c17": {
+          "owned": 0,
+          "syphoned": 4,
+          "rarity": "COMMON"
+        },
+        "attribute:c4": {
+          "owned": 0,
+          "syphoned": 4,
+          "rarity": "COMMON"
+        },
+        "attribute:c12": {
+          "owned": 0,
+          "syphoned": 1,
+          "rarity": "COMMON"
+        },
+        "attribute:c5": {
+          "owned": 0,
+          "syphoned": 1,
+          "rarity": "COMMON"
+        },
+        "attribute:c7": {
+          "owned": 0,
+          "syphoned": 1,
+          "rarity": "COMMON"
+        },
+        "attribute:c9": {
+          "owned": 0,
+          "syphoned": 1,
+          "rarity": "COMMON"
+        },
+        "attribute:c29": {
+          "owned": 0,
+          "syphoned": 46,
+          "rarity": "COMMON"
+        }
+      }
+    },
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "Papaya": {
+        "attribute:c11": {
+          "owned": 0,
+          "syphoned": 27,
+          "rarity": "COMMON"
+        },
+        "attribute:c17": {
+          "owned": 4,
+          "syphoned": 1,
+          "rarity": "COMMON"
+        },
+        "attribute:c4": {
+          "owned": 0,
+          "syphoned": 3,
+          "rarity": "COMMON"
+        },
+        "attribute:c12": {
+          "owned": 0,
+          "syphoned": 1,
+          "rarity": "COMMON"
+        },
+        "attribute:c29": {
+          "owned": 0,
+          "syphoned": 3,
+          "rarity": "COMMON"
+        },
+        "attribute:c7": {
+          "owned": 0,
+          "syphoned": 1,
+          "rarity": "COMMON"
+        },
+        "attribute:c14": {
+          "owned": 0,
+          "syphoned": 1,
+          "rarity": "COMMON"
+        }
+      },
+      "Coconut": {
+        "attribute:l27": {
+          "owned": 13,
+          "syphoned": 0,
+          "rarity": "LEGENDARY"
+        }
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "attribute:u24": {
+          "owned": 54,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:c18": {
+          "owned": 3,
+          "syphoned": 31,
+          "rarity": "COMMON"
+        },
+        "attribute:c11": {
+          "owned": 2,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c12": {
+          "owned": 1,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c17": {
+          "owned": 2,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c21": {
+          "owned": 17,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c27": {
+          "owned": 4,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c29": {
+          "owned": 37,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c30": {
+          "owned": 4,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:u25": {
+          "owned": 2,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u36": {
+          "owned": 2,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:u38": {
+          "owned": 18,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:r6": {
+          "owned": 120,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r9": {
+          "owned": 4,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r10": {
+          "owned": 0,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r36": {
+          "owned": 11,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r39": {
+          "owned": 4,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r45": {
+          "owned": 3,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r49": {
+          "owned": 35,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r53": {
+          "owned": 12,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r63": {
+          "owned": 6,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:e26": {
+          "owned": 6,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e33": {
+          "owned": 16,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:e39": {
+          "owned": 5,
+          "syphoned": 32,
+          "rarity": "EPIC"
+        },
+        "attribute:l15": {
+          "owned": 3,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l27": {
+          "owned": 588,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:l30": {
+          "owned": 1,
+          "syphoned": 24,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:u7": {
+          "owned": 0,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:r31": {
+          "owned": 0,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r30": {
+          "owned": 0,
+          "syphoned": 1,
+          "rarity": "RARE"
+        },
+        "attribute:e15": {
+          "owned": 0,
+          "syphoned": 2,
+          "rarity": "EPIC"
+        },
+        "attribute:r29": {
+          "owned": 0,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:u10": {
+          "owned": 150,
+          "syphoned": 64,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:r21": {
+          "owned": 7,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:r64": {
+          "owned": 0,
+          "syphoned": 2,
+          "rarity": "RARE"
+        },
+        "attribute:l4": {
+          "owned": 1,
+          "syphoned": 0,
+          "rarity": "LEGENDARY"
+        },
+        "attribute:r34": {
+          "owned": 0,
+          "syphoned": 9,
+          "rarity": "RARE"
+        },
+        "attribute:c36": {
+          "owned": 15,
+          "syphoned": 96,
+          "rarity": "COMMON"
+        },
+        "attribute:c25": {
+          "owned": 0,
+          "syphoned": 17,
+          "rarity": "COMMON"
+        },
+        "attribute:u40": {
+          "owned": 0,
+          "syphoned": 0,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:r43": {
+          "owned": 0,
+          "syphoned": 48,
+          "rarity": "RARE"
+        },
+        "attribute:c9": {
+          "owned": 0,
+          "syphoned": 12,
+          "rarity": "COMMON"
+        },
+        "attribute:u22": {
+          "owned": 0,
+          "syphoned": 0,
+          "rarity": "UNCOMMON"
+        },
+        "attribute:r16": {
+          "owned": 0,
+          "syphoned": 48,
+          "rarity": "RARE"
+        }
+      }
+    }
+  }
+}

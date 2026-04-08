@@ -1,0 +1,65 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "Coconut": {
+        "slayers": {
+          "REVENANT_HORROR": {
+            "xp": 42788644,
+            "meterXp": 1027086
+          },
+          "TARANTULA_BROODFATHER": {
+            "xp": 6505875,
+            "meterXp": 66164416
+          },
+          "SVEN_PACKMASTER": {
+            "xp": 1074500,
+            "meterXp": 0
+          },
+          "VOIDGLOOM_SERAPH": {
+            "xp": 1257483,
+            "meterXp": 0
+          },
+          "RIFTSTALKER_BLOODFIEND": {
+            "xp": 29600,
+            "meterXp": 8750
+          },
+          "INFERNO_DEMONLORD": {
+            "xp": 3654875,
+            "meterXp": 0
+          }
+        }
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "slayers": {
+          "REVENANT_HORROR": {
+            "xp": 5110056,
+            "meterXp": 0
+          },
+          "TARANTULA_BROODFATHER": {
+            "xp": 1096105,
+            "meterXp": 0
+          },
+          "SVEN_PACKMASTER": {
+            "xp": 1000040,
+            "meterXp": 0
+          },
+          "VOIDGLOOM_SERAPH": {
+            "xp": 1477896,
+            "meterXp": 0
+          },
+          "RIFTSTALKER_BLOODFIEND": {
+            "xp": 3170,
+            "meterXp": 0
+          },
+          "INFERNO_DEMONLORD": {
+            "xp": 313939,
+            "meterXp": 1100
+          }
+        }
+      }
+    }
+  }
+}

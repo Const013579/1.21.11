@@ -1,0 +1,41 @@
+{
+  "7f44010bf7df43c1bc4f4b4d42182534": {
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "faction": "MAGE",
+      "kuudraPet": {
+        "tier": "UNCOMMON",
+        "skin": "KUUDRA_ABYSSAL",
+        "name": "[Lvl 99] Kuudra ✦",
+        "type": "KUUDRA",
+        "exp": 8445858.066488478
+      },
+      "kuudraKeyPrices": {
+        "KUUDRA_BURNING_TIER_KEY": 750000,
+        "KUUDRA_HOT_TIER_KEY": 400000,
+        "KUUDRA_FIERY_TIER_KEY": 1500000,
+        "KUUDRA_INFERNAL_TIER_KEY": 3000000,
+        "KUUDRA_TIER_KEY": 200000
+      }
+    }
+  },
+  "0220dff8a1094e18bef1699a405798f6": {
+    "6b884a95-5692-4318-97d9-7fa0737ed675": {
+      "faction": "MAGE",
+      "kuudraPet": {
+        "tier": "EPIC",
+        "uuid": "fa5bacba-5e6b-43c8-8216-87fa4b32c5f6",
+        "heldItem": "PET_ITEM_TIER_BOOST",
+        "name": "[Lvl 100] Kuudra",
+        "type": "KUUDRA",
+        "exp": 2.5373775374214668E7
+      },
+      "kuudraKeyPrices": {
+        "KUUDRA_INFERNAL_TIER_KEY": 2328000,
+        "KUUDRA_FIERY_TIER_KEY": 1164000,
+        "KUUDRA_BURNING_TIER_KEY": 582000,
+        "KUUDRA_HOT_TIER_KEY": 310400,
+        "KUUDRA_TIER_KEY": 155200
+      }
+    }
+  }
+}

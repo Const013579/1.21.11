@@ -1,0 +1,4895 @@
+{
+  "@skyocean:version": 1,
+  "@skyocean:data": {
+    "NORMAL": {
+      "inventory": [
+        {
+          "id": "minecraft:diamond_shovel",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:enchantment_glint_override": true,
+            "minecraft:unbreakable": {},
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Heroic Aspect of the Void",
+                  "color": "dark_purple"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Damage: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+120",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Strength: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+132 ",
+                    "color": "red"
+                  },
+                  {
+                    "text": "(+32)",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonus Attack Speed: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+3% ",
+                    "color": "yellow"
+                  },
+                  {
+                    "text": "(+3%)",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Intelligence: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+90 ",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": "(+80) ",
+                    "color": "blue"
+                  },
+                  {
+                    "text": "(+10)",
+                    "color": "light_purple"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "[",
+                    "color": "blue"
+                  },
+                  {
+                    "text": "✎",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": "]",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "blue"
+                  },
+                  {
+                    "text": "Ultimate Wise V",
+                    "color": "light_purple",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Reduces the ability mana cost of this",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "item by ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "50%",
+                    "color": "green"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "⦾ ",
+                    "color": "aqua",
+                    "bold": true
+                  },
+                  {
+                    "text": "Ability: Instant Transmission  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Teleport ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "12 blocks",
+                    "color": "green"
+                  },
+                  {
+                    "text": " ahead of you and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "gain ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+50 ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "✦ Speed",
+                    "color": "white"
+                  },
+                  {
+                    "text": " for ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "3 seconds",
+                    "color": "green"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Mana Cost: ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "18",
+                    "color": "dark_aqua"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Ether Transmission  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "SNEAK RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Teleport to your targeted block up",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "to ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "61 blocks ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "away.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Soulflow Cost: ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "1",
+                    "color": "dark_aqua"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Mana Cost: ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "73",
+                    "color": "dark_aqua"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "EPIC SWORD",
+                    "color": "dark_purple",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "enchantments": {
+                "ultimate_wise": 5,
+                "telekinesis": 1
+              },
+              "timestamp": 1622802540000,
+              "tuned_transmission": 4,
+              "modifier": "heroic",
+              "gems": {
+                "SAPPHIRE_0": "FINE"
+              },
+              "uuid": "cf66c34a-1dc3-4400-9c1b-59473dd89afc",
+              "donated_museum": 1,
+              "id": "ASPECT_OF_THE_VOID",
+              "power_ability_scroll": "SAPPHIRE_POWER_SCROLL",
+              "originTag": "CRAFTING_GRID_COLLECT",
+              "ethermerge": 1
+            }
+          }
+        },
+        {
+          "id": "minecraft:blaze_rod",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:enchantment_glint_override": true,
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Builder's Ruler",
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Area Planner  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Right-Click the top of a block to",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "place a line of blocks.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Organized Builder  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "SNEAK RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Sneak Right-Click a block to collect",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "all blocks in a line.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Built-in Storage  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "LEFT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Opens the ruler storage. Blocks will",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "be placed from your inventory or",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "the ruler storage.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "LEGENDARY",
+                    "color": "gold",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "timestamp": 1676446500000,
+              "id": "BUILDERS_RULER",
+              "builder's_ruler_data": [
+                31,
+                -117,
+                8,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -1,
+                -115,
+                81,
+                -53,
+                78,
+                -62,
+                64,
+                20,
+                -67,
+                5,
+                20,
+                -38,
+                24,
+                89,
+                105,
+                52,
+                110,
+                -58,
+                -60,
+                -60,
+                -72,
+                -128,
+                64,
+                120,
+                -119,
+                43,
+                -79,
+                -120,
+                52,
+                66,
+                49,
+                20,
+                -126,
+                -82,
+                -56,
+                -76,
+                51,
+                -64,
+                -60,
+                -46,
+                -110,
+                118,
+                26,
+                100,
+                -17,
+                111,
+                -72,
+                113,
+                -45,
+                -1,
+                -24,
+                -89,
+                -8,
+                33,
+                -58,
+                41,
+                -60,
+                -123,
+                9,
+                81,
+                111,
+                38,
+                -109,
+                -52,
+                -55,
+                -71,
+                -9,
+                -98,
+                51,
+                71,
+                1,
+                -112,
+                65,
+                98,
+                10,
+                0,
+                84,
+                19,
+                -112,
+                96,
+                68,
+                58,
+                -110,
+                96,
+                71,
+                117,
+                3,
+                -121,
+                75,
+                10,
+                36,
+                57,
+                -98,
+                -54,
+                -112,
+                -94,
+                -114,
+                53,
+                -125,
+                -72,
+                -110,
+                32,
+                -73,
+                25,
+                -95,
+                45,
+                27,
+                79,
+                125,
+                -15,
+                -4,
+                84,
+                32,
+                77,
+                -104,
+                -65,
+                -80,
+                -15,
+                74,
+                -80,
+                58,
+                -82,
+                71,
+                51,
+                2,
+                77,
+                -61,
+                69,
+                20,
+                86,
+                27,
+                38,
+                -77,
+                25,
+                95,
+                93,
+                -95,
+                7,
+                27,
+                91,
+                20,
+                53,
+                -103,
+                -57,
+                17,
+                -118,
+                66,
+                26,
+                -123,
+                118,
+                95,
+                -69,
+                107,
+                15,
+                -112,
+                -38,
+                -47,
+                -44,
+                123,
+                56,
+                -116,
+                -62,
+                -38,
+                -122,
+                -127,
+                17,
+                -119,
+                57,
+                -90,
+                -19,
+                90,
+                -49,
+                121,
+                56,
+                22,
+                -72,
+                56,
+                -86,
+                -21,
+                115,
+                95,
+                -76,
+                85,
+                -117,
+                -56,
+                114,
+                -103,
+                35,
+                -112,
+                60,
+                36,
+                -59,
+                29,
+                -81,
+                -88,
+                -87,
+                -40,
+                65,
+                38,
+                69,
+                -127,
+                79,
+                9,
+                90,
+                50,
+                62,
+                99,
+                14,
+                -30,
+                51,
+                -118,
+                110,
+                2,
+                102,
+                19,
+                -22,
+                -99,
+                -5,
+                104,
+                -124,
+                29,
+                114,
+                42,
+                20,
+                -19,
+                71,
+                33,
+                22,
+                123,
+                -121,
+                -70,
+                -38,
+                -21,
+                118,
+                123,
+                122,
+                6,
+                82,
+                58,
+                -98,
+                83,
+                56,
+                16,
+                -80,
+                -26,
+                76,
+                -104,
+                -61,
+                98,
+                117,
+                31,
+                -81,
+                -17,
+                -21,
+                6,
+                80,
+                32,
+                123,
+                -5,
+                -62,
+                61,
+                -36,
+                -32,
+                -36,
+                99,
+                102,
+                -64,
+                -87,
+                -97,
+                -119,
+                63,
+                6,
+                -78,
+                -102,
+                -34,
+                -46,
+                116,
+                -83,
+                -87,
+                -11,
+                7,
+                -29,
+                81,
+                67,
+                111,
+                -118,
+                49,
+                65,
+                32,
+                -16,
+                -77,
+                -86,
+                89,
+                -81,
+                88,
+                -123,
+                90,
+                49,
+                87,
+                41,
+                -107,
+                105,
+                -82,
+                -116,
+                75,
+                86,
+                -18,
+                -46,
+                44,
+                -42,
+                114,
+                37,
+                -45,
+                -86,
+                -109,
+                18,
+                46,
+                86,
+                10,
+                -92,
+                -110,
+                2,
+                -103,
+                -77,
+                57,
+                -11,
+                57,
+                -98,
+                47,
+                0,
+                -92,
+                55,
+                -29,
+                -28,
+                105,
+                9,
+                -112,
+                -128,
+                -35,
+                38,
+                -98,
+                -29,
+                41,
+                -123,
+                45,
+                -75,
+                -114,
+                3,
+                30,
+                -65,
+                -29,
+                -72,
+                -34,
+                -60,
+                -15,
+                -81,
+                8,
+                36,
+                -40,
+                -117,
+                -62,
+                -119,
+                -80,
+                -4,
+                -45,
+                112,
+                12,
+                26,
+                110,
+                96,
+                35,
+                -29,
+                55,
+                -97,
+                -78,
+                -47,
+                27,
+                118,
+                -58,
+                -122,
+                112,
+                -8,
+                -121,
+                -64,
+                45,
+                -11,
+                5,
+                20,
+                63,
+                32,
+                -70,
+                79,
+                2,
+                0,
+                0
+              ],
+              "uuid": "478ae516-83ce-409f-bd5e-83777db1fb03"
+            }
+          }
+        },
+        {
+          "id": "minecraft:stick",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:enchantment_glint_override": true,
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "InfiniDirt™ Wand",
+                  "color": "green"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Place Dirt  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Place a dirt block.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Costs ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "1 coin",
+                    "color": "gold"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Can be used within the Builder's Wand!",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "UNCOMMON",
+                    "color": "green",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "uuid": "a41d64e1-e2d4-44c9-8675-48afb08a36db",
+              "timestamp": 1675608000000,
+              "id": "INFINIDIRT_WAND"
+            }
+          }
+        },
+        {
+          "id": "minecraft:diamond_pickaxe",
+          "count": 1,
+          "components": {
+            "minecraft:enchantments": {
+              "minecraft:efficiency": 10
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:unbreakable": {},
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Diamond Pickaxe",
+                  "color": "green"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Breaking Power 4",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Damage: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+30",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Mining Speed: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+220",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Efficiency X",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Increases how quickly your tool",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "breaks blocks.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Maniac Miner  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Grants ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+1Ⓟ Breaking Power",
+                    "color": "dark_green"
+                  },
+                  {
+                    "text": " and a",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "stack of ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+10☘ Mining Fortune ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "(caps",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "at 500) ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "per block broken for ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "30s",
+                    "color": "green"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Each block broken consumes ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "20 Mana",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Cooldown: ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "120s",
+                    "color": "green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "This item can be reforged!",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "UNCOMMON PICKAXE",
+                    "color": "green",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "enchantments": {
+                "efficiency": 10
+              },
+              "id": "DIAMOND_PICKAXE",
+              "timestamp": 1678644840000,
+              "uuid": "5c9fa918-4096-4201-b620-11678c9c4b0a"
+            }
+          }
+        },
+        {
+          "id": "minecraft:diamond_shovel",
+          "count": 1,
+          "components": {
+            "minecraft:enchantments": {
+              "minecraft:efficiency": 5
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:unbreakable": {},
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Diamond Shovel",
+                  "color": "green"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Damage: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+30",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Efficiency V",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Increases how quickly your tool",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "breaks blocks.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "UNCOMMON SHOVEL",
+                    "color": "green",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "enchantments": {
+                "efficiency": 5
+              },
+              "id": "DIAMOND_SPADE",
+              "timestamp": 1752361434841,
+              "uuid": "8d820515-c76c-41c9-81c9-9de3cf905774"
+            }
+          }
+        },
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:enchantment_glint_override": true,
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Basket of Seeds",
+                  "color": "dark_purple"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Seed Storage  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "LEFT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Place seeds in the basket.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Farmer's Delight  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Automatically seed a row of farmland.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "EPIC",
+                    "color": "dark_purple",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:profile": {
+              "id": [
+                -1129307597,
+                -473088048,
+                -1240461738,
+                1192344684
+              ],
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "eyJ0aW1lc3RhbXAiOjE1MjMyOTMxNjcwNTksInByb2ZpbGVJZCI6ImUzYjQ0NWM4NDdmNTQ4ZmI4YzhmYTNmMWY3ZWZiYThlIiwicHJvZmlsZU5hbWUiOiJNaW5pRGlnZ2VyVGVzdCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E2YmY5MTZlMjhjY2I4MGI0ZWJmYWNmOTg2ODZhZDZhZjdjNGZiMjU3ZTU3YThjYjc4YzcxZDE5ZGNjYjIifX19",
+                  "signature": "dNpRKFr9XaxxrctZ8e/AC46QeUys90cVnX1VAjY3FNWcFzO2J+So13J0sypMeDpV70n53JMgBQ/4sqITafPdmbd5DxBRUNa7WLeTzVVCUGp+YIXkCMX/PNfadbjJ8Bq/mDWvICOJ9zRiBbiQ3kOctDBftAk1hIc0sQ08q5V22sLy+i25aeAl3v5v2vKaeYNLHDHHPow/uWhKaaoza4uoQGaSNMCtFXq0dYovPGs27K7PT7ad49f+luK13wavGwIatHgdcjXKvTIjD4UJMCpRkvAEqxd/FH7B4HKYyKmu8OjWneqOxz2Z+j6BzTbyNmcALgIkA4rWeXTFCeu1WaYrW9sdi6m5e1aP8y2i4iQ4qBtP4IWhdRKy2vDtgoQnx0VgDEsJhGXODVorD0zCB1DzLJGSMSgveOeELzRr6ag3HNgM5cD8OVGQQU+fHhNrTunTaBHcVR4OKUN09m0MOYeQcnKvTaYAf10iH3BiECNg0LTOC/w9hZWbV8zlwuO114eCRIajQydotsAEARAr0P/ES5CYYSX9fTaQg6v6nuuIElcznktSNMeKoEW/QoGv9/pLP+RHu86XqZqib8uKouxGLm69rmzrod38ChI9RGDAt2Czz4/8uxx7Rka2XIcaqlSxMhaVGTWVcI1vMHlvY5Vp3CLK+h+SxzJVjHDXTkkONg4="
+                }
+              ]
+            },
+            "minecraft:custom_data": {
+              "timestamp": 1681918140000,
+              "id": "BASKET_OF_SEEDS",
+              "uuid": "15b4d8fb-9fcd-4331-aee0-56be4bd11158",
+              "basket_of_seeds_data": [
+                31,
+                -117,
+                8,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -1,
+                -19,
+                -50,
+                61,
+                -82,
+                -126,
+                64,
+                28,
+                4,
+                -16,
+                1,
+                -12,
+                9,
+                27,
+                19,
+                -85,
+                -41,
+                -65,
+                -50,
+                27,
+                -88,
+                -91,
+                6,
+                49,
+                -102,
+                -8,
+                81,
+                112,
+                -126,
+                85,
+                -2,
+                -110,
+                77,
+                22,
+                49,
+                -80,
+                38,
+                122,
+                34,
+                -18,
+                -63,
+                -63,
+                -116,
+                88,
+                88,
+                -39,
+                -65,
+                106,
+                -90,
+                -100,
+                -103,
+                -30,
+                -89,
+                -128,
+                8,
+                -98,
+                81,
+                0,
+                38,
+                -8,
+                -60,
+                -121,
+                111,
+                50,
+                111,
+                -20,
+                -95,
+                31,
+                -105,
+                -73,
+                -117,
+                -13,
+                21,
+                2,
+                -89,
+                -13,
+                0,
+                -47,
+                -38,
+                100,
+                -78,
+                -78,
+                58,
+                -81,
+                -69,
+                -45,
+                83,
+                97,
+                -112,
+                -103,
+                -6,
+                106,
+                -11,
+                35,
+                66,
+                111,
+                91,
+                86,
+                18,
+                118,
+                109,
+                -128,
+                -33,
+                -74,
+                -103,
+                -74,
+                -51,
+                44,
+                46,
+                -83,
+                -107,
+                -109,
+                51,
+                -27,
+                -27,
+                111,
+                -29,
+                -92,
+                -24,
+                -90,
+                97,
+                -37,
+                -100,
+                -37,
+                -58,
+                -58,
+                -121,
+                -35,
+                -18,
+                -80,
+                15,
+                -47,
+                -37,
+                -21,
+                66,
+                16,
+                118,
+                101,
+                42,
+                -110,
+                -43,
+                80,
+                24,
+                37,
+                119,
+                87,
+                -23,
+                -123,
+                115,
+                -107,
+                57,
+                -34,
+                -100,
+                -44,
+                -31,
+                -101,
+                -127,
+                126,
+                -102,
+                36,
+                -53,
+                -12,
+                -115,
+                -6,
+                89,
+                -22,
+                66,
+                -25,
+                -14,
+                13,
+                -100,
+                19,
+                72,
+                32,
+                -127,
+                4,
+                18,
+                72,
+                32,
+                -127,
+                4,
+                18,
+                72,
+                32,
+                -127,
+                4,
+                18,
+                72,
+                32,
+                -127,
+                4,
+                18,
+                72,
+                32,
+                -127,
+                4,
+                18,
+                72,
+                32,
+                -127,
+                4,
+                18,
+                72,
+                32,
+                -127,
+                -1,
+                3,
+                -60,
+                11,
+                27,
+                44,
+                51,
+                -117,
+                99,
+                28,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {},
+        {
+          "id": "minecraft:lead",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Everstretch Lasso",
+                  "color": "dark_purple"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Hunting Tool",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Throw  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Throw the Lasso at ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Forest",
+                    "color": "dark_green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "dark_green"
+                  },
+                  {
+                    "text": "creatures and hold them still until",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "they lose all their ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "stamina",
+                    "color": "blue"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Reel In  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "RIGHT CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Reel in creatures caught by the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Lasso each time their ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "stamina",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "blue"
+                  },
+                  {
+                    "text": "depletes.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Creatures lose stamina ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "60% ",
+                    "color": "dark_green"
+                  },
+                  {
+                    "text": "faster.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "EPIC LASSO",
+                    "color": "dark_purple",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "timestamp": 1751723139839,
+              "id": "EVERSTRETCH_LASSO",
+              "donated_museum": 1,
+              "uuid": "93ff54c2-8d24-45d2-9a38-cc836ada4736"
+            }
+          }
+        },
+        {
+          "id": "minecraft:nether_star",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "SkyBlock Menu ",
+                  "color": "green"
+                },
+                {
+                  "text": "(Click)",
+                  "color": "gray"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "View all of your SkyBlock progress,",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "including your Skills, Collections,",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Recipes, and more!",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Click to open!",
+                    "color": "yellow"
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "id": "SKYBLOCK_MENU"
+            }
+          }
+        },
+        {
+          "id": "minecraft:diamond_hoe",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:enchantment_glint_override": true,
+            "minecraft:unbreakable": {},
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Hoe of Greatest Tilling",
+                  "color": "dark_purple"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Tills a row of farmland. The perfect",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "accessory to the ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Basket of Seeds",
+                    "color": "dark_purple"
+                  },
+                  {
+                    "text": "!",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "This item can be reforged!",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "EPIC HOE",
+                    "color": "dark_purple",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "timestamp": 1676893920000,
+              "id": "HOE_OF_GREATEST_TILLING",
+              "donated_museum": 1,
+              "uuid": "99c2dde5-236a-49d0-92ea-66c3b2a93c12"
+            }
+          }
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:sponge",
+          "count": 57,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Plumber's Sponge",
+                  "color": "green"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Instructions:",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "1. ",
+                    "color": "yellow"
+                  },
+                  {
+                    "text": "Place on water.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "2. ",
+                    "color": "yellow"
+                  },
+                  {
+                    "text": "Drains other water.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "3. ",
+                    "color": "yellow"
+                  },
+                  {
+                    "text": "Double-bill client.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Thanks Plumber Joe!",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Also works with lava and floating liquids!",
+                    "color": "yellow"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "UNCOMMON",
+                    "color": "green",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "id": "PLUMBER_SPONGE"
+            }
+          }
+        },
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Empty Thunder Bottle",
+                  "color": "dark_purple"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "This bottle is empty, I wonder if",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "there is a way to charge it up...",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Charge: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "5,405",
+                    "color": "yellow"
+                  },
+                  {
+                    "text": "/",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "50,000",
+                    "color": "yellow"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "EPIC",
+                    "color": "dark_purple",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:profile": {
+              "id": [
+                -454080642,
+                -2051721765,
+                -2030684356,
+                -2093909626
+              ],
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTY0MTI0Mjc1NzEwMCwKICAicHJvZmlsZUlkIiA6ICJiNzVjZDRmMThkZjg0MmNlYjJhY2MxNTU5MTNiMjA0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJLcmlzdGlqb25hczEzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU3YTZkMzVlOWQ0MzU0MmQyNzUwYzQ4MzZiNDAzN2Y3NTE0NmViMjc4NzUzMmI0YzRjNWMzYjI2YmI2M2RjMTAiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+                  "signature": "AUdos2BUxp3C6tuXHtsso8mWxgTZBmOl3p1ZrBLj3NhL8fjz0iLWZYXl0ufZITPNH9C8gIVP6ypAXCIB4H8Vn6R30pb1JBbP8LnA0A3bS7HCPhneE34KsTqDoZYm1JOOypdj8256AuYnJbzzWgnESids5OmJSBh4ixIF23+p/5pmrsj81dRTrdH08BFDk8QRqr6R3JwtuGQQbiLnqLGI/K+dqLlzhjNLGp9qCUfaErTBUJqvexiRAoDaG9IcT1JIIPumdSmUiu+Rb7xzxtHHkdGr7/IAD8hXhn93PsGPjfbrmNY0UvQJTOT2wPHd7DWo1mRCwEJscDK92udOjS/r/qg6Vir07dc6okygSpzBjhPY0BRcSr1MevAL+pabP9kULrp9vUGl+dG4dbINsVRW2cqIQzS1LmVtgtpKhnGZRkwRjerORa+sIpCfg2FCGQh9kR97WSofdZEhOFF1J600GJ30fr2SHlmSR0k9ONPIouqR34KPNb/Csm28lV9He+PkO7N7uUqZri5aM5CXDRlDZJAiH8EHMoDBSQgK4OAhM6YNyl6UupqFAQgw/3I9AjBhY/5TZqx2q8ZyDNHH2HYuxyMOlKz5SCnrkREtDjLsvlChkNHB9tEbUQre5Mer6mSL2DQamUN8U8Rr1FF0y0DhGkB9+u31SUGmE0j+REVg0H4="
+                }
+              ]
+            },
+            "minecraft:custom_data": {
+              "timestamp": 1730626446633,
+              "id": "THUNDER_IN_A_BOTTLE_EMPTY",
+              "thunder_charge": 5405,
+              "uuid": "c1dd3d43-3e6f-473c-9b96-2c3565503ed3"
+            }
+          }
+        },
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Dungeon Orb",
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "When entering a Dungeon, this stone",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "adapts to its user and allows them to",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "use their class abilities.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "LEGENDARY DUNGEON ITEM",
+                    "color": "gold",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:profile": {
+              "id": [
+                2070536683,
+                1563704867,
+                -1669975637,
+                -294742398
+              ],
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwMDA1MzI2MTc5NywKICAicHJvZmlsZUlkIiA6ICJjMTNkYzkxZjg1YjA0ZWM4OGU2NDk5YzdjZDc4Zjk3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJjYXNzdGhlY3J5cHRpZCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iYTQ5ZjlkZTEyYzgxMzMyOWYzOGQwYWYyZGEwZjMyZjMyYTZkY2Q1MmMzMjIxZDE5MDkwYzI1NjM3NmM0MThjIgogICAgfQogIH0KfQ==",
+                  "signature": "PK5ThcYN5fzc/dvijGERWePwErgJlTnNHt+0/V4cM7PZPPcT/3ZZFJW6rMwRh/k5xGc8/p21VUoSxhlcoyZPJlPFWw4oxqW9rvCvb+vYdAzC2AoLA2Q2U7c0nzdhHU1EkiSjGNKSYgSDNgZYLFKg9Y5VrkPMEZ/xb2Ip9wnW2SgRefPIRDFB00demp2lG18qTcXzhCmiJvNyGLsWR9Ry/kmuLwGY+icwYVuHVCbrhdixfmxoWn4VQq6zS5FPWDYrUQ2vzPoTLQH/+euMX3/WnSi7SpAqXm4TmYJ8ba9xjGiLH/yZ0ackeb8151tdrxh2AQjEewZStRR9NnDZBWfzj9PKyRViC2bM0vsJg8KpIEAehBPIl7/GkbkcmvGK6Mv5Zq8ZCoPJnOsPUJyY51li6ItJck20mWXmuotvbdOiYXHv3BD77o3Jj2mrGov3NgVHHwRHVirePgVMdnqyIKRRIoimBhZqK6wJFiSf8x8SUuVSZK3LEOmnqW9eVFjKRm1zPjMoP7TtPBai9codnQ3COm2vJb5tHDR0uxLR9zq6a3g8LKESsuEhhf/BdztMFZjyyXeqnzr/cEP7nCCOc8sgTsb2snWlwmY0xIZ+Slev1q5RWjv1J/gRqjCCp0vlL/7LuRKcRa6KU0GXyrE7kDmcATpADMeA46yeFCAoWklK4L0="
+                }
+              ]
+            },
+            "minecraft:custom_data": {
+              "timestamp": 1694969820000,
+              "id": "DUNGEON_STONE",
+              "donated_museum": 1,
+              "uuid": "60878aeb-6dcb-46de-9071-387eb5f006ed"
+            }
+          }
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Blazetekk™ Ham Radio",
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Telecommunications ",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "If exactly two players within ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "110 ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "blocks are",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "on the same channel, both gain:",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "+60❈ Defense",
+                    "color": "green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "+40❂ True Defense",
+                    "color": "white"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "+5☯ Combat Wisdom",
+                    "color": "dark_aqua"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "+10♨ Vitality",
+                    "color": "dark_red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Earn half stats while alone!",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Tuning 4 Dummies  ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "CLICK",
+                    "color": "yellow",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Switches to the next radio channel.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Your channel: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Bluetooth 2.48 GHz",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Nearby: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "1 enjoyer",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "LEGENDARY",
+                    "color": "gold",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:profile": {
+              "id": [
+                1413979677,
+                719470006,
+                -1755788985,
+                -837234793
+              ],
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0MTk1NTM2MiwKICAicHJvZmlsZUlkIiA6ICI0OWIzODUyNDdhMWY0NTM3YjBmN2MwZTFmMTVjMTc2NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJiY2QyMDMzYzYzZWM0YmY4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzExMzk4MzAwZDAyNTEyYTdiZWJjMGY5ZDdhMTJkNjdjZGY4ODVjOTE0NGIzODk0Njk0NGQ5ZWY0MjAyYzM4MzYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+                  "signature": "M0uKRWdE1hKqq511UNul2D4gVG4x0J8EvDHi9/nmpsAO+z31Sv+T7BisG2L4DMcPzMoboJWEoJNqQsZ3cN3XopihucONvu62O21FAwPSGJGN7qTtE3ZZzv1DS+WbWSGPaxL25LuSg97xysoKakfML/pRYELo4pVZYU2LzVeGnB937JIkoC4sACaGhnx/EBtntj+Bk5aus7eeaiUPbloWtkahwT1Zd5V6rejnwP8CLO307rsiexKYpQGaO6GBn6TLQ0PlPOI76Ql0r72Q+oyPwsUG1A2b68psblsZ/X7Nptx6cp0H4AgfmMVQARJOFWgRiohAtqUCKPcKkHds1S2LxxaH58KJNy9nHBPWh83T6E9RCMtW9tpKbF7kTuaPyPamQwf32jFMvsjXW81aDi+ZbdMuisB/jZUQtjhK03Lb7UYndLGv+M984uYmS60Ci79wHwzqW0hBSfAS0r//cC56r9s81R9b/IiDQm85gUVjW7W4ZbM67sdgDsSccOAd6TkwhosbpEaL5Th88HqUT2zFYtFiAb0jCDQSSN9IgQUakl0clfHxP+0pbDw+gL1IgN9Sh2mK8UGcVPtb6LcT5egbc1AY+PoGVvboQsllLEMpiFbNfRjKy9gVlOd36HUfzP5lZZaf8nN5/sRQWgtlGr3CwlpAxm49Goow8xUcLBoppE8="
+                }
+              ]
+            },
+            "minecraft:custom_data": {
+              "timestamp": 1752249502958,
+              "id": "BLAZETEKK_HAM_RADIO",
+              "donated_museum": 1,
+              "uuid": "55096220-40cd-4ee8-96db-6557c390f9d2",
+              "blazetekk_channel": 5
+            }
+          }
+        },
+        {
+          "id": "minecraft:dropper",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:enchantment_glint_override": true,
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Personal Compactor 7000",
+                  "color": "light_purple"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Automatically turns certain materials",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "in your inventory into their",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "enchanted form.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Right-click to configure!",
+                    "color": "yellow"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Does not grant Carpentry XP!",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Works while in Accessory Bag!",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "a",
+                    "color": "light_purple",
+                    "bold": true,
+                    "obfuscated": true
+                  },
+                  "",
+                  {
+                    "text": "",
+                    "extra": [
+                      " "
+                    ],
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "MYTHIC ACCESSORY ",
+                    "color": "light_purple",
+                    "bold": true
+                  },
+                  {
+                    "text": "a",
+                    "color": "light_purple",
+                    "bold": true,
+                    "obfuscated": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "personal_compact_2": "ENCHANTED_POTATO",
+              "personal_compact_1": "ENCHANTED_COCOA",
+              "timestamp": 1634930640000,
+              "personal_compact_6": "ENCHANTED_MOONFLOWER",
+              "modifier": "none",
+              "personal_compact_7": "ENCHANTED_BROWN_MUSHROOM",
+              "id": "PERSONAL_COMPACTOR_7000",
+              "personal_compact_11": "ENCHANTED_MITHRIL",
+              "personal_compact_9": "ENCHANTED_NETHER_STALK",
+              "personal_compact_3": "ENCHANTED_BAKED_POTATO",
+              "personal_compact_5": "ENCHANTED_TUNGSTEN",
+              "personal_compact_10": "ENCHANTED_WILD_ROSE",
+              "uuid": "ec78191b-f461-4af6-ab66-fdc233fd20f4",
+              "PERSONAL_DELETOR_ACTIVE": 1,
+              "rarity_upgrades": 1,
+              "personal_compact_8": "ENCHANTED_SUNFLOWER",
+              "originTag": "PERSONAL_COMPACTOR_6000",
+              "personal_compact_0": "ENCHANTED_CARROT",
+              "personal_compact_4": "ENCHANTED_LAPIS_LAZULI"
+            }
+          }
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Abiphone XII Amber",
+                  "color": "blue"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "A device that can be used to contact",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "people! Click NPCs to add them to",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "your contacts!",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Features:",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "Maximum Contacts: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "9 ",
+                    "color": "aqua"
+                  },
+                  {
+                    "text": "(+6)",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "Maximum Discs: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "10",
+                    "color": "aqua"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "Contacts Directory",
+                    "color": "green",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "Do Not Disturb Mode",
+                    "color": "red",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Right-click to open!",
+                    "color": "yellow"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "RARE",
+                    "color": "blue",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:profile": {
+              "id": [
+                -26510873,
+                -1985529684,
+                -1280124368,
+                1240754817
+              ],
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTc1NTcwNTI3MjY4OCwKICAicHJvZmlsZUlkIiA6ICJjZjc4YzFkZjE3ZTI0Y2Q5YTIxYmU4NWQ0NDk5ZWE4ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYXR0c0FybW9yU3RhbmRzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2MzODYyNjJkYmE5YWNhZmIwMDRhMjUyNWUwMjc4OWU2Zjk0NDhjZTg5NTQxNDQxYzdmYmNlNDAxZmQ2NjU4OGEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+                  "signature": "WlwXhYtdRaSQZmfXs8f9GydxR3AcaUMXt4bYln3u1+srd2B7QInwK01zC76dGKW/hemIwPQh6SZ6AlrOZ0OYH5K9oyV4D5hiqo64zxyY2+7GYP7UiZg4KTWaY2BabWNXbjzsB6IjPgsYuMF2RvwEAe3EuA/6u2UV/i9/qOkMNujEDsaE2QM3Ja/41t9slI48h55XSP0DIaDYfJInMcjRSPtyG3Vpc2mofVYjAgIKorou3GWgS3gFNAiv5R7jaAd/DmDJcl2+157nOZ3E6tPJ0rqq7bulWV0Mr7oeDvPvXgIW95tLNCXMglRXvh6kX/tf2CGYNlesyjXIXOY5cfZXqncXyvRM0o9Oa4f6FsiOCh+EGZLVngBLKz3+UttuQJQqm8rINuosxtNDat8FKshNfUjUHpAAflpZrzNwucWONWeMNj+kJ7DLhyZsWvaRhqUt5K8OPwrLhMucY6o9Z5boUYOCZugQnC5eSLOfhwfh80BtjcVCkJ44ahVBLoNdvdDeCUZ+TXBuCZ9YqmV+qTDnQ/8MGmOodCxH+SeVOkIY9aWrAPkOjFL27XEDwr37je/H//hVkVjFqsCkVW1xHxfpl3aNi20ltQA00o9gokGcYfVX6mLOmXZNVU5S1H8rMOsYS6UIsU1aqowZhwhbkqKCrMvFVUY8usJnFIqR4fdjxLM="
+                }
+              ]
+            },
+            "minecraft:custom_data": {
+              "uuid": "dfa5b580-2e99-473e-aa4c-919ecef5794b",
+              "timestamp": 1690015860000,
+              "id": "ABIPHONE_XII_MEGA"
+            }
+          }
+        },
+        {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Arrow Swapper",
+                  "color": "green"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Select the arrow type you want to",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "take priority in your quiver.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Selected: ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "Armorshred Arrow",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Left-click: Previous arrow",
+                    "color": "yellow"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Right-click: Next arrow",
+                    "color": "yellow"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "UNCOMMON",
+                    "color": "green",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:profile": {
+              "id": [
+                -1873191748,
+                -595509979,
+                -1278621616,
+                1944109689
+              ],
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTY1MDE2ODk5NDg5NCwKICAicHJvZmlsZUlkIiA6ICJmNWQwYjFhZTQxNmU0YTE5ODEyMTRmZGQzMWU3MzA1YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYXRjaFRoZVdhdmUxMCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83ODU2Y2Y5NzE2MjM5YTc3MDYyNjg2NTJlZmYzYjI5Y2U1ZGFjZGZhYjFmYjJmYjMwYTU0YjA3OTY3NDAwNjIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+                  "signature": "GoMu2mjkrN5TE3UxWlc5qx1c9nHFC6XFczWNKFunpkgETGYQpt6jIuFarsB5MbMcP4ODT4EjV1AR+3dqh4thX62SjLyFQ4x8uosSLB8dTo5ddS79qBsKgZXRVP64W8CU75cqIpPqU926iF5yuzrCHv1Hdr6xEN5FZOpasrM6+LXLm7HmSfyRQBApSaF/9fP5V8SAf7SCnwcmhMM+ciFL9/XQVe1FIMURY6dCDV/L+VfhCSEP56H38J/lUNFhai7KhOVjaPo2axurV3X4RT1sCCTryomo5JPEyLJg8IloX7XjKyXfrZX2rcpNra6qA6fCn4f+Wlwu7zdzoQg3SdF81T9da7Y/rcoGsQ1LvMQ++H2bThnxomzp2VQvlQFaUBotjGv0HuK3HH9KGKS3aNzehXlN2QM2abwV6vjYqEEZooaS6QZZfYKeWYG7p0vqilBPVnln0wwJTY+YXRa0bTsomXJ/fj5M0w/TB4N3R3q1tj2CXjaGIjUVRjP7c9CbQLWdubAIeElwWM4fQ3GREc6MLlW9oPw2Jqs7/1xV/qEm2G9bVzxAcpDHHoN/tD+6AAqfVPkOTH/PRtc3ZUjryK4mCFA71qye/vcP44sUPPeRVNPRa6puFcoQ1QlFd+6EQ2b+++zcK3qifCpY9Nt0iZL4eqAtUSOjcuIdBKCArIlzuTg="
+                }
+              ]
+            },
+            "minecraft:custom_data": {
+              "id": "ARROW_SWAPPER"
+            }
+          }
+        }
+      ],
+      "armour": {
+        "HEAD": {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Mossy Fermento Helmet",
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Health: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+130",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Defense: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+40",
+                    "color": "green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonus Pest Chance: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+17.5%",
+                    "color": "dark_green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Farming Fortune: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+55 ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "(+25)",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Speed: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+12 ",
+                    "color": "white"
+                  },
+                  {
+                    "text": "(+7)",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "[",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "☘",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "] ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "[",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "☘",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "]",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Tiered Bonus: Feast (4/4)",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Farming Wild Rose, Sunflower, and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Moonflower have a ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "0.004% ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "chance of",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "dropping a Helianthus. Inside the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Greenhouse gives a ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "1.6%",
+                    "color": "green"
+                  },
+                  {
+                    "text": " chance to",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "drop one from any crop grown",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "inside. Also combines the Tiered",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonuses of wearing ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "4 pieces ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "of the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Melon Armor, Cropie Armor, and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Squash Armor. ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Grants ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "75☘ Farming",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Fortune",
+                    "color": "gold"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "a",
+                    "color": "gold",
+                    "bold": true,
+                    "obfuscated": true
+                  },
+                  "",
+                  {
+                    "text": "",
+                    "extra": [
+                      " "
+                    ],
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "LEGENDARY HELMET ",
+                    "color": "gold",
+                    "bold": true
+                  },
+                  {
+                    "text": "a",
+                    "color": "gold",
+                    "bold": true,
+                    "obfuscated": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:profile": {
+              "id": [
+                -1636944010,
+                1797009927,
+                -1154422382,
+                827624510
+              ],
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTY2Mzc1Mzg3MDIxMiwKICAicHJvZmlsZUlkIiA6ICIyMWUzNjdkNzI1Y2Y0ZTNiYjI2OTJjNGEzMDBhNGRlYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHZXlzZXJNQyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81MDg2ZGRiZTk2MGYzMzQ4MGNhMjI5ZGE3NDAyMzkxYWI0MTdkMzJlYmIyMTc3MDQzMGVhNjEwZGU1ODAxZmUzIgogICAgfQogIH0KfQ==",
+                  "signature": "jrpxXS8iuIfiFhRgDiUtSslUnLRPunJAfaA93161mt/VAbLqhAGQORAkbUqGldeGDcST1ImhxvZPZU4ddAijktvUOLZTOWx2YPHZJ0Ohd5yp9QJs46B6epv3Dd7BODxCjej6G1GhqFr++jUNFj2GRS9eGwgDiJxpOmsZIQ4BbHh0kflanUO65bT2829I/dk2Syb81Uz88rkBjuwOp1lU/JqiEV1WIxwWagVIfHXMC0bGA3gjcPpgm9QoW7CYLLk//G8lrO3Ph0QYwkN8Pao5ee4p3jxQBFoEjrxweTqEQpggHEXwqdiUNoifn0KV6wZORQvz3SooWRRvThZ+JkuzXz9b1+BU0ow8iddBqZXideBgPNphIXVT+Rhz1whhRWfyIAITriiK/ctqsoah2ERV5tYERbCDjYraymiqQgcl6kVGp2uyQW6N5ggw6qHX4VF2uXTTYhycf4W+t6LQNga+/Kqwy+yRbdRYmclBQxaLVJxpgMjJfdH1ykejQ60KL9LHkPymD+X3YjEty2t0v+DQjJHfYpLcONtLgtlgfYFh4KR0SiuC4Lgnykcdvzkwrcx/ixXB0sAhsfR9CY8f4CSGWOmIt0hPfxU4myiIpiPl64W+gcj+C2JU/xYjcygSD0evnjIUv8Q2jhC0YeBP83UM4eKoyaMLQ8U9LU4R7Aac4AI="
+                }
+              ]
+            },
+            "minecraft:custom_data": {
+              "timestamp": 1676389560000,
+              "id": "FERMENTO_HELMET",
+              "donated_museum": 1,
+              "modifier": "mossy",
+              "uuid": "b7e1cb56-545e-4176-8be5-11f199f8274e",
+              "rarity_upgrades": 1
+            }
+          }
+        },
+        "CHEST": {
+          "id": "minecraft:leather_chestplate",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:unbreakable": {},
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Mossy Fermento Chestplate",
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Health: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+195",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Defense: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+40",
+                    "color": "green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonus Pest Chance: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+17.5%",
+                    "color": "dark_green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Farming Fortune: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+60 ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "(+25)",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Speed: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+13 ",
+                    "color": "white"
+                  },
+                  {
+                    "text": "(+7)",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "[",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "☘",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "] ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "[",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "☘",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "]",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Tiered Bonus: Feast (4/4)",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Farming Wild Rose, Sunflower, and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Moonflower have a ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "0.004% ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "chance of",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "dropping a Helianthus. Inside the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Greenhouse gives a ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "1.6%",
+                    "color": "green"
+                  },
+                  {
+                    "text": " chance to",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "drop one from any crop grown",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "inside. Also combines the Tiered",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonuses of wearing ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "4 pieces ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "of the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Melon Armor, Cropie Armor, and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Squash Armor. ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Grants ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "75☘ Farming",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Fortune",
+                    "color": "gold"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "a",
+                    "color": "gold",
+                    "bold": true,
+                    "obfuscated": true
+                  },
+                  "",
+                  {
+                    "text": "",
+                    "extra": [
+                      " "
+                    ],
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "LEGENDARY CHESTPLATE ",
+                    "color": "gold",
+                    "bold": true
+                  },
+                  {
+                    "text": "a",
+                    "color": "gold",
+                    "bold": true,
+                    "obfuscated": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "timestamp": 1676389500000,
+              "id": "FERMENTO_CHESTPLATE",
+              "donated_museum": 1,
+              "modifier": "mossy",
+              "uuid": "25ee0d1c-1474-4916-aa16-0a231757b2b1",
+              "rarity_upgrades": 1
+            },
+            "minecraft:dyed_color": 5802252
+          }
+        },
+        "LEGS": {
+          "id": "minecraft:leather_leggings",
+          "count": 1,
+          "components": {
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:unbreakable": {},
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Bustling Fermento Leggings",
+                  "color": "gold"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Health: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+195",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Defense: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+40",
+                    "color": "green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonus Pest Chance: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+17.5%",
+                    "color": "dark_green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Farming Fortune: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+43 ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "(+8)",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Speed: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+6",
+                    "color": "white"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "[",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "☘",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "] ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "[",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "☘",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "]",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Tiered Bonus: Feast (4/4)",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Farming Wild Rose, Sunflower, and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Moonflower have a ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "0.004% ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "chance of",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "dropping a Helianthus. Inside the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Greenhouse gives a ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "1.6%",
+                    "color": "green"
+                  },
+                  {
+                    "text": " chance to",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "drop one from any crop grown",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "inside. Also combines the Tiered",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonuses of wearing ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "4 pieces ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "of the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Melon Armor, Cropie Armor, and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Squash Armor. ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Grants ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "75☘ Farming",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Fortune",
+                    "color": "gold"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "a",
+                    "color": "gold",
+                    "bold": true,
+                    "obfuscated": true
+                  },
+                  "",
+                  {
+                    "text": "",
+                    "extra": [
+                      " "
+                    ],
+                    "bold": false,
+                    "italic": false,
+                    "underlined": false,
+                    "strikethrough": false,
+                    "obfuscated": false
+                  },
+                  {
+                    "text": "LEGENDARY LEGGINGS ",
+                    "color": "gold",
+                    "bold": true
+                  },
+                  {
+                    "text": "a",
+                    "color": "gold",
+                    "bold": true,
+                    "obfuscated": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "timestamp": 1676389500000,
+              "id": "FERMENTO_LEGGINGS",
+              "donated_museum": 1,
+              "modifier": "bustling",
+              "uuid": "82030b11-b208-41e3-9ce7-708d7e98947b",
+              "rarity_upgrades": 1
+            },
+            "minecraft:dyed_color": 6986779
+          }
+        },
+        "FEET": {
+          "id": "minecraft:leather_boots",
+          "count": 1,
+          "components": {
+            "minecraft:enchantments": {
+              "minecraft:depth_strider": 3
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:jukebox_playable",
+                "minecraft:painting/variant",
+                "minecraft:map_id",
+                "minecraft:fireworks",
+                "minecraft:attribute_modifiers",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content",
+                "minecraft:banner_patterns",
+                "minecraft:trim",
+                "minecraft:potion_contents",
+                "minecraft:block_entity_data",
+                "minecraft:dyed_color"
+              ]
+            },
+            "minecraft:unbreakable": {},
+            "minecraft:custom_name": {
+              "text": "",
+              "extra": [
+                {
+                  "text": "Bustling Fermento Boots",
+                  "color": "dark_purple"
+                }
+              ],
+              "italic": false
+            },
+            "minecraft:lore": [
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Health: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+130",
+                    "color": "red"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Defense: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+40",
+                    "color": "green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonus Pest Chance: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+17.5%",
+                    "color": "dark_green"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Farming Fortune: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+36 ",
+                    "color": "gold"
+                  },
+                  {
+                    "text": "(+6)",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Speed: ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "+5",
+                    "color": "white"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  " ",
+                  {
+                    "text": "[",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "☘",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "] ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "[",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "☘",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "]",
+                    "color": "dark_gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Depth Strider III",
+                    "color": "blue"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Reduces how much you are slowed in",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "the water by ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "100%",
+                    "color": "green"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Tiered Bonus: Feast (4/4)",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Farming Wild Rose, Sunflower, and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Moonflower have a ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "0.004% ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "chance of",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "dropping a Helianthus. Inside the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Greenhouse gives a ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "1.6%",
+                    "color": "green"
+                  },
+                  {
+                    "text": " chance to",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "drop one from any crop grown",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "inside. Also combines the Tiered",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Bonuses of wearing ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "4 pieces ",
+                    "color": "green"
+                  },
+                  {
+                    "text": "of the",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Melon Armor, Cropie Armor, and",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Squash Armor. ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "Grants ",
+                    "color": "gray"
+                  },
+                  {
+                    "text": "75☘ Farming",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Fortune",
+                    "color": "gold"
+                  },
+                  {
+                    "text": ".",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Ability: Farmer's Grace ",
+                    "color": "gold"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "Grants immunity to trampling crops.",
+                    "color": "gray"
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "* ",
+                    "color": "dark_gray",
+                    "bold": true
+                  },
+                  {
+                    "text": "Co-op Soulbound ",
+                    "color": "dark_gray"
+                  },
+                  {
+                    "text": "*",
+                    "color": "dark_gray",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              },
+              {
+                "text": "",
+                "extra": [
+                  {
+                    "text": "EPIC BOOTS",
+                    "color": "dark_purple",
+                    "bold": true
+                  }
+                ],
+                "italic": false
+              }
+            ],
+            "minecraft:custom_data": {
+              "enchantments": {
+                "depth_strider": 3
+              },
+              "timestamp": 1676389500000,
+              "id": "FERMENTO_BOOTS",
+              "modifier": "bustling",
+              "uuid": "3ad9711b-04ee-4434-9ba7-76b904d8f6b8",
+              "donated_museum": 1
+            },
+            "minecraft:dyed_color": 8630331
+          }
+        }
+      }
+    }
+  }
+}

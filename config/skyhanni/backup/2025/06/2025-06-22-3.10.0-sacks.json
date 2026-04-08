@@ -1,0 +1,32 @@
+{
+  "players": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "profiles": {
+        "coconut": {
+          "sackContents": {
+            "SEEDS": {
+              "amount": 126,
+              "lastChange": 126,
+              "status": "OUTDATED"
+            },
+            "WHEAT": {
+              "amount": 79,
+              "lastChange": 79,
+              "status": "OUTDATED"
+            },
+            "BOX_OF_SEEDS": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            },
+            "OIL_BARREL": {
+              "amount": 0,
+              "lastChange": 0,
+              "status": "OUTDATED"
+            }
+          }
+        }
+      }
+    }
+  }
+}

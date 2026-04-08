@@ -1,0 +1,29 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "Coconut": {
+        "FOREST": {
+          "current": 514,
+          "total": 514
+        }
+      }
+    },
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "Lemon": {
+        "FOREST": {
+          "current": 26700,
+          "total": 38561
+        }
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "FOREST": {
+          "current": 153400,
+          "total": 153400
+        }
+      }
+    }
+  }
+}

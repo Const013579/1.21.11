@@ -1,0 +1,31 @@
+{
+  "0220dff8a1094e18bef1699a405798f6": {
+    "6b884a95-5692-4318-97d9-7fa0737ed675": {}
+  },
+  "7f44010bf7df43c1bc4f4b4d42182534": {
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "M3": {
+        "skyblocker.dungeons.splits.bloodOpen": 17909,
+        "skyblocker.dungeons.splits.professor": 11349,
+        "skyblocker.dungeons.splits.guardians": 17591,
+        "skyblocker.dungeons.splits.portalEntry": 4295,
+        "skyblocker.dungeons.splits.bloodClear": 59458,
+        "skyblocker.dungeons.splits.transformedProfessor": 21353
+      },
+      "M6": {
+        "skyblocker.dungeons.splits.terracottas": 40411,
+        "skyblocker.dungeons.splits.sadanGiants": 11168,
+        "skyblocker.dungeons.splits.portalEntry": 8231,
+        "skyblocker.dungeons.splits.bloodClear": 66883,
+        "skyblocker.dungeons.splits.bloodOpen": 29878,
+        "skyblocker.dungeons.splits.sadan": 12947
+      },
+      "M5": {
+        "skyblocker.dungeons.splits.livid": 34795,
+        "skyblocker.dungeons.splits.portalEntry": 42508,
+        "skyblocker.dungeons.splits.bloodClear": 66159,
+        "skyblocker.dungeons.splits.bloodOpen": 16731
+      }
+    }
+  }
+}

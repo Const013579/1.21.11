@@ -1,0 +1,268 @@
+{
+  "players": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "profiles": {
+        "coconut": {
+          "pets": [
+            {
+              "petInternalName": "JELLYFISH;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_ALL_SKILLS_BOOST_COMMON",
+              "exp": 2.6477047026732977E7,
+              "uuid": "b3421a8f-3a7c-4504-b5a3-079c6a081d01"
+            },
+            {
+              "petInternalName": "MOLE;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "DWARF_TURTLE_SHELMET",
+              "exp": 2.707525587882576E7,
+              "uuid": "0a478b2b-30e4-4a14-b3c1-971d88fd754b"
+            },
+            {
+              "petInternalName": "SILVERFISH;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "DWARF_TURTLE_SHELMET",
+              "exp": 1.1280152552208704E8,
+              "uuid": "a89eda67-2e1d-47d0-845a-a9634d40d2a5"
+            },
+            {
+              "petInternalName": "BAT;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "WASHED_UP_SOUVENIR",
+              "exp": 2.975196654286903E7,
+              "uuid": "cfb4e6fe-034e-446f-beb0-ec13ef65aefc"
+            },
+            {
+              "petInternalName": "BLACK_CAT;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "MINOS_RELIC",
+              "exp": 3.002424157277064E7,
+              "uuid": "e7a259bf-bb00-4900-bc7b-06291cb170d8"
+            },
+            {
+              "petInternalName": "ENDERMAN;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "DWARF_TURTLE_SHELMET",
+              "exp": 3.567185815725846E7,
+              "uuid": "fbd7ef17-2426-43c9-8742-6268547dd38e"
+            },
+            {
+              "petInternalName": "ENDERMITE;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "MINOS_RELIC",
+              "exp": 2.5642437151351552E7,
+              "uuid": "bf457558-1c4c-4189-8da6-880d4909d8f1"
+            },
+            {
+              "petInternalName": "FLYING_FISH;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "BURNT_TEXTS",
+              "exp": 2.3728988943496567E8,
+              "uuid": "94487dc6-6a89-4c06-854e-1c07f83bfd81"
+            },
+            {
+              "petInternalName": "GUARDIAN;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "ALL_SKILLS_SUPER_BOOST",
+              "exp": 4.72594105939643E9,
+              "uuid": "9b9d9ed2-3c24-4979-9689-a2265338ef31"
+            },
+            {
+              "petInternalName": "HERMIT_CRAB;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "EDIBLE_SEAWEED",
+              "exp": 2.7897014113664262E7,
+              "uuid": "46028e74-69c8-4fbf-9e0f-8f64378caf5f"
+            },
+            {
+              "petInternalName": "JERRY;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_COMBAT_SKILL_BOOST_RARE",
+              "exp": 2.572042068814934E7,
+              "uuid": "7a967290-f046-472f-bda0-9b17011e5ee3"
+            },
+            {
+              "petInternalName": "MITHRIL_GOLEM;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_MINING_SKILL_BOOST_RARE",
+              "exp": 3.548018278034846E7,
+              "uuid": "cbdb5bf0-8a53-4031-9453-2c31c0994140"
+            },
+            {
+              "petInternalName": "RABBIT;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_FARMING_SKILL_BOOST_RARE",
+              "exp": 2.2295990561469734E8,
+              "uuid": "b853f0ba-4093-4ed5-abb6-2dd2e8f47adf"
+            },
+            {
+              "petInternalName": "RAT;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_ALL_SKILLS_BOOST_COMMON",
+              "exp": 2.5359457307583988E7,
+              "uuid": "f00065d8-b324-4dce-a93b-cd0dee987b38"
+            },
+            {
+              "petInternalName": "SNOWMAN;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_ALL_SKILLS_BOOST_COMMON",
+              "exp": 2.5353264979981724E7,
+              "uuid": "0aad389b-14de-4e73-9066-61b881eeaac4"
+            },
+            {
+              "petInternalName": "SPIDER;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_ALL_SKILLS_BOOST_COMMON",
+              "exp": 2.5356670093019463E7,
+              "uuid": "4b13ed53-fc16-421d-8739-4ed8e5c23997"
+            },
+            {
+              "petInternalName": "TARANTULA;5",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_COMBAT_SKILL_BOOST_EPIC",
+              "exp": 8.524875763757916E7,
+              "uuid": "ba55de7c-856a-4811-be4d-e101aeb5bb57"
+            },
+            {
+              "petInternalName": "GOLDEN_DRAGON;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "ANTIQUE_REMEDIES",
+              "exp": 2.5944879571347076E8,
+              "uuid": "4857e507-ef45-4e6c-9e48-77605bab427b"
+            },
+            {
+              "petInternalName": "GOLDEN_DRAGON;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "DWARF_TURTLE_SHELMET",
+              "exp": 5.419369642519457E8,
+              "uuid": "d3b25c14-a3ca-4a3c-a158-bdb78a1d3925"
+            },
+            {
+              "petInternalName": "GOLDEN_DRAGON;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "MINOS_RELIC",
+              "exp": 6.72737909903937E8,
+              "uuid": "e520560e-871d-42d8-a597-c93c14a34a5e"
+            },
+            {
+              "petInternalName": "JADE_DRAGON;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_FORAGING_SKILL_BOOST_EPIC",
+              "exp": 5.0328114439307046E8,
+              "uuid": "391cdefb-060a-4012-97fe-b2e36d1f2518"
+            },
+            {
+              "petInternalName": "GOLDEN_DRAGON;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_COMBAT_SKILL_BOOST_EPIC",
+              "exp": 1.9004286771403468E8,
+              "uuid": "603424d2-4b6e-475d-b9e5-3e90d3869b3e"
+            },
+            {
+              "petInternalName": "AMMONITE;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "DWARF_TURTLE_SHELMET",
+              "exp": 1.0189122193106896E8,
+              "uuid": "0e6266d2-c4f0-4bee-b98a-17f0b724f40d"
+            },
+            {
+              "petInternalName": "ANKYLOSAURUS;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_COMBAT_SKILL_BOOST_EPIC",
+              "exp": 2.5356494437510077E7,
+              "uuid": "81e2c3f2-26d4-41de-9db0-ee645c992900"
+            },
+            {
+              "petInternalName": "ARMADILLO;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_ALL_SKILLS_BOOST_COMMON",
+              "exp": 4.460992503826383E7,
+              "uuid": "16a3dfcc-4413-4b41-8c6e-c19cc67bbcf5"
+            },
+            {
+              "petInternalName": "BABY_YETI;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "DWARF_TURTLE_SHELMET",
+              "exp": 3.1591470237212285E7,
+              "uuid": "978ba53a-ac14-43f5-a193-616780c4c753"
+            },
+            {
+              "petInternalName": "BAL;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_QUICK_CLAW",
+              "exp": 2.58039594E8,
+              "uuid": "029abe57-6438-4997-a42a-e57fba6d599c"
+            },
+            {
+              "petInternalName": "BEE;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_FARMING_SKILL_BOOST_EPIC",
+              "exp": 2.9676740578379992E7,
+              "uuid": "39003faa-2eda-461f-8dd0-cb902386a7cf"
+            }
+          ],
+          "expSharePets": []
+        },
+        "orange": {
+          "pets": [
+            {
+              "petInternalName": "BINGO;4",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "BINGO;4",
+              "exp": 1009619.6643660606,
+              "uuid": "90e2a267-951f-4aa6-ab36-234063a76ba8"
+            }
+          ],
+          "expSharePets": []
+        },
+        "peach": {
+          "pets": [],
+          "expSharePets": []
+        },
+        "pear": {
+          "pets": [
+            {
+              "petInternalName": "BEE;0",
+              "skinVariantIndex": -1,
+              "exp": 48136.814524044676,
+              "uuid": "941fe6d7-06e7-44e5-bc7a-e8aa4a861b3a"
+            },
+            {
+              "petInternalName": "GUARDIAN;3",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_ALL_SKILLS_BOOST_COMMON",
+              "exp": 2286017.7391740573,
+              "uuid": "f1613e1c-93ec-4c3f-9732-d42d927f1055"
+            },
+            {
+              "petInternalName": "MITHRIL_GOLEM;3",
+              "skinVariantIndex": -1,
+              "exp": 760218.7799180413,
+              "uuid": "1ea1e9e3-56eb-4122-9195-5f9de79e450e"
+            },
+            {
+              "petInternalName": "GRANDMA_WOLF;0",
+              "skinVariantIndex": -1,
+              "exp": 0.0,
+              "uuid": "e105fae9-3657-4a1e-9b40-8b1196502b76"
+            },
+            {
+              "petInternalName": "ENDERMAN;0",
+              "skinVariantIndex": -1,
+              "exp": 0.0,
+              "uuid": "71cfb934-7aba-4fc0-a47b-f4780e7a9464"
+            },
+            {
+              "petInternalName": "MONKEY;0",
+              "skinVariantIndex": -1,
+              "heldItemInternalName": "PET_ITEM_FORAGING_SKILL_BOOST_COMMON",
+              "exp": 509964.7087000055,
+              "uuid": "63978f82-a05e-4f80-bca3-a6196e7059f6"
+            }
+          ],
+          "expSharePets": []
+        }
+      }
+    }
+  }
+}

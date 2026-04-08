@@ -1,0 +1,95 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "Coconut": {
+        "MITHRIL": {
+          "current": 15422630,
+          "total": 23940377
+        },
+        "GEMSTONE": {
+          "current": 11067200,
+          "total": 40005200
+        },
+        "GLACITE": {
+          "current": 69809427,
+          "total": 89034986
+        }
+      },
+      "Watermelon": {
+        "MITHRIL": {
+          "current": 2527,
+          "total": 2527
+        },
+        "GEMSTONE": {
+          "current": 0,
+          "total": 0
+        },
+        "GLACITE": {
+          "current": 0,
+          "total": 0
+        }
+      },
+      "Lemon": {
+        "MITHRIL": {
+          "current": 1314,
+          "total": 17517
+        },
+        "GEMSTONE": {
+          "current": 0,
+          "total": 0
+        },
+        "GLACITE": {
+          "current": 0,
+          "total": 0
+        }
+      }
+    },
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "Papaya": {
+        "MITHRIL": {
+          "current": 1527,
+          "total": 6690
+        },
+        "GEMSTONE": {
+          "current": 0,
+          "total": 0
+        },
+        "GLACITE": {
+          "current": 0,
+          "total": 0
+        }
+      },
+      "Coconut": {
+        "MITHRIL": {
+          "current": 3387918,
+          "total": 3387918
+        },
+        "GEMSTONE": {
+          "current": 6078452,
+          "total": 6078452
+        },
+        "GLACITE": {
+          "current": 413364,
+          "total": 413364
+        }
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "MITHRIL": {
+          "current": 101731,
+          "total": 5290508
+        },
+        "GEMSTONE": {
+          "current": 224270,
+          "total": 21596215
+        },
+        "GLACITE": {
+          "current": 4404571,
+          "total": 4404571
+        }
+      }
+    }
+  }
+}

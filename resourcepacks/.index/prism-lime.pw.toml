@@ -1,0 +1,40 @@
+filename = '!      §fp§erism §8[§f16§ax§8] [1.21].zip'
+name = 'prism - lime'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21',
+    '1.21.1',
+    '1.21.1',
+    '1.21.10',
+    '1.21.10',
+    '1.21.2',
+    '1.21.2',
+    '1.21.3',
+    '1.21.3',
+    '1.21.4',
+    '1.21.4',
+    '1.21.5',
+    '1.21.5',
+    '1.21.6',
+    '1.21.6',
+    '1.21.7',
+    '1.21.7',
+    '1.21.8',
+    '1.21.8',
+    '1.21.9',
+    '1.21.9'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.1'
+
+[download]
+hash = 'b3f02df5de28ad92d22da617733fadadf30e9e90287592c9efe3db20fbe884f049913b898414dd962a857b76ceb26b497851f465d0f44f4a257f27e91cf6382d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YEarr7hA/versions/oeadLppE/%21      §fp§erism §8%5B§f16§ax§8%5D %5B1.21%5D.zip'
+
+[update.modrinth]
+mod-id = 'YEarr7hA'
+version = 'oeadLppE'

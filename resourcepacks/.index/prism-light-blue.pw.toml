@@ -1,0 +1,40 @@
+filename = '!      §fp§brism §8[§f16§3x§8] [1.21].zip'
+name = 'prism - light blue'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21',
+    '1.21.1',
+    '1.21.1',
+    '1.21.10',
+    '1.21.10',
+    '1.21.2',
+    '1.21.2',
+    '1.21.3',
+    '1.21.3',
+    '1.21.4',
+    '1.21.4',
+    '1.21.5',
+    '1.21.5',
+    '1.21.6',
+    '1.21.6',
+    '1.21.7',
+    '1.21.7',
+    '1.21.8',
+    '1.21.8',
+    '1.21.9',
+    '1.21.9'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.1'
+
+[download]
+hash = 'b5163a9b102fc7605496cdc1c4d8f8d9b32937fb304f08d62c896c30b62d38798b63369e5c009df5c51d99c636d7fed2bd867f0e987d1583b07b8593b68654e5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VI64LfrT/versions/hfW3Mmjs/%21      §fp§brism §8%5B§f16§3x§8%5D %5B1.21%5D.zip'
+
+[update.modrinth]
+mod-id = 'VI64LfrT'
+version = 'hfW3Mmjs'

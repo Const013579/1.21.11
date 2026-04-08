@@ -1,0 +1,690 @@
+{
+  "@skyblockapi:version": 0,
+  "@skyblockapi:data": {
+    "08d526fe-73d3-4d95-9559-fe3a275c7645": {
+      "Papaya": {
+        "perks": {
+          "Daily Grind": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Daily Powder": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Sky Mall": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Old-School": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Professional": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mole": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Gem Lover": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Seasoned Mineman": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Front Loaded": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Luck of the Cave": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Efficient Miner": {
+            "level": 9,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Quick Forge": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Speed Boost": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Precision Mining": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Fortune": {
+            "level": 6,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Titanium Insanium": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Pickobulus": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Mining Speed": {
+            "level": 9,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Emerald": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Enchanted Emerald": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          }
+        },
+        "tokens": 0,
+        "tier": 0
+      }
+    },
+    "0220dff8-a109-4e18-bef1-699a405798f6": {
+      "Coconut": {
+        "perks": {
+          "Daily Grind": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Core of the Mountain": {
+            "level": 10,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Daily Powder": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Sky Mall": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Old-School": {
+            "level": 20,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Professional": {
+            "level": 140,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Mole": {
+            "level": 200,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Gem Lover": {
+            "level": 20,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Seasoned Mineman": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Front Loaded": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Luck of the Cave": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Efficient Miner": {
+            "level": 100,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Quick Forge": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Speed Boost": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": true
+          },
+          "Precision Mining": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Mining Fortune": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Titanium Insanium": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Pickobulus": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Speed": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Tunnel Vision": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Blockhead": {
+            "level": 20,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Subterranean Fisher": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Keep It Cool": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Lonesome Miner": {
+            "level": 45,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Great Explorer": {
+            "level": 20,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Maniac Miner": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Speedy Mineman": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Powder Buff": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Fortunate Mineman": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Gemstone Infusion": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Crystalline": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Gifts from the Departed": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Master": {
+            "level": 10,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Dead Man's Chest": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Vanguard Seeker": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Sheer Force": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Metal Head": {
+            "level": 20,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Rags to Riches": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Eager Adventurer": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Miner's Blessing": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "No Stone Unturned": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Strong Arm": {
+            "level": 100,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Steady Hand": {
+            "level": 100,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Warm Heart": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Surveyor": {
+            "level": 20,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Mineshaft Mayhem": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          }
+        },
+        "tokens": 0,
+        "tier": 0
+      },
+      "Lemon": {
+        "perks": {
+          "Daily Grind": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Daily Powder": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Sky Mall": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Old-School": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Professional": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mole": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Gem Lover": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Seasoned Mineman": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Front Loaded": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Luck of the Cave": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Efficient Miner": {
+            "level": 10,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Quick Forge": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Speed Boost": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Precision Mining": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Fortune": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Titanium Insanium": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Pickobulus": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Mining Speed": {
+            "level": 14,
+            "unlocked": true,
+            "disabled": false
+          }
+        },
+        "tokens": 0,
+        "tier": 0
+      }
+    },
+    "7f44010b-f7df-43c1-bc4f-4b4d42182534": {
+      "Zucchini": {
+        "perks": {
+          "Daily Grind": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Core of the Mountain": {
+            "level": 10,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Daily Powder": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Sky Mall": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Old-School": {
+            "level": 15,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Professional": {
+            "level": 140,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Mole": {
+            "level": 200,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Gem Lover": {
+            "level": 20,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Seasoned Mineman": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Front Loaded": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Luck of the Cave": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Efficient Miner": {
+            "level": 70,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Quick Forge": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Speed Boost": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Precision Mining": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Fortune": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Titanium Insanium": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Pickobulus": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Speed": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Tunnel Vision": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Blockhead": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Subterranean Fisher": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Keep It Cool": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Lonesome Miner": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Great Explorer": {
+            "level": 20,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Maniac Miner": {
+            "level": 1,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Speedy Mineman": {
+            "level": 40,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Powder Buff": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Fortunate Mineman": {
+            "level": 50,
+            "unlocked": true,
+            "disabled": false
+          },
+          "Miner's Blessing": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "No Stone Unturned": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Strong Arm": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Steady Hand": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Warm Heart": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Surveyor": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mineshaft Mayhem": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Metal Head": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Rags to Riches": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Eager Adventurer": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Gemstone Infusion": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Crystalline": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Gifts from the Departed": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Mining Master": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Dead Man's Chest": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Vanguard Seeker": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Sheer Force": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          },
+          "Coal": {
+            "level": 1,
+            "unlocked": false,
+            "disabled": false
+          }
+        },
+        "tokens": 0,
+        "tier": 10
+      }
+    }
+  }
+}

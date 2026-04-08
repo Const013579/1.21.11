@@ -1,0 +1,28 @@
+21:36:52 Trying to load config from config/skyhanni/config.json
+21:36:52 load-config-now
+21:36:52 Loaded config from file
+21:36:52 Trying to load sacks from config/skyhanni/sacks.json
+21:36:52 load-sacks-now
+21:36:52 Loaded sacks from file
+21:36:52 Trying to load friends from config/skyhanni/friends.json
+21:36:52 load-friends-now
+21:36:52 Loaded friends from file
+21:36:52 Trying to load known_features from config/skyhanni/known_features.json
+21:36:52 load-known_features-now
+21:36:52 Loaded known_features from file
+21:36:52 Trying to load jacob_contests from config/skyhanni/jacob_contests.json
+21:36:52 load-jacob_contests-now
+21:36:52 Loaded jacob_contests from file
+21:36:52 Trying to load visual_words from config/skyhanni/visual_words.json
+21:36:52 Setting visual_words to be blank as it did not exist. It will be saved once something is written to it
+21:36:52 Trying to load pets from config/skyhanni/pets.json
+21:36:52 load-pets-now
+21:36:52 Loaded pets from file
+21:36:52 Trying to load storage from config/skyhanni/storage.json
+21:36:52 load-storage-now
+21:36:52 Loaded storage from file
+21:36:52 Trying to load routes from config/skyhanni/routes.json
+21:36:52 load-routes-now
+21:36:52 Loaded routes from file
+21:36:52 Trying to load custom_todos from config/skyhanni/custom_todos.json
+21:36:52 Setting custom_todos to be blank as it did not exist. It will be saved once something is written to it
